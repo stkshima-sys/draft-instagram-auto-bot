@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "category": "球場観戦Vlog風",
+  "title": "東京ドーム女子観戦Vlog｜スマホ撮影風リール",
+  "scene": "東京ドームの外観をバッグに友達同士でワクワク入場→売店で球場グルメをゲットして笑顔→観客席で乾杯＆応援グッズ片手に盛り上がるところまで一連で映す",
+  "caption": "野球好き女子の“東京ドーム観戦1日密着”リール🎥♡ 初めての一人観戦でも、仲間と一緒ならワクワク倍増！入場ゲートで撮る恒例の記念ショットは外せないし、コンコースで迷いながら選んだ球場グルメは全部正解（笑）。ドームの席で応援グッズ＆推しカラーアイテムを広げて乾杯🍻 試合前からテンションMAXで写真も動画も止まらない！同じ趣味の友達と観戦できるって本当に楽しいし、推し活トークも盛り上がりがち。1人で挑戦するのはちょっと勇気がいるかもだけど、観戦仲間がいるとこんなに楽しいんだな〜って実感しちゃった😊 Draftで見つけた友達ともすぐに打ち解けて、試合の応援もグルメシェアも最高の時間に！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#東京ドーム",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#推し活",
+    "#観戦仲間",
+    "#女子の日常",
+    "#週末の楽しみ",
+    "#ドラフト女子"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, natural smartphone-shot look, handheld, Japanese women in their 20s at a Japanese baseball stadium. Scene starts with two smiling women entering a large domed ballpark, filming each other with their phones. They walk through the busy concourse, stopping at a food stand to buy classic Japanese ballpark food, laughing as they choose and pay. Cut to them sitting in the stands, holding food and drinks, clinking cups for a cheerful toast, then waving cheering goods and enjoying the lively atmosphere around them. No text overlays, no AI artifacts, no logos or specific merchandise.",
+    "veo": "Vertical 9:16, photorealistic, smartphone-shot aesthetic. 0-5s: Two Japanese women in their 20s, excitedly entering the entrance gate of a large domed Japanese baseball stadium, filming each other and capturing the atmosphere. 5-10s: The friends walk through the stadium concourse, stopping at a busy food stand, smiling as they pick up popular Japanese ballpark food and drinks. 10-15s: Seated in the stands, the women do a cheerful 'kanpai' (cheers), show their food and support items, then join in the crowd's energy, waving cheering goods together. No text, no team logos or player names, purely real and lively.",
+    "higgsfield": "Vertical 9:16, photorealistic, natural smartphone style. Handheld camera, starting with a gentle pan following two Japanese women entering a domed baseball stadium. Slight push-in as they approach a food stand, capturing authentic laughter and interaction while choosing food. Handheld, natural movement as they walk to seats. In the stands, a steady handheld shot as they do a close-up 'kanpai', then a joyful pullback to show them celebrating and waving small cheering goods. No team logos or text overlays."
+  },
+  "videoFile": "videos/2026-11-30.mp4"
+}
