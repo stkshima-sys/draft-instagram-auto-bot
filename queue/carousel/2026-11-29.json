@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "category": "推し活",
+  "title": "推し活女子の観戦応援アイデア7選",
+  "slides": [
+    {
+      "heading": "ユニフォームコーデの楽しみ方",
+      "body": "推し選手のユニフォームは、普段使いのTシャツやデニム、キャップ、スニーカーと合わせるとカジュアルでおしゃれに！球場ではもちろん、SNS映えもバッチリだよ👖🧢",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a young Japanese woman in a casual stadium outfit with a generic sports jersey layered over a plain t-shirt, denim jeans, ballcap and sneakers visible, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推しカラーで小物アレンジ",
+      "body": "公式グッズが手元になくても、推し球団カラーのバッグやヘアアクセ、ピアスなどでさりげなくアピールできる！カラーメイクやネイルも気分が上がるから試してみて💄✨",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, top-down view of neatly arranged small items in solid team colors: a plain tote bag, hair tie, nail polish, bead bracelet, and simple earrings, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on items"
+    },
+    {
+      "heading": "うちわやボードで応援力UP",
+      "body": "自分で作った応援うちわやボードは、推し活の醍醐味！好きな言葉やイラストをアレンジして、球場でも目立てちゃう。紙うちわや色画用紙ならお手軽に手作りできるよ🙌",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, top-down view of DIY fan items: plain paper uchiwa fans, colored construction paper, colored markers, stickers, and scissors, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos"
+    },
+    {
+      "heading": "応援タオルやグッズの持ち物チェック",
+      "body": "推しの応援にはタオルや双眼鏡、ポータブル充電器、日焼け止め、レインポンチョが便利！友達とおそろいで持つのも楽しいし、忘れ物防止にリストアップしておくと安心だね🌞☔",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, flat lay, top-down view of neatly arranged stadium essentials: plain towel, compact binoculars, portable battery, sunscreen, folded poncho, and water bottle, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos"
+    }
+  ],
+  "caption": "推し活って本当に楽しいけど、最初どうやって応援したらいいかわからない…なんて悩むこと、あるよね🥺この投稿では、野球女子たちが実践してる推し応援アイデアを7つまとめてみたよ！私も最初はユニフォームに普段着を合わせてみたり、推しカラーで小物をそろえたりするのが定番だったけど、ちょっとした工夫で観戦がもっと楽しくなった経験があるんだ✨うちわや応援ボードも、手作りなら推しへの想いがより伝わるし、グッズや持ち物も工夫しがいがあるよ。初心者さんもベテランさんも、今日から真似できるものばかりだから、ぜひ保存して仲間ともシェアしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球観戦",
+    "#観戦コーデ",
+    "#推し活",
+    "#球場グルメ",
+    "#応援グッズ",
+    "#うちわ手作り",
+    "#観戦仲間募集",
+    "#スポーツ好き女子",
+    "#野球ライフ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, group of young Japanese women in casual clothing enjoying a baseball game at a Japanese stadium, smiling and watching the game, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-11-29/01_cover.jpg",
+    "media/carousel/2026-11-29/02_slide.jpg",
+    "media/carousel/2026-11-29/03_slide.jpg",
+    "media/carousel/2026-11-29/04_slide.jpg",
+    "media/carousel/2026-11-29/05_slide.jpg",
+    "media/carousel/2026-11-29/06_cta.jpg"
+  ]
+}
