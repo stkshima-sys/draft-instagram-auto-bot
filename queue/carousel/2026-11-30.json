@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-30",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "秋季キャンプ配信を100倍楽しむ女子のチェックポイント5選",
+  "slides": [
+    {
+      "heading": "推し球団選手の成長に注目",
+      "body": "秋季キャンプはレギュラー選手だけでなく若手や新戦力の成長が見逃せないタイミング。配信では推し選手のフォームや練習メニューの変化に注目してみよう！ニュースとは違う“現地感”も味わえるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, a group of young Japanese women sitting in the outfield seats watching players practice on the field, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "女子ならではの観戦コーデ",
+      "body": "秋は気温差が激しいから、動きやすいパーカーやGジャン、キャップ、スニーカーが定番。ひざ掛けや小さめバッグもあると便利。配信の応援もコーデで気分を上げてみては？",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, full-body outfit shot of Japanese women in a baseball stadium, casual stadium outfits including a cap, hoodie, jeans, sneakers, and small handbag, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "配信で知るキャンプ限定グルメ",
+      "body": "一部の球場キャンプ配信には名物グルメ紹介コーナーが登場することも！現地に行けなくても、ご当地グルメや名物弁当を画面越しに楽しむのも秋季キャンプの醍醐味。要チェック！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, close-up of Japanese ballpark bento and regional food on a wooden table, shot from above, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on packaging"
+    },
+    {
+      "heading": "SNS実況＆リアルタイム交流",
+      "body": "SNSでリアルタイムに感想をシェアしたり、他の女子ファンとコメントで交流するのも配信観戦の楽しみ方。推し球団のアカウントやハッシュタグを活用して会話に参加しよう！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese women sitting indoors looking at smartphones and smiling, with a laptop open showing baseball streaming video, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間と“推し活”作戦会議",
+      "body": "DraftやSNSで集まった観戦仲間と、配信を一緒に見ながらビデオ通話やグルチャでワイワイ盛り上がるのもおすすめ。好きな選手について語り合ったり、推し活アイデアをシェアして楽しんで！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, a small group of Japanese women smiling on a video call with snacks and drinks around, phones and laptops visible, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載：キャンプ前夜女子会】今週からスタート！第1回は秋季キャンプ配信をとことん楽しみたい女子ファンさん向けに、絶対押さえておきたい注目ポイントをまとめました。秋季キャンプって、若手や新戦力がぐっと成長する時期なんだよね。いつもの試合とは違う、裏側や舞台裏が観られるのも配信ならでは。配信を観ながら、推し球団の未来や推し選手の成長にワクワクしたり、ご当地グルメを画面越しに楽しんだり、SNSで他の女子ファンと盛り上がるのもほんと楽しい！DraftやSNSで繋がった観戦仲間とオンラインで実況し合うのも新しい推し活の形だよね。秋の夜長、みんなで観戦トークしながら推しについて語り合う時間も最高✨保存して、次回の連載も楽しみにしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#秋季キャンプ",
+    "#観戦仲間",
+    "#推し活",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, young Japanese women in casual clothing enjoying an autumn baseball practice from stadium seats, chatting and taking photos together, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-11-30/01_cover.jpg",
+    "media/carousel/2026-11-30/02_slide.jpg",
+    "media/carousel/2026-11-30/03_slide.jpg",
+    "media/carousel/2026-11-30/04_slide.jpg",
+    "media/carousel/2026-11-30/05_slide.jpg",
+    "media/carousel/2026-11-30/06_slide.jpg",
+    "media/carousel/2026-11-30/07_cta.jpg"
+  ]
+}
