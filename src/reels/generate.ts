@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { REEL_CATEGORIES, STADIUMS } from "../config/categories.js";
 import { todayJST } from "../config/env.js";
@@ -41,6 +41,15 @@ AI動画生成プロンプトのエキスパートです。
 
 export async function generateReel(): Promise<ReelPlan> {
   const date = todayJST();
+  // 二重実行防止: 今日すでに投稿済み、またはキューがある場合は再生成しない
+  if (existsSync(`posted/reels/${date}.json`)) {
+    console.log(`⏭ 今日は投稿済みのため生成をスキップ: posted/reels/${date}.json`);
+    return JSON.parse(readFileSync(`posted/reels/${date}.json`, "utf-8")) as ReelPlan;
+  }
+  if (existsSync(`queue/reels/${date}.json`)) {
+    console.log(`⏭ 今日のキューが既に存在するため生成をスキップ: queue/reels/${date}.json`);
+    return JSON.parse(readFileSync(`queue/reels/${date}.json`, "utf-8")) as ReelPlan;
+  }
   const category = await selectCategory(REEL_CATEGORIES, "reel");
   const strategy = loadStrategy();
   const stadium = STADIUMS[Math.floor(Math.random() * STADIUMS.length)];
