@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { REEL_CATEGORIES, STADIUMS } from "../config/categories.js";
 import { todayJST } from "../config/env.js";
@@ -14,6 +14,8 @@ export interface ReelPlan {
   hashtags: string[];
   prompts: { kling: string; veo: string; higgsfield: string };
   videoFile: string; // videos/YYYY-MM-DD.mp4
+  stadium?: string; // 舞台の球場名（日本語）
+  startImage?: string; // assets/stadiums/ 配下の実写写真（image-to-video用）
 }
 
 interface AiReel {
@@ -36,6 +38,9 @@ AI動画生成プロンプトのエキスパートです。
 - 【検証不能情報の禁止】価格・値段・売店名・店舗名・営業時間は一切書かない。
   メニュー名は全国的に有名な定番のみ名指しOK、不確かなら「ご当地グルメ」等のジャンル表現にする
 - 動画生成プロンプトには選手名・チームロゴ・文字入りグッズを含めない（文字化け・権利リスク防止）
+- ただし「チームカラー」での表現はOK: ロゴ・文字なしの単色/縦縞トップス、カラータオルなど
+  （例: plain navy and white striped top, plain red towel, no logos or lettering）。
+  推し球団らしさは色で匂わせる
 
 必ずJSONのみで回答してください。`;
 
@@ -54,13 +59,35 @@ export async function generateReel(): Promise<ReelPlan> {
   const strategy = loadStrategy();
   const stadium = STADIUMS[Math.floor(Math.random() * STADIUMS.length)];
 
+  // 球場写真ライブラリ: assets/stadiums/<球場名>/ に写真があれば1枚選び、image-to-videoで使う
+  let startImage: string | undefined;
+  const photoDir = join("assets", "stadiums", stadium.ja);
+  if (existsSync(photoDir)) {
+    const photos = readdirSync(photoDir).filter((f) => /\.(jpe?g|png)$/i.test(f));
+    if (photos.length > 0) {
+      const pick = photos[Math.floor(Math.random() * photos.length)];
+      startImage = `assets/stadiums/${stadium.ja}/${pick}`;
+      console.log(`📷 実写写真を起点に生成: ${startImage}`);
+    }
+  }
+
+  const photoNote = startImage
+    ? `
+
+# 実写写真を起点にした動画生成（重要）
+実際に${stadium.ja}で撮影された写真を動画の最初のフレームに使います。
+- scene_description と各プロンプトは「その写真の場面が自然に動き出す」映像として書く
+- カメラの動き・光・空気感・ゆっくりしたパン等の描写を中心にする
+- 写真に写っていない人物や物を大きく新規登場させる指示は書かない`
+    : "";
+
   const user = `今日のリール動画を企画してください。
 
 # カテゴリ
 ${category.name}（${category.hint}）
 
 # 舞台
-${stadium}
+${stadium.en}（${stadium.ja}）${photoNote}
 
 # 運用戦略（必ず反映）
 ${strategy}
@@ -126,6 +153,8 @@ JSONのみで出力: {"caption":"...","verified_notes":"確認結果の要約1�
       higgsfield: ai.higgsfield_prompt,
     },
     videoFile: `videos/${date}.mp4`,
+    stadium: stadium.ja,
+    startImage,
   };
 
   mkdirSync("queue/reels", { recursive: true });

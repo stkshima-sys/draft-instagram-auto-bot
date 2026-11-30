@@ -34,10 +34,11 @@ export const REEL_CATEGORIES: Category[] = [
 ];
 
 /** リール撮影シーン候補（プロンプトに使う球場） */
+/** en: プロンプト用英語名 / ja: 写真ライブラリのフォルダ名（assets/stadiums/<ja>/） */
 export const STADIUMS = [
-  "Tokyo Dome",
-  "Meiji Jingu Stadium",
-  "Yokohama Stadium",
-  "Es Con Field Hokkaido",
-  "PayPay Dome Fukuoka",
+  { en: "Tokyo Dome", ja: "東京ドーム" },
+  { en: "Meiji Jingu Stadium", ja: "神宮球場" },
+  { en: "Yokohama Stadium", ja: "横浜スタジアム" },
+  { en: "Es Con Field Hokkaido", ja: "エスコンフィールド北海道" },
+  { en: "PayPay Dome Fukuoka", ja: "PayPayドーム" },
 ];

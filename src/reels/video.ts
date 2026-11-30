@@ -29,6 +29,16 @@ export async function generateVideo(): Promise<boolean> {
   }
 
   console.log(`🎬 Replicateで動画生成開始: ${env.replicateVideoModel}`);
+  // 実写写真があればimage-to-video（公開rawURL経由で渡す）。無ければtext-to-video
+  const input: Record<string, unknown> = {
+    prompt: plan.prompts.kling,
+    aspect_ratio: "9:16",
+    duration: 10,
+  };
+  if (plan.startImage && existsSync(plan.startImage)) {
+    input.image = `${env.mediaBaseUrl}/${plan.startImage.replace(/\\/g, "/")}`;
+    console.log(`📷 実写写真を起点に生成: ${plan.startImage}`);
+  }
   const create = await fetch(
     `https://api.replicate.com/v1/models/${env.replicateVideoModel}/predictions`,
     {
@@ -38,13 +48,7 @@ export async function generateVideo(): Promise<boolean> {
         "Content-Type": "application/json",
         Prefer: "wait=10",
       },
-      body: JSON.stringify({
-        input: {
-          prompt: plan.prompts.kling,
-          aspect_ratio: "9:16",
-          duration: 10,
-        },
-      }),
+      body: JSON.stringify({ input }),
     },
   );
   if (!create.ok) throw new Error(`Replicate起動失敗: ${create.status} ${await create.text()}`);
