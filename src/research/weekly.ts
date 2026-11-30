@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { todayJST } from "../config/env.js";
 import { factCheckJSON } from "../lib/openai.js";
@@ -12,6 +12,79 @@ interface ResearchReport {
   competitors: { name: string; insight: string }[];
   buzz_formats: { format: string; why: string }[];
   action_ideas: string[];
+}
+
+export interface VerifiedEvent {
+  name: string; // イベント名（公式名称）
+  place: string; // 球団・球場・場所
+  period: string; // 開催期間（公式発表どおり）
+  source_url: string; // 根拠となる公式URL
+  note: string; // 女子ファン向けの見どころ1行
+}
+
+export const EVENTS_FILE = "prompts/確認済みイベント.json";
+
+/** 公式確認済みイベントを読み込む（8日より古いリストは使わない） */
+export function loadVerifiedEvents(): VerifiedEvent[] {
+  if (!existsSync(EVENTS_FILE)) return [];
+  try {
+    const data = JSON.parse(readFileSync(EVENTS_FILE, "utf-8")) as { updated: string; events: VerifiedEvent[] };
+    const age = (Date.now() - new Date(`${data.updated}T00:00:00+09:00`).getTime()) / (24 * 3600 * 1000);
+    return age <= 8 && Array.isArray(data.events) ? data.events : [];
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * 公式発表済みイベントの収集（毎週月曜）: Web検索で球団・球場の公式サイトから
+ * 実在確認できたイベントだけをリスト化する。投稿生成はこのリストにあるイベントだけ
+ * 名称・期間を書いてよい（リスト外は従来どおり断定禁止）。
+ */
+export async function collectEvents(): Promise<void> {
+  const date = todayJST();
+  if (existsSync(EVENTS_FILE)) {
+    try {
+      const cur = JSON.parse(readFileSync(EVENTS_FILE, "utf-8")) as { updated: string };
+      if (cur.updated === date) {
+        console.log("⏭ 今日のイベント収集は実行済みのためスキップします");
+        return;
+      }
+    } catch { /* 壊れていれば作り直す */ }
+  }
+
+  const res = await factCheckJSON<{ events: VerifiedEvent[] }>(
+    `あなたは日本のプロ野球イベント情報のリサーチャーです。Web検索を使い、
+現在公式に発表・開催中・開催予定のイベントを調査してください。今日は${date}です。
+必ず球団公式サイト・球場公式サイト・イベント公式サイトを根拠とし、
+公式情報で確認できたものだけをJSONで報告してください。`,
+    `18〜30歳の野球好き女性が興味を持ちそうな、公式発表済みのイベントを5〜10件集めてください。
+
+対象: 球団ファンフェスタ、球場イベント、球場グルメイベント、コラボカフェ、
+POP UPストア、展示イベント、春季キャンプの見学情報 など
+
+ルール:
+- 公式サイトで確認できたイベントのみ。source_urlは公式ドメインのURLにする
+- periodは公式発表どおりに書く（不明確なら「公式サイト参照」と書く）
+- 価格・チケット代は書かない
+- 確認できるイベントが少なければ件数が少なくてもよい。1件も無ければ空配列
+
+JSON形式:
+{"events":[{"name":"...","place":"...","period":"...","source_url":"https://...","note":"女子ファン向け見どころ1行"}]}`,
+  );
+
+  const events = res?.events?.filter((e) => e.name && e.source_url) ?? [];
+  writeFileSync(EVENTS_FILE, JSON.stringify({ updated: date, events }, null, 2), "utf-8");
+  console.log(`✅ 公式確認済みイベント: ${events.length}件を保存（${EVENTS_FILE}）`);
+
+  if (events.length > 0) {
+    await ensureSheet(RESEARCH_SHEET, RESEARCH_HEADER);
+    await appendRows(RESEARCH_SHEET, [[
+      date,
+      "公式イベント",
+      events.map((e) => `• ${e.name}（${e.place} / ${e.period}）${e.note}`).join("\n"),
+    ]]);
+  }
 }
 
 /**

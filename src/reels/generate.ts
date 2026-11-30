@@ -5,6 +5,7 @@ import { todayJST } from "../config/env.js";
 import { chatJSON, factCheckJSON } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
 import { loadSeriesFor } from "../planner/series.js";
+import { loadVerifiedEvents } from "../research/weekly.js";
 import { readRows, POSTS_SHEET } from "../lib/sheets.js";
 
 export interface ReelPlan {
@@ -36,6 +37,8 @@ AI動画生成プロンプトのエキスパートです。
 
 【実在性ルール（厳守）】
 - キャプションで選手名・チーム名・球場名・イベント名に言及する場合は、実在するものだけを使う
+- イベントは「公式確認済みイベント」として渡されたものだけ名称・期間を書いてよい
+  （使う場合は「最新情報は公式サイトでチェック」を添える）。リスト外のイベントは断定しない
 - 架空の選手名・チーム名・成績・日程を絶対に作らない。確信がない固有名詞は「推し選手」等の一般表現にする
 - 【検証不能情報の禁止】価格・値段・売店名・店舗名・営業時間は一切書かない。
   メニュー名は全国的に有名な定番のみ名指しOK、不確かなら「ご当地グルメ」等のジャンル表現にする
@@ -104,10 +107,18 @@ export async function generateReel(): Promise<ReelPlan> {
 - 内容は第${series.no}回のトピックに絞る`
     : "";
 
+  const events = loadVerifiedEvents();
+  const eventsNote = events.length > 0
+    ? `
+
+# 公式確認済みイベント（実在確認済み。今日のトピックに自然に絡められる場合だけ使ってよい）
+${events.map((e) => `- ${e.name}（${e.place} / ${e.period}）: ${e.note}`).join("\n")}`
+    : "";
+
   const user = `今日のリール動画を企画してください。
 
 # カテゴリ
-${category.name}（${category.hint}）${seriesNote}
+${category.name}（${category.hint}）${seriesNote}${eventsNote}
 
 # 過去の投稿タイトル（これらと似た切り口は禁止）
 ${recentTitles.join(" / ") || "（なし）"}

@@ -33,6 +33,9 @@ jobs:
       - name: リサーチ部（Web検索で市場調査）
         run: npm run research
 
+      - name: リサーチ部（公式イベント収集）
+        run: npm run events
+
       - name: 週次分析＋改善方針の更新
         run: npm run weekly
 

@@ -2,6 +2,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { todayJST } from "../config/env.js";
 import { chatJSON } from "../lib/openai.js";
 import { readRows, POSTS_SHEET } from "../lib/sheets.js";
+import { loadVerifiedEvents } from "../research/weekly.js";
 
 export const SERIES_FILE = "prompts/今週の編成.json";
 
@@ -102,6 +103,9 @@ export async function generateSeries(): Promise<void> {
 - reel: 各日のリール回のトピック。同じシリーズテーマに沿った、動画映えする内容（Vlog風・あるある・紹介系）
 - カルーセルとリールで同日に全く同じトピックは避ける（関連はOK）
 - 実在性ルール: 架空の選手名・チーム名・イベントを前提にしない。価格・売店名は使わない
+
+# 公式確認済みイベント（実在確認済み。連載トピックに組み込んでよい。リスト外のイベントは使わない）
+${loadVerifiedEvents().map((e) => `- ${e.name}（${e.place} / ${e.period}）: ${e.note}`).join("\n") || "（なし）"}
 
 # 市場リサーチ
 ${research.slice(0, 3000)}

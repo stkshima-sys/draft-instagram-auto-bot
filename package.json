@@ -17,6 +17,7 @@
     "weekly": "tsx src/scheduler/weekly.ts",
     "research": "tsx src/scheduler/research.ts",
     "series": "tsx src/scheduler/series.ts",
+    "events": "tsx src/scheduler/events.ts",
     "secretary": "tsx src/scheduler/secretary.ts",
     "typecheck": "tsc --noEmit"
   },

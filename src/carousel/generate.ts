@@ -5,6 +5,7 @@ import { todayJST } from "../config/env.js";
 import { chatJSON, factCheckJSON, generateImage } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
 import { loadSeriesFor } from "../planner/series.js";
+import { loadVerifiedEvents } from "../research/weekly.js";
 import { readRows, POSTS_SHEET } from "../lib/sheets.js";
 import { renderCover, renderContent, renderCTA } from "./render.js";
 
@@ -39,8 +40,9 @@ const SYSTEM = `あなたは日本のプロ野球好き女性(18〜30歳)向けI
   場所の説明は「場内の売店で」程度にとどめる
 - メニュー名は全国的に有名な定番（例: 甲子園カレー）のみ名指しOK。少しでも不確かなら
   「ご当地グルメ」「名物弁当」のようなジャンル表現にする
-- 日付・期間が関わる情報（イベント・キャンペーン）は「開催されることがある」のような
-  断定を避けた表現にし、「最新情報は公式サイトで」と添える
+- イベント・キャンペーンは、ユーザーから「公式確認済みイベント」として渡されたものだけ
+  名称・場所・期間を書いてよい（公式発表どおりに書き、必ず「最新情報は公式サイトでチェック」と添える）。
+  リストに無いイベントは「開催されることがある」のような断定を避けた表現にとどめる
 
 必ずJSONのみで回答してください。`;
 
@@ -82,10 +84,19 @@ export async function generateCarousel(): Promise<CarouselPlan | null> {
 - キャプション冒頭で連載であることに触れ、前後の回も見たくなる一言を入れる`
     : "";
 
+  const events = loadVerifiedEvents();
+  const eventsNote = events.length > 0
+    ? `
+
+# 公式確認済みイベント（実在確認済み。名称・場所・期間はこの通りにのみ書いてよい。
+# 今日のトピックに自然に絡められる場合だけ使い、使う場合は「最新情報は公式サイトでチェック」を添える）
+${events.map((e) => `- ${e.name}（${e.place} / ${e.period}）: ${e.note}`).join("\n")}`
+    : "";
+
   const user = `今日のカルーセル投稿を作成してください。
 
 # カテゴリ
-${category.name}（${category.hint}）${seriesNote}
+${category.name}（${category.hint}）${seriesNote}${eventsNote}
 
 # 過去の投稿タイトル（これらと似た切り口・タイトルは禁止）
 ${recentTitles.join(" / ") || "（なし）"}
@@ -144,6 +155,7 @@ JSON形式:
   検証対象外とし、言及やCTAは一字一句そのまま残す（書き換え禁止）
 - 公式または信頼できる情報源で実在確認できた固有名詞 → そのまま残す
 - 確認できなかった固有名詞 → 「ご当地グルメ」「名物メニュー」のような一般表現に書き換える
+- イベント名と開催期間はWeb検索で再確認し、公式で確認できない場合は期間を削って一般表現にする
 - 新しい事実・価格・売店名・営業時間を追加してはいけない
 - 文体・文字数の雰囲気・絵文字・改行構成は元のまま保つ
 - slidesの各image_promptは一切変更せずそのまま返す
