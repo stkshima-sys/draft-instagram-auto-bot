@@ -4,6 +4,8 @@ import { REEL_CATEGORIES, STADIUMS } from "../config/categories.js";
 import { todayJST } from "../config/env.js";
 import { chatJSON, factCheckJSON } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
+import { loadSeriesFor } from "../planner/series.js";
+import { readRows, POSTS_SHEET } from "../lib/sheets.js";
 
 export interface ReelPlan {
   date: string;
@@ -55,9 +57,20 @@ export async function generateReel(): Promise<ReelPlan> {
     console.log(`⏭ 今日のキューが既に存在するため生成をスキップ: queue/reels/${date}.json`);
     return JSON.parse(readFileSync(`queue/reels/${date}.json`, "utf-8")) as ReelPlan;
   }
-  const category = await selectCategory(REEL_CATEGORIES, "reel");
+  // 連載編成があればそれを最優先。無ければ従来のカテゴリ選択
+  const series = loadSeriesFor(date, "reel");
+  const category = series
+    ? { name: `連載:${series.theme}`, hint: series.topic }
+    : await selectCategory(REEL_CATEGORIES, "reel");
   const strategy = loadStrategy();
   const stadium = STADIUMS[Math.floor(Math.random() * STADIUMS.length)];
+
+  // 直近の投稿タイトル（同じ切り口の繰り返しを防ぐ）
+  let recentTitles: string[] = [];
+  try {
+    const rows = await readRows(POSTS_SHEET);
+    recentTitles = rows.slice(-30).map((r) => r.values[4]).filter(Boolean);
+  } catch { /* シート未接続でも続行 */ }
 
   // 球場写真ライブラリ: assets/stadiums/<球場名>/ に写真があれば1枚選び、image-to-videoで使う
   let startImage: string | undefined;
@@ -81,10 +94,23 @@ export async function generateReel(): Promise<ReelPlan> {
 - 写真に写っていない人物や物を大きく新規登場させる指示は書かない`
     : "";
 
+  const seriesNote = series
+    ? `
+
+# 今週の連載企画（最優先で従うこと）
+連載シリーズ名: ${series.theme}
+今日は 第${series.no}回「${series.topic}」
+- キャプションの冒頭付近で連載の第${series.no}回であることに自然に触れる
+- 内容は第${series.no}回のトピックに絞る`
+    : "";
+
   const user = `今日のリール動画を企画してください。
 
 # カテゴリ
-${category.name}（${category.hint}）
+${category.name}（${category.hint}）${seriesNote}
+
+# 過去の投稿タイトル（これらと似た切り口は禁止）
+${recentTitles.join(" / ") || "（なし）"}
 
 # 舞台
 ${stadium.en}（${stadium.ja}）${photoNote}
@@ -103,7 +129,8 @@ ${strategy}
 - scene_description: 映像の流れを日本語で3行
 - caption: 300〜600文字の日本語キャプション。共感重視、コメント誘導。
   最後は必ず「あなたはどれに共感しましたか？」で締める
-- hashtags: 10個
+- hashtags: 3〜5個まで（Instagramの上限は5個）。内容に直結するタグのみ＋必ず #Draftで観戦 を含める。
+  caption内にも「野球観戦」「球場」など検索されやすいキーワードを自然に含める
 - kling_prompt / veo_prompt / higgsfield_prompt: 各AIに最適化した英語プロンプト
   - 共通: vertical 9:16, 10-15s, photorealistic, smartphone-shot look, natural handheld motion,
     Japanese women in their 20s at a Japanese baseball stadium, no text overlays, no AI artifacts
@@ -119,7 +146,7 @@ JSON形式:
   if (!ai.caption.includes("あなたはどれに共感しましたか")) {
     ai.caption = ai.caption.trimEnd() + "\n\nあなたはどれに共感しましたか？";
   }
-  ai.hashtags = (ai.hashtags ?? []).slice(0, 10).map((h) => (h.startsWith("#") ? h : `#${h}`));
+  ai.hashtags = (ai.hashtags ?? []).slice(0, 5).map((h) => (h.startsWith("#") ? h : `#${h}`));
 
   // Web検索によるファクトチェック（キャプションの固有名詞を公式サイトと照合）
   const checked = await factCheckJSON<{ caption: string; verified_notes?: string }>(

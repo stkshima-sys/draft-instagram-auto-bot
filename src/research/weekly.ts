@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { todayJST } from "../config/env.js";
 import { factCheckJSON } from "../lib/openai.js";
@@ -23,6 +23,10 @@ interface ResearchReport {
  */
 export async function weeklyResearch(): Promise<void> {
   const date = todayJST();
+  if (existsSync(join("research", `リサーチ_${date}.md`))) {
+    console.log("⏭ 今日のリサーチは実行済みのためスキップします");
+    return;
+  }
 
   const report = await factCheckJSON<ResearchReport>(
     `あなたはInstagram運用会社の「リサーチ部」のアナリストです。Web検索を使って

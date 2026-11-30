@@ -36,6 +36,9 @@ jobs:
       - name: 週次分析＋改善方針の更新
         run: npm run weekly
 
+      - name: 編成表（今週の連載テーマ決定）
+        run: npm run series
+
       - name: 秘書（社内報＋タスク通知）
         run: npm run secretary
         env:

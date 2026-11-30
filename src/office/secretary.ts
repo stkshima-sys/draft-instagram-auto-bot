@@ -56,6 +56,10 @@ async function createIssueOnce(title: string, body: string): Promise<void> {
  */
 export async function secretaryReport(): Promise<void> {
   const date = todayJST();
+  if (existsSync(join("office", `社内報_${date}.md`))) {
+    console.log("⏭ 今日の社内報は作成済みのためスキップします");
+    return;
+  }
   const ops = readOps();
 
   // --- トークン期限チェック ---

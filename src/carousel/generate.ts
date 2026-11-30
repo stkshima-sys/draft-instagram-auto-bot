@@ -4,6 +4,8 @@ import { CAROUSEL_CATEGORIES } from "../config/categories.js";
 import { todayJST } from "../config/env.js";
 import { chatJSON, factCheckJSON, generateImage } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
+import { loadSeriesFor } from "../planner/series.js";
+import { readRows, POSTS_SHEET } from "../lib/sheets.js";
 import { renderCover, renderContent, renderCTA } from "./render.js";
 
 export interface CarouselPlan {
@@ -55,13 +57,38 @@ export async function generateCarousel(): Promise<CarouselPlan | null> {
     console.log(`⏭ 今日のキューが既に存在するため生成をスキップ: ${existing}`);
     return JSON.parse(readFileSync(existing, "utf-8")) as CarouselPlan;
   }
-  const category = await selectCategory(CAROUSEL_CATEGORIES, "carousel");
+  // 連載編成があればそれを最優先。無ければ従来のカテゴリ選択
+  const series = loadSeriesFor(date, "carousel");
+  const category = series
+    ? { name: `連載:${series.theme}`, hint: series.topic }
+    : await selectCategory(CAROUSEL_CATEGORIES, "carousel");
   const strategy = loadStrategy();
+
+  // 直近の投稿タイトル（同じ切り口の繰り返しを防ぐ）
+  let recentTitles: string[] = [];
+  try {
+    const rows = await readRows(POSTS_SHEET);
+    recentTitles = rows.slice(-30).map((r) => r.values[4]).filter(Boolean);
+  } catch { /* シート未接続でも続行 */ }
+
+  const seriesNote = series
+    ? `
+
+# 今週の連載企画（最優先で従うこと）
+連載シリーズ名: ${series.theme}
+今日は 第${series.no}回「${series.topic}」
+- タイトルに「第${series.no}回」を含める（例: ${series.theme}第${series.no}回）
+- 内容は第${series.no}回のトピックに絞って深掘りする
+- キャプション冒頭で連載であることに触れ、前後の回も見たくなる一言を入れる`
+    : "";
 
   const user = `今日のカルーセル投稿を作成してください。
 
 # カテゴリ
-${category.name}（${category.hint}）
+${category.name}（${category.hint}）${seriesNote}
+
+# 過去の投稿タイトル（これらと似た切り口・タイトルは禁止）
+${recentTitles.join(" / ") || "（なし）"}
 
 # 運用戦略（必ず反映）
 ${strategy}
@@ -82,8 +109,10 @@ ${strategy}
 - title: 表紙タイトル。15〜22文字。数字や「〇選」で保存したくなる表現。
   絵文字・特殊記号は使わない（画像描画で文字化けするため。「！」「？」などの全角記号はOK）
 - caption: 300〜600文字。共感→内容の要約→コメント誘導。自然な日本語、絵文字適度。
+  「野球観戦」「球場」など検索されやすいキーワードを本文に自然に含める（Instagram内検索対策）。
   最後は必ず「あなたはどれに共感しましたか？」で締める（この後にハッシュタグが付く）
-- hashtags: 10個。#野球女子 #プロ野球観戦 など日本語中心、大中小の規模を混ぜる
+- hashtags: 3〜5個まで（Instagramの上限は5個）。投稿内容に直結するタグのみを選び、
+  必ず #Draftで観戦 を1つ含める。無関係な汎用タグ・数稼ぎのタグは禁止
 - cover_image_prompt: 表紙背景用の英語プロンプト。
   日本の球場で楽しむ20代日本人女性のリアルなスマホ写真風。文字は入れない。
   "photorealistic, shot on smartphone, natural lighting, no text" を含める。
@@ -101,7 +130,7 @@ JSON形式:
   if (!ai.caption.includes("あなたはどれに共感しましたか")) {
     ai.caption = ai.caption.trimEnd() + "\n\nあなたはどれに共感しましたか？";
   }
-  ai.hashtags = (ai.hashtags ?? []).slice(0, 10).map((h) => (h.startsWith("#") ? h : `#${h}`));
+  ai.hashtags = (ai.hashtags ?? []).slice(0, 5).map((h) => (h.startsWith("#") ? h : `#${h}`));
 
   // Web検索によるファクトチェック: 固有名詞を球団・球場の公式サイトと照合し、
   // 確認できない記述は一般表現に書き換える。チェック自体が失敗した日は元の内容で続行
