@@ -90,6 +90,15 @@ function toStat(values: string[]): PostStat {
  * 3) 「来週の戦略」を prompts/改善方針.md に上書き → 翌日以降の投稿生成に自動反映
  */
 export async function weeklyAnalysis(): Promise<void> {
+  // 同日の二重実行防止（手動実行後に定時実行が走った場合など）
+  try {
+    const health = await readRows(HEALTH_SHEET);
+    if (health[health.length - 1]?.values[0] === todayJST()) {
+      console.log("⏭ 今日の週次分析は実行済みのためスキップします");
+      return;
+    }
+  } catch { /* シート未作成なら続行 */ }
+
   const rows = await readRows(POSTS_SHEET);
   const stats = rows.map((r) => toStat(r.values)).filter((s) => s.date);
   if (stats.length === 0) {
@@ -150,6 +159,9 @@ export async function weeklyAnalysis(): Promise<void> {
   const currentPolicy = existsSync("prompts/改善方針.md")
     ? readFileSync("prompts/改善方針.md", "utf-8") : "（初回のため無し）";
 
+  const research = existsSync("prompts/リサーチ最新.md")
+    ? readFileSync("prompts/リサーチ最新.md", "utf-8") : "（今週の調査なし）";
+
   const report = await chatText(
     `あなたはInstagramグロースの専門家です。野球観戦仲間マッチング「Draft」の公式アカウント
 （ターゲット: 18〜30歳の野球好き女性、目的: プロフィールリンクからの会員登録増加）の週次分析を行います。
@@ -162,6 +174,9 @@ ${JSON.stringify(summary, null, 2)}
 # 現在の改善方針
 ${currentPolicy}
 
+# 市場リサーチ（リサーチ部の今週の調査。トレンド・競合・バズ形式を戦略に反映すること）
+${research}
+
 # レポート構成（この順で）
 0. 投稿稼働状況（冒頭に必ず記載。予定より投稿が少ない週は「⚠ システム異常の可能性」と目立つ警告を書く）
 1. 今週のサマリー（数字ベース）
@@ -173,7 +188,7 @@ ${currentPolicy}
 7. リール分析
 8. カルーセル分析
 9. 改善案（10個、優先度順、具体的に）
-10. 来週の戦略と投稿テーマ案（曜日別に14投稿分）`,
+10. 来週の戦略と投稿テーマ案（曜日別に14投稿分。市場リサーチのトレンド・バズ形式を取り入れる）`,
   );
 
   const date = todayJST();

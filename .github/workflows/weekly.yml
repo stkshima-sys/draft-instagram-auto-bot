@@ -9,9 +9,17 @@ on:
 jobs:
   weekly:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     permissions:
       contents: write
+      issues: write
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+      GOOGLE_SHEETS_ID: ${{ secrets.GOOGLE_SHEETS_ID }}
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
     steps:
       - uses: actions/checkout@v4
 
@@ -22,21 +30,22 @@ jobs:
 
       - run: npm ci
 
+      - name: リサーチ部（Web検索で市場調査）
+        run: npm run research
+
       - name: 週次分析＋改善方針の更新
         run: npm run weekly
+
+      - name: 秘書（社内報＋タスク通知）
+        run: npm run secretary
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
-          GOOGLE_SHEETS_ID: ${{ secrets.GOOGLE_SHEETS_ID }}
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: レポート・改善方針をコミット
         run: |
           git config user.name "draft-bot"
           git config user.email "bot@draft-match.com"
-          git add reports/ prompts/改善方針.md
-          git commit -m "weekly: $(date -u +%Y-%m-%d) 分析レポート＋改善方針更新" || echo "変更なし"
+          git add reports/ prompts/ research/ office/
+          git commit -m "weekly: $(date -u +%Y-%m-%d) リサーチ＋分析レポート＋社内報" || echo "変更なし"
           git pull --rebase origin main
           git push
