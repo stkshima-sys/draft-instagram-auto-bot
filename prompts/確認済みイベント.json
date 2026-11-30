@@ -1,0 +1,54 @@
+{
+  "updated": "2026-11-30",
+  "events": [
+    {
+      "name": "プロスピA ファンフェスタ 2026シーズン in 大阪",
+      "place": "グランキューブ大阪",
+      "period": "2026年12月26日(土)",
+      "source_url": "https://www.konami.com/games/prospi_a/fanfesta/",
+      "note": "ゲームファン向けのライブステージ・大会で推し選手や声優を身近に感じられる楽しさ"
+    },
+    {
+      "name": "ジャイアンツ・ファンフェスタ2026 Presented by Fanatics",
+      "place": "東京ドーム",
+      "period": "2026年11月23日(月・祝)",
+      "source_url": "https://giantsfanfesta.com/",
+      "note": "選手対抗野球対決（坂本勇人監督率いる野手チーム vs 田中将大監督率いる投手チーム）が見どころ"
+    },
+    {
+      "name": "中日ドラゴンズ ファンフェスタ2026",
+      "place": "バンテリンドーム ナゴヤ",
+      "period": "2026年11月21日(土)",
+      "source_url": "https://dragons.jp/news/2026/fanfesta-eventdetails.php",
+      "note": "ミレニアル世代軍 vs Z世代軍の対決や選手との交流イベントが楽しめる"
+    },
+    {
+      "name": "埼玉西武ライオンズ 春季キャンプ ウォーミングアップ見学会等",
+      "place": "南郷スタジアム（宮崎県）",
+      "period": "2026年2月1日(日)〜23日(月・祝)（休養日除く）",
+      "source_url": "https://www.seibulions.jp/team/camp/event/",
+      "note": "グラウンド内で選手のウォーミングアップを間近で体験できる特別感"
+    },
+    {
+      "name": "横浜DeNAベイスターズ 春季キャンプ 特別体験・練習見学チケット販売",
+      "place": "宜野湾（沖縄）",
+      "period": "2026年2月1日(日)、2月7日(土)、2月8日(日)",
+      "source_url": "https://sp.baystars.co.jp/team/camp/sp2026/",
+      "note": "ブルペンや室内練習場での間近な練習見学で、投球の迫力を直に感じられる"
+    },
+    {
+      "name": "読売巨人軍 春季那覇キャンプ＆長嶋茂雄追悼展示",
+      "place": "沖縄セルラースタジアム那覇・パレットくもじ（那覇市）",
+      "period": "キャンプ：2026年2月14日(土)〜3月1日(日)（休養日あり）／追悼展示：同期間",
+      "source_url": "https://www.city.naha.okinawa.jp/kankou-bunka/kankou/1003492/1010856.html",
+      "note": "キャンプ見学に加え、巨人伝説・長嶋茂雄の追悼展示で球史を感じる学びも"
+    },
+    {
+      "name": "オリックス・バファローズ 春季キャンプ ステージパフォーマンス",
+      "place": "宮崎（春季キャンプ地）",
+      "period": "2026年2月1日(日)、2月7日(土)、2月8日(日)、2月14日(土)、2月15日(日)、2月21日(土)、2月22日(日)、2月23日(月・祝)",
+      "source_url": "https://www.buffaloes.co.jp/team/camp/2026spring/highlight.html",
+      "note": "マスコット・BsGravityの登場やステージパフォーマンスでかわいさと賑わいが魅力"
+    }
+  ]
+}
