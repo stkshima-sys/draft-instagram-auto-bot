@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "連載第2回｜野球女子が語る“FA補強でワクワクした瞬間”ショートインタビュー",
+  "scene": "神宮球場の観客席で、20代女性2人が推しのチームカラーアイテムを身につけて試合前の雰囲気にワクワク。片手にドリンクを持って乾杯しながら、“FA補強で一番ときめいた瞬間”を笑顔で語りあう。最後はスマホで自撮りしながら盛り上がる姿で締める。",
+  "caption": "【連載第2回｜キャンプ前夜女子会】野球好き女子って、オフシーズンも推し活が止まらないよね。今回は『FA補強でワクワクした瞬間』をテーマに女子たちの本音トークをお届け！「あの発表通知がきた瞬間、スマホ片手に叫んじゃった」「推し球団のカラーのグッズを思わず新調しちゃった」…キャンプ直前は毎年“妄想オーダー会議”で盛り上がっちゃうよね。実は、仲間と語り合うと知らなかった選手の魅力や、新しい応援ポイントも見つけられて一層楽しみに！観戦仲間がいれば、春季キャンプの現地体験やイベントも、もっとワクワク。そんな「野球観戦仲間を見つけて楽しむ」Draftもぜひチェックしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#推し活",
+    "#Draftで観戦",
+    "#観戦仲間"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, natural smartphone video look. Two Japanese women in their 20s, smiling and chatting at the spectator seats of Meiji Jingu Stadium, each wearing plain tops and accessories in their favorite team colors (e.g. navy and white stripes, plain red towel, with no logos or lettering). One holds a drink, and they do a cheerful kanpai, talking excitedly about their favorite team's FA signings. Natural, candid handheld camera movement following their expressions, ending with them taking a selfie together, lively stadium background.",
+    "veo": "Vertical 9:16, photorealistic, authentic smartphone video style. 0-5s: Two Japanese women in their 20s are sitting together in Meiji Jingu Stadium stands, laughing and showing each other their drinks, with plain team color accessories. 5-10s: One excitedly gestures while talking about their excitement for new FA signings, both smile and nod, crowd and stadium atmosphere in the background. 10-15s: They bring their faces close for a fun selfie moment, making playful peace signs, the scene ending on their cheerful faces and the vibrant stadium.",
+    "higgsfield": "Vertical 9:16, photorealistic, handheld camera. Start with a slow push-in toward two Japanese women in their 20s chatting energetically in the stadium stands, capturing their smiling faces and hand movements. Use a slight pan left and right as they toast their drinks and laugh, then move to a close-up as they lean in for a selfie, staying handheld and slightly shaky for realism. No visible logos, lettering, or text overlays, stadium background full of atmosphere."
+  },
+  "videoFile": "videos/2026-12-01.mp4",
+  "stadium": "神宮球場"
+}
