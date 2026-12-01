@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "女子が盛り上がる！FA＆補強最新動向5ポイント",
+  "slides": [
+    {
+      "heading": "女子会が盛り上がる理由",
+      "body": "FAや新戦力の話題は推し球団の今後に直結で、女子同士の会話もつい熱くなるよね。誰が移籍するのか、どんな補強になるのか、ドキドキしながら語り合う時間が最高の瞬間！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their twenties sitting in a casual café or home setting, animatedly chatting with drinks and snacks, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推しの行方でSNSが大盛り上がり",
+      "body": "FA移籍や新加入のニュースが出ると、SNSのタイムラインが“推しどうなる!?”で盛り上がる。好きな選手の行方を語り合ったり、ファン同士ハッシュタグで感想をシェアするのも楽しみ方のひとつだよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese young woman happily scrolling and posting on her smartphone, cozy room background, open laptop and notebook nearby, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "女子トークで盛り上がる補強考察",
+      "body": "補強ポイントを女子同士で分析するのも盛り上がるコツ！投手？外野？それともキャッチャー？みんなの“ここ強化してほしい”トークは推し活の醍醐味。情報交換でさらに球団愛が深まるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their twenties discussing and pointing at a baseball field diagram or notes, relaxed and cheerful setting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地＆SNSで盛り上がるポイント",
+      "body": "春季キャンプのウォーミングアップ見学や特別体験は、新戦力の雰囲気を間近で感じられてわくわく！SNSでは現地組のレポや写真が話題になりやすいよ。最新情報は公式サイトでチェックするのがおすすめ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women at a baseball stadium watching players warm up from close seats, taking photos with smartphones, bright and lively atmosphere, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間と語り合う楽しさ",
+      "body": "推しチームの補強や移籍話は、同じ熱量の観戦仲間と語り合うのが一番盛り上がる！SNSで盛り上がったあと“次は一緒に現地観戦しよう”と約束するのも、野球女子の新たな楽しみ方だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, group of Japanese women in casual stadium attire (cap, T-shirt, sneakers) chatting and laughing together in stadium seats, happy and connected mood, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "＼連載「キャンプ前夜女子会」第2回！／今回は【FA＆補強動向で女子が盛り上がる理由】とその楽しみ方にフォーカス。推し球団の新戦力や移籍話は、女子同士SNSや現地で語り合うだけでワクワクが止まらないよね。現地キャンプの見学会（最新情報は公式サイトでチェック）も話題だし、SNSで推しの行方や補強ポイントを語り合うのも醍醐味。観戦仲間と憶測トークしたり、ハッシュタグで情報交換するだけで野球のオフシーズンも盛り上がる！みんなの“ここが気になる！”で盛り上がるあの瞬間を大切にしながら、次回も楽しみにしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#プロ野球",
+    "#観戦仲間",
+    "#推し活"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their twenties at a baseball stadium, smiling, walking together along the concourse or sitting in unbranded seats, casual clothing (cap, T-shirt, sneakers), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-01/01_cover.jpg",
+    "media/carousel/2026-12-01/02_slide.jpg",
+    "media/carousel/2026-12-01/03_slide.jpg",
+    "media/carousel/2026-12-01/04_slide.jpg",
+    "media/carousel/2026-12-01/05_slide.jpg",
+    "media/carousel/2026-12-01/06_slide.jpg",
+    "media/carousel/2026-12-01/07_cta.jpg"
+  ]
+}
