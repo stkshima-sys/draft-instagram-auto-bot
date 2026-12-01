@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "秋季キャンプ女子あるある7選 第3回",
+  "slides": [
+    {
+      "heading": "推しの新フォーム発見の瞬間",
+      "body": "キャンプ限定の新しいフォームや練習ルーティンを発見するのが女子の楽しみポイント！いつもと違う表情や仕草に「え、そこ変えてきたの？」と盛り上がりがち。友達と語り合うのも醍醐味。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their twenties excitedly pointing at a baseball player warming up, natural casual stadium outfits, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し選手以外に推し増ししがち",
+      "body": "キャンプで意外な選手の素顔を知って「いつの間にか気になる存在に…」なんてことも。普段見ない選手の努力や素朴な一面に胸キュンして、新たな観戦仲間と推しトークが止まらない！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women chatting and pointing at multiple baseball players during practice, casual stadium scenery, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "カメラロールが推しだらけになる",
+      "body": "2m刻みで立ち止まって写真を撮るのは女子会あるある！新しい練習メニューや表情、フォームの変化など、推しの進化を一枚も逃したくなくて気づけばスマホの容量が…！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of women holding smartphones taking pictures at a baseball field, energetic atmosphere, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "球場グルメと一緒に推しを語り合う",
+      "body": "秋季キャンプの休憩時間は、友達とご当地グルメや名物弁当をシェアしつつ、推しの話で大盛り上がり！ついつい食レポも写真に収めて、SNS映えも忘れないのが女子ポイント。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women sharing bento and snacks at stadium seats, talking and laughing, casual outfits, food close-up, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦コーデにもこだわりたい",
+      "body": "日差し対策にキャップ、歩きやすいスニーカー、推しカラーのウェアなど秋キャンプはおしゃれと機能性両立コーデで参戦！仲間のコーデを褒め合うのもテンションUPの秘訣。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of Japanese women in smart casual stadium outfits: caps, sneakers, pastel color tops, no team logos, plain clothing, autumn vibe, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活の新友達と盛り上がる",
+      "body": "SNSで知り合った観戦仲間やDraftで繋がった友達と「キャンプ現地」で初めて会うのも秋季ならでは！推しの話はもちろん、現地ならではの発見を語り合うのが醍醐味だよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women meeting and talking happily in a stadium or training ground, natural friendly poses, casual outfits, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "🏕️連載「キャンプ前夜女子会」第3回！秋季キャンプあるある女子目線7連発をお届けします。推しの新たな魅力を発見したり、新しい仲間ができたり…オフシーズンでも盛り上がれるヒントが満載！仲間と推しトークで盛り上がりたい人には絶対保存の内容です。コーデやグルメ、推し増し…あなたはいくつ共感した？Draftなら“一緒に楽しめる観戦仲間”が見つかるかも。前回はFA補強トーク、来週はキャンプの現地あるある予定なのでフォロー＆保存も忘れずに。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#キャンプあるある",
+    "#推し活女子",
+    "#野球観戦仲間",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, smiling Japanese women in their twenties enjoying a baseball training camp scene, casual autumn stadium outfits, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-02/01_cover.jpg",
+    "media/carousel/2026-12-02/02_slide.jpg",
+    "media/carousel/2026-12-02/03_slide.jpg",
+    "media/carousel/2026-12-02/04_slide.jpg",
+    "media/carousel/2026-12-02/05_slide.jpg",
+    "media/carousel/2026-12-02/06_slide.jpg",
+    "media/carousel/2026-12-02/07_slide.jpg",
+    "media/carousel/2026-12-02/08_cta.jpg"
+  ]
+}
