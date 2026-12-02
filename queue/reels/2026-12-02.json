@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "キャンプ前夜女子会#3｜キャンプ映像で見つけた！推し選手の素顔BEST3",
+  "scene": "神宮球場の観客席で女子3人がスマホを囲んでキャンプ映像を見ながら盛り上がる。推し選手の素顔シーンで笑顔ではしゃぎ、おすすめポイントを語り合う。最後は球場グルメを手に乾杯して「今年も推し活がんばろ！」と盛り上がる。",
+  "caption": "【連載第3回】キャンプ前夜女子会にようこそ！今回は「キャンプ映像で見つけた！推し選手の素顔BEST3」をテーマに、神宮球場の観客席からお届けします。キャンプってグラウンドでの真剣な表情だけじゃなくて、意外な一面や素顔が見られるから毎年ワクワクしちゃうよね。推しが仲間とふざけあってたり、手を振ってくれる瞬間…思わず画面越しにきゅんとしがち。女子会中は「ねえ見て！この笑顔最高」「私の推し、ストレッチ中の無邪気さがガチで尊い」なんて盛り上がりが止まらない！春季キャンプの公式見学会や特別体験イベントも開催予定だから、最新情報は必ず公式サイトでチェックしてね。仲間と語り合うだけで、キャンプ気分が何倍も楽しくなるからオフシーズンも推し活が止まらない…💕みんなの“推し素顔エピソード”もコメントでシェアしてね！観戦仲間探しは、ぜひ #Draftで観戦 を活用しよう。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#推し活",
+    "#キャンプシーズン",
+    "#球場グルメ"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10–15s, photorealistic, looks like natural smartphone footage. Three Japanese women in their 20s are sitting in the spectator stands at a Japanese baseball stadium. They are gathered together, holding a smartphone, laughing and talking as they watch baseball camp highlights. They show excited reactions, sometimes pointing at the screen or mimicking player gestures. The background shows stands and the field. At the end, they hold up food and drinks (like classic stadium snacks) and do a cheerful toast. No logos, no text, emphasize team colors in clothing (like plain navy or white striped tops, plain color towels). Natural handheld camera, light motion, candid expressions.",
+    "veo": "vertical 9:16, photorealistic, 10–15s, smartphone-shot look, natural handheld. 0–5s: Three Japanese women in their 20s seated in the stadium stands, huddling together as they watch baseball camp footage on a smartphone, smiling and reacting with surprise and joy. 5–10s: Close-up of their hands passing the phone, one imitating a player’s funny gesture, friends laughing, team colors visible in clothing. 10–15s: All three hold up stadium snacks and drinks, say 'cheers' and laugh, background shows the field and crowd, warm, lively energy.",
+    "higgsfield": "Vertical 9:16, photorealistic, smartphone-shot style. Handheld camera with light, natural movement throughout. Start with a slow push-in on three Japanese women in their 20s, sitting in ballpark stands, watching a smartphone together and laughing. Brief pan to show close-up of their happy faces and hands. End with a gentle pull-back as they raise food and drinks for a toast, capturing the stadium vibe and joyful group dynamics. No logos or text, focus on natural candid expressions and team-colored casual wear."
+  },
+  "videoFile": "videos/2026-12-02.mp4",
+  "stadium": "神宮球場"
+}
