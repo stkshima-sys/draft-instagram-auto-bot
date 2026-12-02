@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "春季キャンプ準備女子の必須計画＆持ち物リスト7選",
+  "slides": [
+    {
+      "heading": "1. キャンプの観戦計画を立てる",
+      "body": "スケジュールと現地情報を事前にリサーチ！春季キャンプは開放感たっぷりで推し選手の練習を間近に見られるチャンス。行く日や時間、見学エリアも現地の公式情報で要チェックだよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, Japanese baseball stadium viewing area from behind young Japanese women planning with smartphones and notebooks"
+    },
+    {
+      "heading": "2. 持ち物リストはこれ！",
+      "body": "現地は意外と日差しが強いこともあるので、帽子・サングラス・日焼け止めは必須！タオルやウェットティッシュ、折り畳みレジャーシートも便利。推し色コーデの参考にもおすすめだよ✨",
+      "image_prompt": "flat lay, top-down view of essential items: baseball cap, sunglasses, sunscreen, towel, wet wipes, compact leisure sheet, pastel colors, photorealistic, shot on smartphone, natural lighting, no text, no logos, no readable characters"
+    },
+    {
+      "heading": "3. あると便利な女子アイテム",
+      "body": "ポータブル充電器や小さめのポシェット、持ち運びしやすい折りたたみ傘も持っていくと安心。急な天気の変化や思いがけない写真タイムにも大活躍！",
+      "image_prompt": "flat lay, top-down view of handy items: portable battery, small pouch, folding umbrella, smartphone, pastel and neutral tones, photorealistic, shot on smartphone, natural lighting, no text, no logos"
+    },
+    {
+      "heading": "4. キャンプ地ならではの楽しみ方",
+      "body": "グラウンド周辺のご当地グルメや、ウォーミングアップ見学など、春季キャンプならではの体験が盛りだくさん！埼玉西武ライオンズや横浜DeNAベイスターズの見学イベントは要注目。最新情報は公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, two Japanese women enjoying local food and watching pro baseball in sunny open-air stadium during spring camp"
+    },
+    {
+      "heading": "5. 観戦仲間と情報をシェア",
+      "body": "一緒に行く観戦仲間とは事前に集合場所や持ち物をシェアしておくと安心！SNSで現地の最新情報や混雑状況をチェック＆共有して、安全で快適な推し活をしよう。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, Japanese women group looking at mobile phones and smiling at a baseball stadium"
+    }
+  ],
+  "caption": "連載『キャンプ前夜女子会』第4回、今回は春季キャンプ準備の「保存版」！前の回も気になる方はぜひチェックしてね。野球観戦、春キャンプ限定の推し活、そして思い出づくりに向けて、計画や持ち物選びは意外と大切。公式イベントも増える春、帽子・日焼け止め・充電器など女子に嬉しいアイテムが大活躍。さらに現地のご当地グルメや、埼玉西武ライオンズや横浜DeNAベイスターズの特別見学イベントもあるので、最新の公式情報は必ずチェックして！観戦仲間と事前にリストを共有したり、SNSで当日の混雑や天気状況を確認することで、もっと安全＆楽しい推し活になりますよ。保存して、今後のキャンプ観戦や仲間との計画に役立ててね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#春季キャンプ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, Japanese women in their 20s taking photos and enjoying spring baseball camp atmosphere at a Japanese stadium",
+  "images": [
+    "media/carousel/2026-12-03/01_cover.jpg",
+    "media/carousel/2026-12-03/02_slide.jpg",
+    "media/carousel/2026-12-03/03_slide.jpg",
+    "media/carousel/2026-12-03/04_slide.jpg",
+    "media/carousel/2026-12-03/05_slide.jpg",
+    "media/carousel/2026-12-03/06_slide.jpg",
+    "media/carousel/2026-12-03/07_cta.jpg"
+  ]
+}
