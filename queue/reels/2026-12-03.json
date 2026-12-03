@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "連載第4回｜#Draftで見つけた野球女子友達と現地観戦！SNSでつながるワクワク体験",
+  "scene": "神宮球場の観客席で、20代女性2人がカラフルなチームカラートップスで乾杯。試合前の高揚感あふれる笑顔でスマホを見せ合い、SNSで知り合ったきっかけを話している様子。最後は球場グルメをシェアしながら「やっぱ仲間と観戦最高！」のリアクション。",
+  "caption": "キャンプ前夜女子会、連載第4回！今回は『女性ファン同士のSNSつながり紹介！#Draftで見つけた友達』をテーマに、実際にSNSで仲良くなった野球女子友達と一緒に神宮球場へ行ってきたリアルな瞬間をお届けします⚾️✨推し活や野球観戦、グルメ情報など、SNSで趣味が合う仲間を見つけられるのが『Draft』のいいところ。「1人で球場行くの不安…」だったけど、共通の話題で盛り上がれる友達ができて、観戦も何倍も楽しく🎶 一緒に推しの話やグッズ情報、おすすめの球場グルメを共有できるから、前よりもっと野球好きになったよ！知らなかった応援スタイルやコーデも参考になって、おしゃべりが止まらない。野球観戦で「友達が欲しい」「もっと仲間と楽しみたい」って思ってた人、SNSやDraft活用してみて！みんなはどんな風に観戦仲間とつながった？あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦仲間",
+    "#球場グルメ",
+    "#Draftで観戦",
+    "#推し活"
+  ],
+  "prompts": {
+    "kling": "A photorealistic 10-15s vertical smartphone-shot video at a Japanese baseball stadium (Meiji Jingu Stadium). Two Japanese women in their 20s, smiling, wearing plain navy and white striped tops and plain pastel accessories (no logos, no text), sitting in the audience area. First, they show each other their phones, exchanging excitement. Then, they laugh, clink their drinks (plastic cups), and share a piece of classic stadium food. Natural handheld motion with soft sunlight, vivid colors, and a casual, cheerful mood. No text overlays, no AI artifacts.",
+    "veo": "Cut 1 (0-5s): Handheld smartphone shot follows two Japanese women in their 20s as they sit side-by-side in the Meiji Jingu Stadium stands, both looking at their smartphones and smiling in excitement. Cut 2 (5-10s): Close-up as they toast with plastic cups, laughing, with team-colored plain tops visible (no logos or text). Cut 3 (10-15s): They share a classic stadium snack, glance at each other, and look out toward the field, radiating joy and friendship. Lighting is natural, mood is lively and warm.",
+    "higgsfield": "Vertical 9:16, photorealistic. Start with a handheld camera push-in toward two Japanese women in their 20s seated in the audience area of Meiji Jingu Stadium, showing shy smiles as they share their phones. Camera pans slightly as they clink drinks, then gently pushes closer as they share a classic stadium snack and laugh. Lighting bright, atmosphere natural and fun. No team logos, no text, only plain team-colored tops/towels as hints."
+  },
+  "videoFile": "videos/2026-12-03.mp4",
+  "stadium": "神宮球場"
+}
