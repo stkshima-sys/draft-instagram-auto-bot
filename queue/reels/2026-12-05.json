@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "Draftで仲間と初対面！球場女子会エピソード",
+  "scene": "エスコンフィールド北海道の観客席で、20代女性2人が初対面で乾杯。次に、売店で一緒に球場グルメを選ぶ笑顔のシーン。最後は応援タオルを持って楽しそうに観戦する姿で締める。",
+  "caption": "『キャンプ前夜女子会』第6回は、Draftきっかけで観戦仲間と“初めて会った日のリアル”をお届け！「実際に会うまでちょっとドキドキ…」「でも会った瞬間、野球トークが止まらなくてすぐ打ち解けた！」なんて共感の声多数。エスコンフィールド北海道の開放的な雰囲気で、売店グルメやチームカラーのグッズ選びも一緒にワイワイ。1人観戦じゃ味わえない盛り上がりや、推し活エピソードで盛り上がるこの感じ…やっぱり仲間がいるって最高だなって実感する瞬間です。「野球観戦、一緒に楽しめる友達がほしい」そんなあなたも、思い切って一歩踏み出してみて！ #Draftで観戦 でつながった仲間と、今度はどんな思い出ができるか楽しみになるよ。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#観戦仲間",
+    "#球場グルメ",
+    "#エスコンフィールド"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, photorealistic, natural smartphone-shot look, 10-15 seconds. Two Japanese women in their 20s meet for the first time at Es Con Field Hokkaido. They sit in the stadium seats, smiling and clinking paper cups in a friendly toast. Then they walk together through a bustling concourse, laughing and pointing at food stalls. Finally, they return to their seats, each holding a plain team-color towel (no logos or text), cheering and enjoying the game. Handheld camera, some gentle movement as if taken by a friend.",
+    "veo": "9:16, photorealistic, smartphone-shot. 0-5s: Close-up of two Japanese women in their 20s sitting in Es Con Field Hokkaido stands, smiling shyly, then laughing as they toast their drinks. 5-10s: Medium shot as they walk side by side along the concourse, discussing and choosing ballpark food with excitement. 10-15s: Wide shot as they sit together in their seats with plain team-color towels, enthusiastically cheering, with the baseball field in the background. Footage should feel candid and natural.",
+    "higgsfield": "Vertical 9:16, photorealistic, looks like candid smartphone video. Two Japanese women in their 20s meeting for the first time at a Japanese baseball stadium: handheld camera, starts with a slight pan across the stands as they toast drinks; cut to a handheld follow shot walking through the food area, laughing and pointing; ends with a gentle push-in as they wave plain team-colored towels and cheer together, all shots natural and unstaged."
+  },
+  "videoFile": "videos/2026-12-05.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
