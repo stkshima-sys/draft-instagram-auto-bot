@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "キャンプ前夜女子会第5回 SNSで話題！女性ファン交流のコツ＆マナー7選",
+  "slides": [
+    {
+      "heading": "積極発信が仲間を呼ぶ",
+      "body": "自分の推し活や観戦スタイルをSNSで発信すると、同じ趣味の女性ファンと繋がりやすくなります📱最初は簡単な感想や持ち物紹介からでもOK。写真投稿やストーリーズも気軽にチャレンジしてみて！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese woman taking photos with her phone at a baseball stadium, casual clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "褒め合い＆リプで距離縮まる",
+      "body": "いいなと思った投稿には「かわいい」「わかる！」など、共感や褒めリプを送ってみましょう💬小さなリアクションがきっかけで、話しやすい雰囲気が生まれて仲良くなれることが多いですよ♪",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women smiling and chatting over their phones in a stadium seat, casual clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地観戦やイベント体験をシェア",
+      "body": "球場やイベントに行った時は、現地の雰囲気やご当地グルメの写真、友達との思い出をシェアするのがおすすめ！同じイベントに行った人とも盛り上がれるし、新しい女性ファン仲間発見に繋がることも👭",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two young Japanese women enjoying food at a baseball stadium, smiling, stadium seats in the background, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "ネガティブ投稿は控えめに",
+      "body": "熱くなりがちな推し活トークだけど、誤解やトラブルを避けるためにもSNSでの選手や球団批判は控えめが安心。楽しい話題や前向きな感想が一番共感を呼ぶし、優しい女性ファンの輪が広がります✨",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese woman peacefully reflecting while looking at her phone in a stadium, calm atmosphere, casual clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "オフ会や現地集合は慎重に",
+      "body": "SNSで知り合った観戦仲間と初めて会う時は、複数人で集まる、明るい場所で待ち合わせるなど安全第一で！きちんとマナーを守れば、より楽しい野球女子の輪が広がります😊",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, small group of young Japanese women meeting at a baseball stadium entrance, cheerful and casual, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載】キャンプ前夜女子会第5回！今日のテーマは「SNSで話題！女性ファン交流のコツ＆マナー7選」。普段の推し活や現地観戦の様子をSNSで発信していると、自然と同じ趣味の仲間に出会いやすくなるんです。積極的に褒めリプしたり、現地ならではの体験をシェアすることで、距離がぐっと縮まることも…！逆に、ちょっとした言葉が誤解を招くことがあるから、ネガティブ発信には要注意。初めてのオフ会や球場集合も、複数で安全にマナーよくが大事です。SNSで広がる野球女子の輪、あなたももっと楽しんでみませんか？保存して、あとで自分の推し活チェックにもぜひ活用してください。前回の「#Draftで見つけた野球女子友達と現地観戦」投稿も合わせてチェックしてね♪ あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#Draftで観戦",
+    "#プロ野球",
+    "#観戦仲間",
+    "#観戦コーデ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, two young Japanese women at a Japanese baseball stadium, enjoying the stands with casual neutral clothing (no logos), cap and bag visible, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-04/01_cover.jpg",
+    "media/carousel/2026-12-04/02_slide.jpg",
+    "media/carousel/2026-12-04/03_slide.jpg",
+    "media/carousel/2026-12-04/04_slide.jpg",
+    "media/carousel/2026-12-04/05_slide.jpg",
+    "media/carousel/2026-12-04/06_slide.jpg",
+    "media/carousel/2026-12-04/07_cta.jpg"
+  ]
+}
