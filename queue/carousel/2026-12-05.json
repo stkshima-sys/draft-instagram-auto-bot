@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "キャンプ女子会6選 あなたに合う仲間の見つけ方",
+  "slides": [
+    {
+      "heading": "自分に合う女子会タイプを知ろう",
+      "body": "グループでワイワイ盛り上がりたいタイプ？それともじっくり観戦派？まずは自分の楽しみ方や観戦スタイルを考えてみて。Draftなら同じテンションの仲間が見つけやすいよ✨",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s, sitting together in outdoor stadium seats, casual clothing with caps, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "話したい内容で仲間を探すコツ",
+      "body": "推し選手の話や球場グルメ、観戦コーデの情報交換など、女子会ごとに雰囲気が違うから自己紹介で「話したいこと」をしっかり伝えると、気の合う仲間とマッチしやすいよ😊",
+      "image_prompt": "photorealistic, shot on smartphone, top-down view of a table with notebooks, pens, and drinks, Japanese women in their 20s chatting, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "春季キャンプ現地派？配信派？",
+      "body": "現地で熱く応援する派もいれば、配信でゆったり楽しむ派もいるよね。趣味や予定が合う人とDraftでつながると、春季キャンプももっと楽しめるはず！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s watching baseball at a stadium, casual spring jackets, cheering with light snacks, natural sunlight, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "女子会の雰囲気を大事にしよう",
+      "body": "人数やみんなのテンションで雰囲気が全然変わるから、初参加の時はコメントやメッセージで「どんな集まり？」って聞いてみるのもおすすめ👌無理せず自分らしく楽しもう！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s smiling and talking in a park area next to a baseball stadium, relaxed picnic style, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "公式イベント活用で仲が深まる",
+      "body": "例えば春季キャンプ地での特別体験やグラウンド見学は仲間との思い出作りにぴったり。現地集合もDraftの女子会なら安心♪最新情報は各球団の公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, young Japanese women taking group photos with their smartphones outside a Japanese baseball stadium, casual outfits, spring weather, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載『キャンプ前夜女子会』第6回！前回までの投稿もチェックしてくれた？今回のテーマは「Draftでキャンプ仲間を作る！あなたに合う女子会の見つけ方」です。野球観戦仲間が欲しいけど自分に合うグループってどう選ぶ？みんなで盛り上がりたい派も、静かに観たい派も、Draftならきっと気の合う女子仲間が見つかるよ。ポイントは「自分の観戦スタイルに合った仲間探し」と「話したい内容をプロフィールでしっかりアピール」すること。春季キャンプの現地派も配信派も、それぞれの楽しみ方を尊重できるグループが一番！さらにキャンプ地での公式イベントに一緒に行くと、一気に仲も深まるはず。最新イベント情報は公式サイトを必ずチェックしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#プロ野球",
+    "#観戦仲間",
+    "#キャンプ女子会"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, young Japanese women in their 20s enjoying time together at a Japanese baseball stadium, casual spring clothes, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-05/01_cover.jpg",
+    "media/carousel/2026-12-05/02_slide.jpg",
+    "media/carousel/2026-12-05/03_slide.jpg",
+    "media/carousel/2026-12-05/04_slide.jpg",
+    "media/carousel/2026-12-05/05_slide.jpg",
+    "media/carousel/2026-12-05/06_slide.jpg",
+    "media/carousel/2026-12-05/07_cta.jpg"
+  ]
+}
