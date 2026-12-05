@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-06",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "キャンプ前夜女子会#7｜来週が待ちきれない！推しと過ごすワクワク前夜ダイジェスト",
+  "scene": "横浜スタジアムの観客席で、3人の20代女性が推しカラーのタオルや縦縞トップスで乾杯し笑顔。球場グルメを食べながら写真を見せ合い、次のキャンプ応援計画で盛り上がる。夜のスタジアムを背にコソコソ声で“推し選手”への期待を語る。",
+  "caption": "【連載第7回】キャンプ前夜女子会、今回は『来週が待ちきれない！女子で盛り上がる“推しと過ごすキャンプイン前夜”ダイジェスト』です！\n\n気心知れた仲間と“今シーズンこそ推しの活躍が見たい！”って、横浜スタジアムで女子会トークしてきました。みんなでキャンプの公式イベント日を確認したり、「推しと一緒に過ごしてる気分！」って盛り上がったり、球場グルメで乾杯したり🍺このワクワクを誰かと分かち合える瞬間が、実は一番楽しいかも！\n\n「観戦仲間がいなくて不安…」な人も、来週のキャンプ話題をきっかけに声をかけてみると、女子だけで超盛り上がれるはず。推し活や初キャンプ遠征の計画も一緒なら、不安ゼロ！Draftなら、同じ熱量の仲間が見つかるよ。\n\nあなたはどれに共感しましたか？\n\n※本リールに登場するイベントは一部公式サイトで日程を確認してね！",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, photorealistic, natural handheld smartphone video. Three Japanese women in their 20s, sitting together in the stands at a Japanese baseball stadium (Yokohama Stadium), smiling and chatting. Each wears plain team-color-inspired fashion (no logos, no text), such as navy and white stripes, or red towel. They raise drinks and toast, then share ballpark snacks. One shows photos on her smartphone as they laugh. Background: night stadium lights, lively but not crowded. No overlays, no AI artifacts, natural ambient lighting.",
+    "veo": "0-5s: Medium handheld shot of three Japanese women in their 20s sitting in stadium seats at Yokohama Stadium, raising plain team-colored drinks and toasting, all smiling. \n5-10s: Closeup shot of them sharing popular ballpark snacks (like fried chicken, fries) while laughing, one showing her phone screen with baseball photos. Natural candid feel.\n10-15s: Slightly wider shot, as they lean in, chatting and laughing, with the night stadium lights behind them. No text, no logos. Realistic, spontaneous, vertical.",
+    "higgsfield": "Vertical 9:16, handheld camera with slight natural shake and gentle push-in. Start with a medium shot panning slightly as three Japanese women in their 20s toast with drinks in stadium seats (evening, stadium lights visible). Camera pushes in as they laugh, share snacks, and excitedly show each other photos on their phone. End with a soft slow pan as they chat animatedly, expressing anticipation. No overlays, no logos or text, photorealistic."
+  },
+  "videoFile": "videos/2026-12-06.mp4",
+  "stadium": "横浜スタジアム"
+}
