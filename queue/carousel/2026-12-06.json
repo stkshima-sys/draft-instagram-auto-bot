@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "category": "連載:キャンプ前夜女子会",
+  "title": "キャンプ前夜女子会第7回 保存版ワクワク体験談まとめ",
+  "slides": [
+    {
+      "heading": "みんなの“前夜ワクワク”あるある",
+      "body": "キャンプ前夜って気分が高まるよね！推し選手のSNS更新を何度もチェックしたり、明日の観戦コーデや持ち物リストを寝る前まで見直したり…準備中からすでに楽しさ全開な夜の過ごし方、共感ポイント満載。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s sitting on a bed, excitedly scrolling their phones and chatting, soft night lighting, no text, no banners, no uchiwa fans, no team logos or player names on clothing, no readable characters or names anywhere"
+    },
+    {
+      "heading": "女子会で話題の“推し活準備”",
+      "body": "Draftで出会った観戦仲間と、グッズや応援メイク、どのユニフォームを着るか真剣に作戦会議するのが楽しい！タオルやポーチを見せ合って、みんなの推しへの愛が止まらない夜あるある。",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay, neatly arranged items: towel, pouch, cap, nail polish, lipstick, no text, no banners, no uchiwa fans, no team logos or player names on clothing, no readable characters or names anywhere"
+    },
+    {
+      "heading": "過去一ワクワク？現地組の本音トーク",
+      "body": "「明日ついに南郷スタジアム！」とか「朝イチでブルペン行く！」なんてメンバー同士で盛り上がれるのは現地観戦ならでは。遠征女子は荷造りやご当地グルメも話題で、旅の計画で夜が更けがち。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women packing small suitcase with baseball cap, towel, sneakers, snack, hotel room, night lighting, no text, no banners, no uchiwa fans, no team logos or player names on clothing, no readable characters or names anywhere"
+    },
+    {
+      "heading": "「初参加」女子のリアル体験談",
+      "body": "Draftで知り合った新しい観戦仲間と初めて女子会に参加した！みんな優しくて、ひとりで不安だった気持ちが一気にワクワクへ。好きな野球トークで盛り上がれる仲間の存在って本当に心強い。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in casual outfit sitting together in a cozy cafe, cheerful atmosphere, animated chatting, no text, no banners, no uchiwa fans, no team logos or player names on clothing, no readable characters or names anywhere"
+    }
+  ],
+  "caption": "連載「キャンプ前夜女子会」第7回です！みんなキャンプ前夜ってどう過ごしてる？推し選手のSNSをリロードしたり、観戦グッズやコーデを準備したり…ワクワクしすぎて眠れない夜ってあるよね。Draftで出会った仲間と「どのグッズを持ってく？」「朝イチでブルペン行く？」なんて作戦会議するのも女子会ならではの楽しさ。遠征で現地に行くメンバーは、荷造りや現地グルメの話題で深夜まで盛り上がることも。初めて女子会に参加した人の「初対面でも野球トークで自然と打ち解けた！」という声もたくさん届いています。みんなでキャンプ前夜の高揚感をシェアしながら、翌日の楽しみを膨らませてみては？過去の連載回もぜひチェックして保存してね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#観戦仲間",
+    "#プロ野球",
+    "#推し活"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, Japanese women in their 20s smiling and chatting at a stadium seat at dusk, natural lighting, no text, no banners, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-06/01_cover.jpg",
+    "media/carousel/2026-12-06/02_slide.jpg",
+    "media/carousel/2026-12-06/03_slide.jpg",
+    "media/carousel/2026-12-06/04_slide.jpg",
+    "media/carousel/2026-12-06/05_slide.jpg",
+    "media/carousel/2026-12-06/06_cta.jpg"
+  ]
+}
