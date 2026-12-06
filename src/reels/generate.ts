@@ -132,6 +132,11 @@ ${strategy}
 # 動画の条件
 - 10〜15秒、縦型9:16
 - リアル・自然・スマホ撮影風・AI感なし
+- 【AI感排除ルール（最重要）】
+  ・人物の顔のアップは禁止。後ろ姿・横顔・肩越し・手元・遠景の人物のみ（AIの顔は不自然さが出るため）
+  ・綺麗すぎる映像にしない: 映画風の色調補正・スローモーション・完璧な構図を避け、
+    素人がスマホでパッと撮った感じ（手ブレ・多少の逆光・雑踏・ピントの甘さ）を指定する
+  ・動きは日常的な速度・小さなアクションにする（大げさなジェスチャーや同時に複数人が同じ動きをするのはAIっぽい）
 - 登場人物: 20代日本人女性（1〜3人）。笑顔、乾杯、応援、球場グルメ、推し活など
 - 球場の観客席・コンコース・売店などのシーン
 
@@ -143,8 +148,11 @@ ${strategy}
 - hashtags: 3〜5個まで（Instagramの上限は5個）。内容に直結するタグのみ＋必ず #Draftで観戦 を含める。
   caption内にも「野球観戦」「球場」など検索されやすいキーワードを自然に含める
 - kling_prompt / veo_prompt / higgsfield_prompt: 各AIに最適化した英語プロンプト
-  - 共通: vertical 9:16, 10-15s, photorealistic, smartphone-shot look, natural handheld motion,
-    Japanese women in their 20s at a Japanese baseball stadium, no text overlays, no AI artifacts
+  - 共通: vertical 9:16, 10-15s, photorealistic, casual smartphone vlog footage, natural handheld shake,
+    Japanese women in their 20s at a Japanese baseball stadium, no text overlays, no AI artifacts,
+    amateur candid framing, slightly imperfect exposure, natural ambient lighting,
+    people seen from behind or at a distance, no close-up faces, faces turned away or out of focus,
+    no cinematic color grading, no slow motion, everyday small movements
   - Kling: 具体的な被写体・動き・カメラワークを1段落で
   - Veo: シーン構成をカット割り（0-5s / 5-10s / 10-15s）で
   - Higgsfield: カメラモーション指定（handheld, pan, push-inなど）を明示
