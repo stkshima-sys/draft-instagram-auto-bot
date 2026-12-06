@@ -1,6 +1,6 @@
 import { readFileSync, existsSync, mkdirSync, renameSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { env, nowJST } from "../config/env.js";
+import { env, nowJST, todayJST } from "../config/env.js";
 import { createReelContainer, waitForContainer, publish, getPermalink } from "../instagram/client.js";
 import { ensureSheet, appendRow, POSTS_SHEET, POSTS_HEADER } from "../lib/sheets.js";
 import type { ReelPlan } from "./generate.js";
@@ -18,6 +18,7 @@ export async function postReel(): Promise<void> {
   let target: { path: string; plan: ReelPlan } | null = null;
   for (const f of queued) {
     const plan = JSON.parse(readFileSync(join("queue/reels", f), "utf-8")) as ReelPlan;
+    if (plan.date > todayJST()) continue; // 未来日付の企画は予定日まで投稿しない
     if (existsSync(plan.videoFile)) {
       target = { path: join("queue/reels", f), plan };
       break;
