@@ -30,3 +30,12 @@ export function todayJST(): string {
 export function nowJST(): string {
   return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(11, 16);
 }
+
+/** 現在月に合った季節感の説明（画像・動画プロンプトの服装指定用） */
+export function seasonJST(): string {
+  const m = Number(todayJST().slice(5, 7));
+  if (m >= 3 && m <= 5) return `${m}月・春（薄手カーディガン、シャツ、デニム、スニーカーなど春の私服）`;
+  if (m >= 6 && m <= 8) return `${m}月・夏（Tシャツ、ワンピース、キャップ、サンダルなど夏の私服）`;
+  if (m >= 9 && m <= 11) return `${m}月・秋（ニット、ジャケット、ロングスカートなど秋の私服）`;
+  return `${m}月・冬（コート、ニット、マフラーなど冬の私服。屋内ドームのシーンでは上着を脱いだ暖かい室内コーデもOK）`;
+}

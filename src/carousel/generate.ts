@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { CAROUSEL_CATEGORIES } from "../config/categories.js";
-import { todayJST } from "../config/env.js";
+import { todayJST, seasonJST } from "../config/env.js";
 import { chatJSON, factCheckJSON, generateImage } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
 import { loadSeriesFor } from "../planner/series.js";
@@ -98,6 +98,13 @@ ${events.map((e) => `- ${e.name}（${e.place} / ${e.period}）: ${e.note}`).join
 # カテゴリ
 ${category.name}（${category.hint}）${seriesNote}${eventsNote}
 
+# 服装・季節ルール（すべてのimage_promptとcover_image_promptに適用）
+- 人物は「私服」。ユニフォーム風・応援服風の服にはしない
+- シチュエーションに合わせて変化をつける: 観戦しやすいカジュアル（デニム×スニーカー）、
+  デート観戦（ワンピース・きれいめ）、友達同士（トレンドカジュアル）、一人観戦（リラックスコーデ）
+- 季節感: 今は${seasonJST()}。服装・小物をこれに合わせる
+- チームカラーはタオルやバッグなど小物のワンポイントまで（ロゴ・文字なし）
+
 # 過去の投稿タイトル（これらと似た切り口・タイトルは禁止）
 ${recentTitles.join(" / ") || "（なし）"}
 
@@ -111,8 +118,9 @@ ${strategy}
   - image_prompt: そのスライドの内容に合った背景写真用の英語プロンプト。
     cover_image_promptと同じ制約（photorealistic/smartphone/no text/no fan signs/no logos等）を必ず含め、
     見出しの内容が伝わる構図にする。内容タイプ別の構図ルール:
-    ・コーデ/服装の話 → 全身コーデが分かる構図（full-body outfit shot, casual stadium outfit,
-      cap and sneakers visible, plain clothing without logos）。本文にもアイテム名を具体的に列挙する
+    ・コーデ/服装の話 → 全身コーデが分かる構図（full-body outfit shot, plain clothing without logos）。
+      私服コーデにする（ユニフォーム風にしない）。デート観戦・友達同士・一人観戦など
+      シチュエーション別に変化をつけ、下記の服装・季節ルールに合わせる。本文にもアイテム名を具体的に列挙する
     ・持ち物/グッズの話 → アイテムを並べた俯瞰の置き画（flat lay, top-down view of items neatly
       arranged: towel, sunscreen, portable battery, poncho etc.）。本文のアイテムと写真を一致させる
     ・グルメの話 → 食べ物が主役のクローズアップ

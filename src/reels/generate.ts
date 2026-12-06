@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { REEL_CATEGORIES, STADIUMS } from "../config/categories.js";
-import { todayJST } from "../config/env.js";
+import { todayJST, seasonJST } from "../config/env.js";
 import { chatJSON, factCheckJSON } from "../lib/openai.js";
 import { selectCategory, loadStrategy } from "../planner/select.js";
 import { loadSeriesFor } from "../planner/series.js";
@@ -43,9 +43,8 @@ AI動画生成プロンプトのエキスパートです。
 - 【検証不能情報の禁止】価格・値段・売店名・店舗名・営業時間は一切書かない。
   メニュー名は全国的に有名な定番のみ名指しOK、不確かなら「ご当地グルメ」等のジャンル表現にする
 - 動画生成プロンプトには選手名・チームロゴ・文字入りグッズを含めない（文字化け・権利リスク防止）
-- ただし「チームカラー」での表現はOK: ロゴ・文字なしの単色/縦縞トップス、カラータオルなど
-  （例: plain navy and white striped top, plain red towel, no logos or lettering）。
-  推し球団らしさは色で匂わせる
+- 服装は基本「私服」。ユニフォーム風・応援服風の服にはしない。
+  チームカラーはタオルやバッグなど小物のワンポイントまで（ロゴ・文字なし）
 
 必ずJSONのみで回答してください。`;
 
@@ -137,6 +136,12 @@ ${strategy}
   ・綺麗すぎる映像にしない: 映画風の色調補正・スローモーション・完璧な構図を避け、
     素人がスマホでパッと撮った感じ（手ブレ・多少の逆光・雑踏・ピントの甘さ）を指定する
   ・動きは日常的な速度・小さなアクションにする（大げさなジェスチャーや同時に複数人が同じ動きをするのはAIっぽい）
+- 【服装ルール】人物は「私服」。ユニフォーム風・応援服風にしない
+  ・シチュエーションに合わせて毎回変える: 観戦しやすいカジュアル（デニム×スニーカー）、
+    デート観戦（ワンピース・きれいめコーデ）、友達同士（トレンドカジュアル・さりげないリンクコーデ）、
+    一人観戦（リラックスコーデ）など
+  ・季節感: 今は${seasonJST()}。服装・小物をこれに合わせる
+  ・チームカラーはタオルや小物のワンポイントまで（ロゴ・文字なし）
 - 登場人物: 20代日本人女性（1〜3人）。笑顔、乾杯、応援、球場グルメ、推し活など
 - 球場の観客席・コンコース・売店などのシーン
 
