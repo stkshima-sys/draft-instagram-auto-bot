@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第1回 冬の観戦コーデ＆グッズ7選",
+  "slides": [
+    {
+      "heading": "冬の定番！あったか観戦コーデ",
+      "body": "冬の球場は寒さ対策が大事。ロングコートにニット、スヌードや手袋まで揃えるとぬくぬくに！足元はスニーカーで移動も楽々、バッグに推しカラーのタオルを忍ばせると気分も上がるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, full-body winter casual outfit of a Japanese woman in her 20s at a Japanese baseball stadium, wearing a long coat, knit sweater, scarf, gloves, jeans, sneakers, holding a plain tote bag with a towel in the team color (no visible text or logos), natural outdoor lighting, no fan signs, no banners, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "友達観戦はリンク小物で",
+      "body": "女子同士で観戦する日は、色違いのマフラーや帽子でさりげなくお揃いを楽しむのが人気！チームカラーの小物を一人一色で分担して写真映えもバッチリ。",
+      "image_prompt": "photorealistic, shot on smartphone, two Japanese women in their 20s at a Japanese baseball stadium, both in casual winter outfits with different colored scarves and hats (no logos), posing with plain tote bags and small matching accessories, natural lighting, no fan signs, no banners, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "一人観戦のリラックスコーデ",
+      "body": "ひとりでのんびり観戦する日は、ゆるっとしたニットワンピやカーディガンで心地よく。フード付きのアウターや小さめショルダーバッグだと身軽で動きやすい！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s sitting alone in a Japanese baseball stadium wearing a cozy knit dress, hooded coat, and a small plain shoulder bag, relaxed and casual, natural outdoor lighting, no fan signs, no banners, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活におすすめ！グッズTOP3",
+      "body": "観戦仲間とは、推しカラーのタオルやブランケット、ライトなチームカラーのキーホルダーでさりげなく応援するのが今っぽい！普段使いできるシンプルデザインが便利だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay, top-down view of neatly arranged winter baseball watching essentials: plain colored towel, small blanket, simple color keychain, gloves, hand warmer; all with no text, no banners, no logos, natural indoor stadium bench setting, no fan signs, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on items"
+    },
+    {
+      "heading": "ドーム観戦は室内コーデで",
+      "body": "屋内ドーム観戦はひざ掛けや薄手のニット、ボリューム少なめのアウターで調整がコツ！現地で上着を脱いで身軽に楽しむ人が多いよ。足元は冷え対策に厚手ソックス推奨。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s inside a Japanese dome baseball stadium, wearing a thin knit top, light jacket draped over arm, thick socks with sneakers, holding a plain lap blanket, natural indoor stadium lighting, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載】野球girl今週チャレンジ第1回！冬シーズンの野球観戦、どんな服装やグッズで過ごしてる？寒さ対策はもちろん、女子同士でお揃いのマフラーや、推しカラーの小物も今っぽさ満点。屋内ドームでは上着の脱ぎ着もチェックポイント。普段着でさりげなく推し活できるアイテムもたくさん紹介したよ✨一人観戦派も仲間観戦派も、冬の球場で快適＆楽しい時間を過ごしたいよね。次回の連載もお楽しみに！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#野球girl",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese baseball stadium in winter, Japanese women in their 20s dressed in stylish casual winter clothing, enjoying a game, holding plain accessories with subtle team colors, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-07/01_cover.jpg",
+    "media/carousel/2026-12-07/02_slide.jpg",
+    "media/carousel/2026-12-07/03_slide.jpg",
+    "media/carousel/2026-12-07/04_slide.jpg",
+    "media/carousel/2026-12-07/05_slide.jpg",
+    "media/carousel/2026-12-07/06_slide.jpg",
+    "media/carousel/2026-12-07/07_cta.jpg"
+  ]
+}
