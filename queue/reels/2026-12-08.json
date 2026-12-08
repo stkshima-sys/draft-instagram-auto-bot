@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第2回｜冬のエスコンでプロスピAファンフェスタ東京を妄想観戦！",
+  "scene": "エスコンフィールドの観客席で私服の女子2人がスマホ片手におしゃべりしながらイベント予想トーク→コンコースで冬のご当地グルメを手に記念撮影→売店前で「こんなイベント体験してみたいね」と盛り上がる日常感。",
+  "caption": "野球girl今週チャレンジ、第2回は『女子目線で楽しむ！プロスピAファンフェスタ東京現地ダイジェスト』をテーマにお届け！今回はエスコンフィールドの観客席で、来年3月に東京で開催される『プロスピA ファンフェスタ 2027 東京大会』のことを友達とあれこれ妄想しつつ、イベントならではの楽しみ方を女子トーク。推し活グッズでさりげなく盛り上がったり、フォトエリアで映え写真を狙ったり…誰かと一緒だと新しい発見も2倍になるんだよね。球場内の冬グルメを楽しみながら、現地ならではの空気感やイベントのわくわく感を味わえるのも魅力！野球観戦をもっと一緒に楽しみたい人には、『Draft』で観戦仲間探しがイチオシ。次のプロスピAイベントも、最新情報は公式サイトでチェックしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦Vlog",
+    "#プロスピAファンフェスタ",
+    "#エスコンフィールド",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, casual smartphone vlog footage with natural handheld shake. Two Japanese women in their 20s, wearing winter casual clothes (coats, knits), are seated in the stands of a Japanese baseball stadium (Ees Con Field Hokkaido). They are chatting and laughing, holding smartphones, sometimes pointing at the field or showing the phone to each other. Next, they are walking along the concourse, holding local winter snacks, taking casual photos of each other. Then, near a bustling stadium shop, they gesture excitedly, mimicking event ideas and chatting, all filmed candidly from behind or three-quarters view, with no visible faces or AI artifacts.",
+    "veo": "Cut 1 (0-5s): Two Japanese women in their 20s, dressed in stylish winter casual (coats, scarves), sit side by side in the stands of Ees Con Field Hokkaido. They point at their phones, chat animatedly, and look toward the field, filmed from behind and over the shoulder for a candid smartphone effect. Cut 2 (5-10s): The duo strolls along the concourse, laughing as they hold local winter snacks, taking quick, imperfect smartphone photos of each other. The ambient sound of the crowd and stadium atmosphere is felt. Cut 3 (10-15s): In front of a lively stadium shop, they enthusiastically discuss and gesture about event experiences, caught in natural, handheld shots from behind and the side, with no close-up faces, maintaining a real-life, spontaneous vibe.",
+    "higgsfield": "Handheld camera, slightly shaky natural motion throughout. Start with a semi-push-in from behind two Japanese women seated in the stadium stands, then a slow pan as they point at their phones and the field. Cut to steady walking handheld shot along the concourse as they take snack photos. Finish with a lateral handheld move by the stadium shop, capturing the pair gesturing and laughing together, always from behind or side, with normal exposure and ambient winter indoor light."
+  },
+  "videoFile": "videos/2026-12-08.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
