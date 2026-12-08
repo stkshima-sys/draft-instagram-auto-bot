@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "冬の球場で盛り上がる！初心者女子の観戦リアルチェック5選",
+  "slides": [
+    {
+      "heading": "まずは服装チェック！",
+      "body": "冬の球場は意外と冷えることも多いから、コートやニット、マフラーは必須アイテム。屋内でもひざ掛けがあると安心だよ。スニーカーで足元も防寒＆ラクにして、友達と動きやすいカジュアルコーデを楽しもう！🧣",
+      "image_prompt": "photorealistic, full-body shot of three Japanese women in their twenties, dressed in casual winter outfits (coats, jeans, sneakers, knit hats, scarves), chatting together at a Japanese baseball stadium, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "みんなで盛り上がる持ち物リスト",
+      "body": "場内は充電できないことも多いから、モバイルバッテリーは外せない！そのほか応援用のタオルやブランケット、カイロ、手拭き用ウェットティッシュも便利。気軽にシェアできるお菓子があると友達とのトークが弾むよ🍬",
+      "image_prompt": "photorealistic, top-down view flat lay of baseball game essentials neatly arranged: portable battery, blanket, scarf, gloves, towel with no logos, hand warmers, small snacks, wet wipes, all for winter use, shot on smartphone, natural lighting, no text, no fan signs, no readable characters or team logos"
+    },
+    {
+      "heading": "冬こそおすすめ球場グルメ",
+      "body": "冷えた体にはアツアツの球場グルメが最高！冬の定番・名物弁当やあたたかいスープ系、ホットチョコなど、みんなで選んでシェアするのが楽しいよ。推しメニューを見つけて写真も撮っちゃおう🍲",
+      "image_prompt": "photorealistic, close-up shot of hands of two Japanese women holding warm stadium food such as bento boxes and hot soup in a Japanese baseball stadium winter setting, shot on smartphone, natural lighting, no text, no fan signs, no readable characters or team logos"
+    },
+    {
+      "heading": "現地観戦で仲良くなるコツ",
+      "body": "「推し球団どこ？」って聞くとすぐ友達感アップ！野球用語が分からなくても大丈夫。「ルール知ってる？」ってお互いに聞き合ったり、グルメや写真撮影のコツをシェアすると自然に会話がはずむよ😊",
+      "image_prompt": "photorealistic, candid shot of two Japanese women in their twenties, chatting and smiling together in the stands of a Japanese baseball stadium, winter casual clothing, holding smartphones and snacks, shot on smartphone, natural lighting, no text, no fan signs, no banners, no readable characters or team logos"
+    },
+    {
+      "heading": "イベント情報で事前準備！",
+      "body": "観戦前に開催中のイベントをチェックすると現地でさらに楽しめる！例えば「プロスピA ファンフェスタ 2027 東京大会」では最新グッズやステージイベントが体験できるよ。最新情報は公式サイトでチェックしてね📱",
+      "image_prompt": "photorealistic, winter scene of a Japanese woman in her twenties using her smartphone to check event information while sitting in a baseball stadium seat with friends, casual winter clothing, shot on smartphone, natural lighting, no text, no fan signs, no readable characters or team logos"
+    }
+  ],
+  "caption": "【連載】野球girl今週チャレンジ第2回が登場！初心者でも迷わない現地観戦のリアルチェックリスト、今回は冬の球場で友達と盛り上がるコツを深掘りしました。防寒重視の服装や友達と盛り上がる持ち物リスト、みんなで楽しめる球場グルメ、仲良くなるための話題選び、さらに冬でも楽しめるイベント情報もしっかり紹介。観戦仲間と行くときは、事前の準備と小さな気遣いが盛り上がりのポイントです！前回のコーデ編もぜひチェックしてみて。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, Japanese baseball stadium in winter, group of Japanese women in their twenties enjoying the atmosphere, casual winter outfits (coats, scarves, jeans, sneakers)",
+  "images": [
+    "media/carousel/2026-12-08/01_cover.jpg",
+    "media/carousel/2026-12-08/02_slide.jpg",
+    "media/carousel/2026-12-08/03_slide.jpg",
+    "media/carousel/2026-12-08/04_slide.jpg",
+    "media/carousel/2026-12-08/05_slide.jpg",
+    "media/carousel/2026-12-08/06_slide.jpg",
+    "media/carousel/2026-12-08/07_cta.jpg"
+  ]
+}
