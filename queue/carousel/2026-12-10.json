@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第4回 憧れ女子の推し活エピソード4選",
+  "slides": [
+    {
+      "heading": "1人観戦デビューの勇気",
+      "body": "「ずっと行きたかった球場、ついに1人で観戦デビュー！カフェでの朝時間から、推し球団のワンポイント小物と冬コートでドキドキ…最初は不安だったけど、現地でしか味わえない臨場感に感動したよ。スマホでたくさん写真も撮って、1人でも満喫できた！」",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a Japanese woman in her 20s wearing a winter coat, plain clothing without logos, holding a ticket and smartphone in a ballpark café setting, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "友達とシェアする球場グルメ",
+      "body": "「グルメ好きな友達と、場内の売店で人気のご当地グルメや名物弁当をシェア！ホカホカのスタジアムグルメを囲んで写真を撮るのも恒例。冬は温かいメニューが特に嬉しくて、みんなで語り合うのが最高の思い出に♪」",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of Japanese women’s hands sharing a stadium bento and hot local food in a ballpark seat, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos"
+    },
+    {
+      "heading": "推し活コーデで自己表現",
+      "body": "「いつもはシンプルなデニムやスニーカーだけど、今日は推し球団カラーのバッグやマフラーで冬コーデに気分UP！私服でも小物でさりげなく推し感を出せるのが野球girlの楽しみ。SNSでコーデ投稿するのも日課になりました」",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a Japanese woman in her 20s at a ballpark entrance, wearing a casual winter outfit (denim, sweater, coat, sneakers), with a colorful bag and scarf as small accessories, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos"
+    },
+    {
+      "heading": "SNSでつながる新しい観戦仲間",
+      "body": "「SNSで同じ球団推しの子と仲良くなって、ついに現地観戦デビュー！それぞれの観戦あるあるやグッズをシェアして盛り上がるのが楽しい。合流前は緊張したけど、推しの話で一気に打ち解けて、また一緒に行きたくなったよ」",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, natural scene of two Japanese women in their 20s meeting with a friendly atmosphere at a ballpark concourse, each with a small towel or tote bag in team colors (no logos), winter private clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos"
+    }
+  ],
+  "caption": "連載・野球girl今週チャレンジ第4回！毎週、リアルな体験談をお届けしています。過去回もぜひ見てね♪ 今回は「憧れ野球girl」の推し活エピソードを4つまとめてご紹介。1人観戦デビューや友達とグルメをシェアする楽しみ、冬の推し活コーデ、SNSで広がる観戦仲間の輪まで、それぞれが等身大で感じた「野球女子」のリアルな日常をピックアップしています。野球観戦の醍醐味や、推し活がもっと楽しくなるヒントがギュッと詰まった保存版。共感できるエピソードがあれば、ぜひコメントで教えてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#推し活",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying a winter day at a Japanese baseball stadium, casual winter coats and scarves, private clothing with no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, no text",
+  "images": [
+    "media/carousel/2026-12-10/01_cover.jpg",
+    "media/carousel/2026-12-10/02_slide.jpg",
+    "media/carousel/2026-12-10/03_slide.jpg",
+    "media/carousel/2026-12-10/04_slide.jpg",
+    "media/carousel/2026-12-10/05_slide.jpg",
+    "media/carousel/2026-12-10/06_cta.jpg"
+  ]
+}
