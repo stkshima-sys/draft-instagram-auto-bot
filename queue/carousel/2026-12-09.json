@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "春季キャンプ友達作りのSNSマナー5選",
+  "slides": [
+    {
+      "heading": "SNSプロフィールを見直そう",
+      "body": "自己紹介欄に「野球好き」や「観戦仲間募集中」など一言添えるだけで、共感を持った人が話しかけやすくなるよ。プロフィール画像も明るい雰囲気が好印象！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a Japanese woman in her twenties, wearing a winter coat and scarf over casual clothes, smiling as she edits her smartphone in a cozy indoor setting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "DM送る前のひと工夫",
+      "body": "いきなりのDMは緊張しがち。相手の投稿に「いいね」やコメントでリアクションしてから送ると自然な流れに。あいさつや「同じ推しなんですね！」など一言加えると返信率UP！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her twenties wearing a knit sweater and long skirt, holding her smartphone with a gentle smile, standing beside a window at home in winter, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "気になる人との距離感",
+      "body": "やりとりは相手のペースに合わせて。返事がゆっくりでも焦らず待って。共通の話題は春季キャンプや球場グルメ、応援スタイルなどが鉄板！一方的にならないよう心がけて。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their twenties, winter casual clothes (coat, denim, sneakers), sitting in a cafe, talking and laughing while looking at their smartphones together, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "春季キャンプ情報は正確に",
+      "body": "「◯日に沖縄のキャンプ行くよ！」など、イベントやスケジュールの話は公式情報を確認してシェアしよう。たとえば横浜DeNAベイスターズの2027 SPRING CAMPは公式サイトで日程チェックがおすすめ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her twenties in a winter coat looking at a schedule on her phone, sitting at a cafe table with a hot drink, a ballpark brochure and tote bag nearby, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "オフ会前の安心ワンポイント",
+      "body": "初対面で会うときは駅や球場の明るい場所を選ぼう。万が一のため友達に伝えてから出発すると安心。冬場はカイロやあったかドリンクも忘れずに持参してね！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her twenties wearing a muffler and gloves, holding a hot drink and tote bag outside a Japanese stadium entrance in winter, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載企画：野球girl今週チャレンジ】第3回は、春季キャンプに向けた観戦仲間探しのためのSNSマナー＆DMのコツ特集です！過去回も合わせてぜひチェックしてね。SNSでの自己紹介ひと工夫から、DMの送り方、相手との距離感、公式情報の確認まで、女子が安心して野球観戦仲間を見つけるためのリアルなポイントだけを集めました。実際に横浜DeNAベイスターズの春季キャンプ情報を調べてシェアするのもおすすめ（最新情報は公式サイトでチェック）。野球girl仲間を作って、冬のオフも楽しく推し活しよう！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#Draftで観戦",
+    "#SNSマナー",
+    "#春季キャンプ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, winter scene at a Japanese baseball stadium with Japanese women in their twenties in casual winter fashion (coats, scarves, denim, sneakers) smiling and chatting together, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-09/01_cover.jpg",
+    "media/carousel/2026-12-09/02_slide.jpg",
+    "media/carousel/2026-12-09/03_slide.jpg",
+    "media/carousel/2026-12-09/04_slide.jpg",
+    "media/carousel/2026-12-09/05_slide.jpg",
+    "media/carousel/2026-12-09/06_slide.jpg",
+    "media/carousel/2026-12-09/07_cta.jpg"
+  ]
+}
