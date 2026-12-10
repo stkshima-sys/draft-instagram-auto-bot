@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "女子視点で楽しむファンフェスタ現地レポ術5選",
+  "slides": [
+    {
+      "heading": "冬のおしゃれ現地コーデ術",
+      "body": "屋内イベントでも、脱ぎ着しやすいコートやざっくりニットが正解！荷物は両手が使える小さめショルダーやリュック、足元は歩きやすいスニーカーで。推しカラーのマフラーやトートをワンポイントに使うと気分UP⛄️",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s wearing winter casual outfits with layered coats and knitwear, full-body outfit shot at an indoor event venue, plain clothing without logos, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "スマホ撮影の推しポイント",
+      "body": "ファンフェスタの写真は、背景にイベント装飾を入れて雰囲気を残すのがコツ。人物は明るい場所で、自然な笑顔＆動きのあるポーズを意識。手元にパンフやグッズを持つと“らしさ”が出ておすすめ📱",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women smiling and taking pictures with smartphones at an indoor event venue, holding pamphlets and small goods, candid full-body shot, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活グッズ持ち物リスト",
+      "body": "荷物はできるだけコンパクトに！必需品はスマホ、モバイルバッテリー、ミニタオル、ハンドクリーム、飲み物、名物弁当や軽食用のエコバッグ。防寒用のカイロやストールも◎推しカラーのポーチも楽しい🎒",
+      "image_prompt": "photorealistic, shot on smartphone, neat flat lay of winter event essentials for Japanese women: smartphone, portable battery, hand cream, small towel, eco bag, hot pack, scarf, small snacks, items arranged on a plain surface, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地レポ映えするSNS投稿術",
+      "body": "イベントの雰囲気や、グッズ・グルメ、友達との会話など“自分ならでは”の視点でリアルを伝えると保存＆シェアされやすい！写真1枚＋短いコメント、現地で感じた気持ちや小ネタを添えるのが女子流✨",
+      "image_prompt": "photorealistic, shot on smartphone, young Japanese women in casual winter outfits taking photos of event details, capturing food, goods, and candid moments at an indoor fan event, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "少し先のイベントで練習も！",
+      "body": "大規模イベントは“プロスピA ファンフェスタ 2026 シーズン in 大阪”（グランキューブ大阪／12月26日）も！事前に公式サイトでステージやグッズをチェックして、現地レポを計画しやすく。最新情報は公式サイトでチェック☑️",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in winter casual outfits checking smartphones and chatting at an indoor event venue, holding pamphlets, full-body view, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載「野球girl今週チャレンジ」第5回は、いよいよファンフェスタを120%楽しむ女子流・現地レポ術をまとめました！“推し活”で盛り上がれるオフシーズン、冬の現地イベントでも自分らしいコーデや推しポイント、持ち物の工夫で楽しさが倍増。友達と行く時も1人の時も、SNS映えや情報共有に使える投稿テクも紹介しています。今後開催される「プロスピA ファンフェスタ 2026 シーズン in 大阪」などを活用して、ぜひ実践してみてください（最新情報は公式サイトでチェックをお忘れなく！）。この投稿はシリーズ連載なので、前後の回もぜひ保存＆チェックしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, Japanese women in their 20s at a Japanese indoor baseball event, wearing casual winter outfits (coats, knits, scarves), enjoying the venue and chatting, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-11/01_cover.jpg",
+    "media/carousel/2026-12-11/02_slide.jpg",
+    "media/carousel/2026-12-11/03_slide.jpg",
+    "media/carousel/2026-12-11/04_slide.jpg",
+    "media/carousel/2026-12-11/05_slide.jpg",
+    "media/carousel/2026-12-11/06_slide.jpg",
+    "media/carousel/2026-12-11/07_cta.jpg"
+  ]
+}
