@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第4回 沖縄キャンプ密着Vlog風リール",
+  "scene": "冬の東京ドームで、私服の女子2人が沖縄キャンプ現地配信をスマホで観ながら盛り上がる。キャンプ映像を一緒にチェックしつつ、推し選手や気になるシーンを指差して楽しそうに語り合う。小声で『来年は現地行きたいね』と笑い合う自然体のひととき。",
+  "caption": "＼野球girl今週チャレンジ第4回✨／\n今回は『沖縄キャンプ密着！女子2人組の現地Vlog風リール』をテーマに、冬の東京ドームに集まった私たちが、スマホでキャンプ映像を観ながら盛り上がる様子をリアルにお届けします📱\n\n行きたいけど現地にはなかなか行けない...そんな時は友達と集まって、推し選手や気になるシーンを一緒にチェックするのも楽しいよね！「ここ絶対見たかった！」とか「マスコットの登場めっちゃかわいい！」ってワクワクしながら話せる時間が、オフシーズンの楽しみのひとつだったりします☺️\n\n沖縄キャンプは選手の練習風景や、限定イベント・グッズ情報など話題がたくさん。見学エリアで間近に選手が見られるって憧れるし、来年こそは現地チャレンジしたいな〜なんて、女子同士で盛り上がりました！\n\n冬の球場グルメや、会場のあったかコーデも参考になれば嬉しいです。みんなはどんなふうにキャンプシーズン楽しんでる？コメントで教えてね！\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場Vlog",
+    "#キャンプ観戦",
+    "#野球girl",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "vertical 9:16, 10-15s, photorealistic, natural smartphone vlog, two Japanese women in their 20s sitting side by side in the stands at Tokyo Dome in winter casual outfits (coats, knitwear, scarves), chatting and smiling as they watch Japanese professional baseball spring camp footage on a smartphone, one pointing at the screen, the other reacting with excitement, seen from behind and slightly to the side, handheld shaky camera, natural ambient lighting with indoor stadium background, no close-up faces, faces turned away or obscured, slight crowd blur in background, no text, no visible logos or AI artifacts, small everyday gestures, casual and candid.",
+    "veo": "vertical 9:16, 10-15s, photorealistic, amateur smartphone vlog style, Japanese women in their 20s at Tokyo Dome in casual winter clothing (no uniforms). 0-5s: Camera follows two friends walking into the stadium concourse, shown from behind, holding hot drinks and chatting. 5-10s: They sit in the stands, one holding a smartphone, both watching baseball camp footage, pointing and laughing, shot from behind their shoulders—stadium crowd in soft focus. 10-15s: Close up of their hands holding the phone, with visible excitement, one friend gives a small fist pump gesture; camera pans to their backs as they talk closely and gesture toward the field, all faces turned away or out of focus, no text overlays, no AI artifacts.",
+    "higgsfield": "vertical 9:16, 10-15s, photorealistic, handheld camera with amateur shake, slow pan following two Japanese women in their 20s entering Tokyo Dome in winter casual wear (coats, scarves), push-in as they sit and pull out their smartphone, over-the-shoulder shot as they watch camp footage together, camera slightly wobbles as they gesture and react, drift to side profile without focusing on faces, gentle zoom on their hands holding the phone, then pan out to capture both from behind in the stadium setting, natural ambient light, no faces in close-up, no text, no logos."
+  },
+  "videoFile": "videos/2026-12-10.mp4",
+  "stadium": "東京ドーム"
+}
