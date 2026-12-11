@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第5回｜グラウンド裏で発見！マスコット＆推し選手のかわいい瞬間まとめ",
+  "scene": "PayPayドームの観客席近くやコンコースで、私服の女子2人がスマホ片手にマスコットの動きや推し選手の遠景をわくわくしながら発見＆観察。寒い日、手を温めつつホットドリンクで盛り上がる様子も。最後は友達同士で小さく手を振って笑い合うリアルな一瞬。",
+  "caption": "【野球girl今週チャレンジ第5回】今週はPayPayドームの“グラウンド裏”で出会った、マスコットや推し選手のかわいい瞬間をまとめてみたよ！推しのウォーミングアップを遠くから見守ったり、マスコットのゆるっとした動きに友達とキュン♡冬の観戦はコートやマフラーでしっかり防寒しつつ、ホットドリンクと一緒に現地感も満喫。普段は見逃しがちな裏側シーンや女子ならではの目線で、ときめく瞬間をスマホでパシャリしがちだよね。1人観戦もいいけど、推しの話題で盛り上がれる仲間がいると楽しさ倍増！球場で「こういう瞬間、誰かに話したい」って思ったことない？Draftなら同じ野球好きの友達ともつながれるから、もっと野球観戦が好きになるかも。冬のドーム観戦でも、推し活で心がほっこりしたエピソード、みんなも教えて！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#野球girl",
+    "#球場グルメ",
+    "#推し活"
+  ],
+  "prompts": {
+    "kling": "A realistic, candid smartphone video shot inside PayPay Dome Fukuoka: Two Japanese women in their 20s, dressed in winter casual clothes (coats, scarves), walk along the stadium concourse, pausing to spot a baseball mascot moving playfully in the distance. They smile, chat, and point with excitement, holding hot drinks. Later, they move to a seat area, capturing short videos of their favorite player from afar, always seen from behind or in side profile, never showing full faces. Lighting is warm and natural, with slight handheld shake, and the mood is upbeat and spontaneous.",
+    "veo": "vertical 9:16, 10-15 seconds, photorealistic, amateur smartphone vlog footage of two Japanese women in their 20s at PayPay Dome Fukuoka. 0-5s: The two women, in winter casual outfits (coats, scarves), walk along the stadium concourse, holding hot drinks, laughing and looking toward the field. 5-10s: They spot a mascot moving in the distance and react excitedly, filming on their phones, only their backs or profiles visible. 10-15s: Sitting in the stands, they record a distant scene of their favorite player during warm-up, then turn to each other and share a small, happy gesture, like a high-five or quick wave, before the video ends.",
+    "higgsfield": "vertical 9:16, 10-15s, highly realistic smartphone footage, handheld camera with natural minor shake. Start with a handheld pan following two Japanese women in winter clothes walking through PayPay Dome concourse, then a gentle push-in as they spot and film a distant mascot, keeping their faces turned away. End with a handheld shot from behind as they sit in the stands, filming the field, sharing a warm glance or laugh, with natural ambient lighting, casual winter atmosphere."
+  },
+  "videoFile": "videos/2026-12-11.mp4",
+  "stadium": "PayPayドーム"
+}
