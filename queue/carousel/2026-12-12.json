@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "女子だけが知ってる現地カメラ映えテク5選",
+  "slides": [
+    {
+      "heading": "冬観戦はカジュアル小物で映える",
+      "body": "冬の球場観戦はコートやマフラー、ニット帽などの私服でカジュアルにまとめるのがコツ。手袋や小さめバッグ、チームカラーのタオルもワンポイントにすると一気に写真映え！屋内ドームなら上着を脱いで室内コーデも楽しんで。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a Japanese woman in her 20s at a Japanese baseball stadium, wearing a wool coat, knit hat, scarf, jeans, and sneakers, holding a small bag and a plain colored towel (no logos), casual winter fashion, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "『推しカラー』小物でさりげなく",
+      "body": "ユニフォームじゃなくても推し球団のカラーをバッグやマフラー、スマホケースなどの小物で投入。ロゴや選手名は無し、色だけで揃えるのが女子のカメラ映えポイント！重ね持ちもオシャレ見え抜群だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of hands holding a scarf, bag, and smartphone case, all in the same color family but with no logos, at a Japanese baseball stadium, winter private clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "『映えグルメ』持ちショット",
+      "body": "球場グルメも映え写真に欠かせない！名物弁当やご当地グルメ、冬ならあったかいスープやホットドリンクもおすすめ。買ったその場で手に持って撮ると背景に球場が入って雰囲気アップ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her 20s holding a bento box and a warm drink in both hands, stadium seats and baseball field slightly blurred in background, casual winter outfit, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "友達と『ジャンプ＆ピース』",
+      "body": "友達同士ならジャンプやピース写真もおすすめ！屋外球場の外周や、広いエントランスで全身ショットを撮れば元気で仲良し感もばっちり。私服コーデの色味を揃えてリンクさせるとさらにかわいく撮れるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their 20s jumping and posing with peace signs outside a Japanese baseball stadium, both wearing casual winter clothing in matching colors (coats, jeans, sneakers), cheerful atmosphere, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "一人観戦は座席後ろ姿ショット",
+      "body": "一人観戦でもカメラ映えは狙える！観戦席からグラウンドを眺める後ろ姿や、空いた時間に読書する自然なショットが新鮮。リラックスしたコートスタイルで“野球女子ソロ観戦”の雰囲気を写真で残してみて。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her 20s sitting alone in a baseball stadium seat, photographed from behind, looking towards the field, wearing a winter coat and knit scarf, holding a book or smartphone, casual and relaxed, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "「野球girl今週チャレンジ」第6回！今回のテーマは“現地で差がつくカメラ映えフォトアイディア集”😍 女子だけの冬観戦ならではの私服コーデや、小物テク、グルメショット、友達と一緒に楽しめるジャンプ写真、一人観戦派にもぴったりな後ろ姿ショットまで現地の雰囲気をさらに楽しめるアイディアをまとめました。第5回の“グラウンド裏かわいい瞬間まとめ”や第4回の“推し活エピソード”もぜひチェックしてみてね！みんなの保存＆シェアで、もっと野球観戦が楽しくなるはず。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦",
+    "#野球girl"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying a baseball game at a Japanese stadium in winter casual clothing (coats, scarves, no uniforms, no logos, no text), holding snacks and taking photos, friendly and cheerful atmosphere, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-12/01_cover.jpg",
+    "media/carousel/2026-12-12/02_slide.jpg",
+    "media/carousel/2026-12-12/03_slide.jpg",
+    "media/carousel/2026-12-12/04_slide.jpg",
+    "media/carousel/2026-12-12/05_slide.jpg",
+    "media/carousel/2026-12-12/06_slide.jpg",
+    "media/carousel/2026-12-12/07_cta.jpg"
+  ]
+}
