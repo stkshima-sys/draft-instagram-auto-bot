@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第7回 観戦仲間の見つけ方5選",
+  "slides": [
+    {
+      "heading": "SNSでつながるコツ",
+      "body": "野球好き女子が集まるSNSのハッシュタグやコミュニティを活用すると、同じ推し球団の仲間に出会いやすいよ！プロフィールや投稿で「野球観戦が好き」とアピールするのも◎",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in their 20s sitting in a cozy café, one holding a smartphone showing a social app, winter casual clothing with coats and scarves, no readable characters, no team logos or player names on clothing, no fan signs, no uchiwa fans, no banners, natural lighting"
+    },
+    {
+      "heading": "現地観戦で友達づくり",
+      "body": "一人で球場に行くのが不安な人こそ、思い切って周りに声をかけてみて！「近くで観戦してる人と話す」「推しタオルで共通点を見つける」など、意外と仲良くなれる瞬間多いんだよね。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s in casual winter outfits (knit, coat, scarf) sitting side-by-side in a stadium watching a baseball game, relaxed atmosphere, one holding a towel with a single color accent, no readable characters, no team logos, no fan signs, no uchiwa fans, no banners, natural lighting"
+    },
+    {
+      "heading": "観戦会やイベント活用術",
+      "body": "野球女子で集まる観戦会や公式イベントに参加するのもおすすめ！冬は「プロスピA ファンフェスタ 2026シーズン in 大阪」のようなオフシーズンイベントも要チェック。最新情報は公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in trendy winter casuals attending a lively indoor baseball fan event, warm lighting, chatting and smiling, event stage in background (blurred), no readable characters, no team logos, no fan signs, no uchiwa fans, no banners"
+    },
+    {
+      "heading": "共通の趣味トークを楽しむ",
+      "body": "球場やイベントの待ち時間は野球トークのチャンス！「どこの球場が好き？」「推し選手は？」など簡単な話題から盛り上がれるから、気軽に話しかけてみて。話すきっかけがあるだけで安心感アップ！",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in twenties, winter outfits, sitting on stadium seats with hot drinks, smiling and chatting, cheerful mood, no readable characters, no team logos, no fan signs, no uchiwa fans, no banners, natural lighting"
+    },
+    {
+      "heading": "Draftで観戦仲間を探す",
+      "body": "「野球好きな友達が周りにいない…」そんな時は観戦仲間マッチングサービスDraftも活用してみて。女子同士だから気軽＆安心！同じ推し球団や趣味でつながれるのが魅力だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in 20s checking her smartphone, cozy winter home interior, mug on desk, subtle colored towel or small bag on table, wearing knit and scarf, relaxed expression, no readable characters, no team logos, no fan signs, no uchiwa fans, no banners, natural lighting"
+    }
+  ],
+  "caption": "＼連載「野球girl今週チャレンジ」第7回／ 今回は“野球観戦仲間の見つけ方”にフォーカス！1人だと不安…そんな時こそ、SNSや球場、イベント、そしてDraftを活用して素敵な仲間とつながるチャンス🎀 自分から発信したり、気軽に声をかけるコツ、観戦会の活用法など、実際に野球好き女子たちがやっているリアルな方法をまとめたよ。オフシーズンこそ野球女子の輪を広げる絶好のタイミング！「プロスピA ファンフェスタ 2026シーズン in 大阪」のようなイベントも要チェック（最新情報は公式サイトでチェックしてね）。あなたも一歩踏み出して、次の観戦をもっと楽しくしよう🧥⚾️ 前回や他の回もぜひチェックしてね！\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#Draftで観戦",
+    "#観戦仲間",
+    "#球場グルメ",
+    "#プロ野球"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying a baseball game at a Japanese stadium in winter, casual clothing with coats and scarves, holding a drink or snack, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-13/01_cover.jpg",
+    "media/carousel/2026-12-13/02_slide.jpg",
+    "media/carousel/2026-12-13/03_slide.jpg",
+    "media/carousel/2026-12-13/04_slide.jpg",
+    "media/carousel/2026-12-13/05_slide.jpg",
+    "media/carousel/2026-12-13/06_slide.jpg",
+    "media/carousel/2026-12-13/07_cta.jpg"
+  ]
+}
