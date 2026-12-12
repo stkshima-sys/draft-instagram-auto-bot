@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-12",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第6回｜“野球girlあるある”ダンスチャレンジ in エスコン",
+  "scene": "冬のエスコンフィールド北海道、観客席通路にて友達2人がさりげない“野球girlあるある”ダンスチャレンジ！後ろ姿で並んで踊ったあと、照れ笑いで顔を見合わせる。最後は球場グルメを手に乾杯ポーズ＆ピース！",
+  "caption": "野球girl今週チャレンジもついに第6回！今回はエスコンフィールド北海道で“野球girlあるある”ダンスチャレンジしてきました☺️⚾️　友達同士だからこそ盛り上がる、あの踊り…みんなもやったことある？観戦前のワクワクや、つい真似したくなる球場ジェスチャーで、まさかの小さなダンスに（笑）冬の私服コーデで寒さ対策もバッチリ、途中で気になるご当地グルメもGET🍠💕最後はグルメで乾杯して記念ショット📸　観戦仲間がいると、はしゃぐ瞬間も思い出に残るよね。こういう共感できる“あるある”、みんなはどんな風に楽しんでる？コメントであなたの野球girlダンスや球場の小ネタ、教えてね🫶保存して友達と一緒にチャレンジも大歓迎！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦",
+    "#エスコンフィールド北海道"
+  ],
+  "prompts": {
+    "kling": "A vertical 9:16 photorealistic smartphone vlog shot inside a Japanese baseball stadium (Es Con Field Hokkaido), focusing on two Japanese women in their 20s wearing casual winter clothes (coats, knit scarves, denim, sneakers, no uniforms, no text, no logos) seen from behind. They perform a fun, subtle 'dance challenge'—simple synchronized gestures referencing baseball fans (e.g., small swing, glove catch move, hat tip) in the aisle near the seats. The camera is hand-held, slightly shaky and imperfectly exposed, capturing their friendly energy. After dancing, they turn to each other, laughing, then grab local stadium food and clink their snacks together, making a peace sign. Natural ambient lighting, no cinematic color grading. Faces not clearly shown.",
+    "veo": "vertical 9:16, photorealistic, amateur smartphone vlog at Es Con Field Hokkaido. 0-5s: Two Japanese women in their 20s, seen from behind, walk into a warm-lit stadium aisle in casual winter clothes (coats, scarves, jeans, no uniforms), chatting and laughing. 5-10s: The pair do a playful, subtle 'baseball fan' dance using small, everyday gestures (like miming a pitch, mini bat swing, or glove catch), keeping their faces turned away or in profile; camera is slightly shaky, natural exposure, hand-held look. 10-15s: After dancing, they turn to each other, laughing, take local stadium food in hand, clink their snacks or drinks together, and give a casual peace sign out toward the field for a commemorative moment. No close-up faces, no cinematic effects, just candid, authentic stadium energy.",
+    "higgsfield": "Handheld vertical 9:16 camera follows two Japanese women in their 20s walking into a Japanese baseball stadium concourse (Es Con Field Hokkaido), then panning to capture them from behind as they perform a shared, small 'baseball fan' dance—subtle coordinated movements, occasionally pushing in slightly as they laugh and pick up stadium food. Camera briefly circles for an over-the-shoulder shot as they clink snacks and make a peace sign toward the field. Keep camera movement casual, slightly shaky and natural, with no close-up on faces."
+  },
+  "videoFile": "videos/2026-12-12.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
