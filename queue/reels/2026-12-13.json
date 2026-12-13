@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-13",
+  "category": "連載:野球girl今週チャレンジ",
+  "title": "野球girl今週チャレンジ第7回｜1週間まとめ！#Draftで見つけた観戦仲間との最高の思い出Vlog",
+  "scene": "神宮球場の外で私服の女性2人が集合し笑顔で手を振る→観客席で2人がタオル片手に歓声をあげたりハイタッチ→帰り道、ホットドリンク片手にスマホで撮った写真を見ながら和やかに歩く。",
+  "caption": "野球girl今週チャレンジも第7回！今週は「#Draftで見つけた観戦仲間と最高の思い出」をテーマに、リアルな観戦の1週間を総まとめしてみたよ☺️✨1人だと勇気が出なかった球場も、仲間と一緒なら楽しさ倍増！定番のご当地グルメをシェアしたり、推しの話題で盛り上がったり、寒い12月でも心はぽかぽか☕️現地のワクワク感や、集まってスマホで撮った記念写真の思い出も宝物。みんなで『次はどこ行く？』って話してるだけでまた楽しみが増えるよね。野球観戦って、仲間がいるだけで本当に特別な時間になる…！野球観戦に行きたいけど1人は不安っていう人も、#Draftなら同じ気持ちの女子がきっと見つかるはず。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦仲間",
+    "#神宮球場"
+  ],
+  "prompts": {
+    "kling": "vertical 9:16, 10-15s, photorealistic, casual smartphone vlog footage, natural handheld shake, Japanese women in their 20s at Meiji Jingu Stadium in winter casual coats and scarves (no team logos, no uniforms), two women greet each other outside the stadium, then in the stadium seats they cheer and high-five (back view only, holding small towels with team colors but no text), finally, walking together outside the stadium holding warm drinks, checking photos on a phone, candid moments, slightly imperfect framing and ambient winter light, no close-up faces, faces seen from behind or in soft focus, no cinematic color grading.",
+    "veo": "vertical 9:16, amateur smartphone vlog style, slightly shaky. 0-5s: Two Japanese women in their 20s wearing winter coats, meet and smile outside Meiji Jingu Stadium, waving at each other, seen from behind and side. 5-10s: Sitting in the stands, both women cheer and briefly high-five, holding small team-colored towels (no logos or text), shot from behind/side. 10-15s: The two walk slowly outside the stadium at dusk, holding hot drinks, looking at photos on a smartphone together, soft winter light, candid, natural. No close-up faces, all faces turned away or out of focus.",
+    "higgsfield": "vertical 9:16, photorealistic, smartphone handheld camera, start: handheld slight shake as two women approach and wave outside Meiji Jingu Stadium (medium distance, from behind/side); middle: handheld side pan as they cheer and high-five in the seats (back view); end: gentle push-in following them from behind as they walk outside, holding drinks and sharing a look at a smartphone. Ambient winter daylight, no close-ups on faces."
+  },
+  "videoFile": "videos/2026-12-13.mp4",
+  "stadium": "神宮球場"
+}
