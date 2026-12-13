@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-14",
+  "category": "推し活",
+  "title": "冬の球場推し活女子の応援テク5選",
+  "slides": [
+    {
+      "heading": "推しタオルは小物で差をつける",
+      "body": "冬の球場は私服＋マフラーやニットが定番だけど、推し球団カラーのタオルやバッグをワンポイントで取り入れると気分もアップ！目立ちすぎずさりげない応援がおすすめだよ。",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of a Japanese woman in her 20s at a Japanese baseball stadium, wearing casual winter clothing (wool coat, denim, knit scarf), holding a color-accented towel and a simple bag, plain clothing without logos, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, natural lighting, no text"
+    },
+    {
+      "heading": "推しへの愛は手作りボードで",
+      "body": "うちわやボードは推し活動の定番！でも球場内では周りの迷惑にならないサイズ＆デザインがポイント。カラーペンやリボンで自分なりにアレンジして、写真にも映えるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay of crafting materials (colored paper, small boards, stickers, ribbons, markers, masking tape) for making a small hand-held cheering board, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos, natural lighting, no text"
+    },
+    {
+      "heading": "冬コーデ×防寒グッズで快適観戦",
+      "body": "ニット帽や手袋、カイロは冬観戦のマストアイテム！ひざ掛けや厚手ストールを持参すると、推し活も快適になるよ。仲間と色違いコーデで写真も撮ると記念になるかも。",
+      "image_prompt": "photorealistic, shot on smartphone, top-down view of winter accessories neatly arranged: knit hat, gloves, pocket warmer, thick scarf, blanket, simple tote bag, all plain with no logos, no readable text, no fan signs, no uchiwa fans, no banners, no team logos, natural lighting, no text"
+    },
+    {
+      "heading": "観戦仲間とお揃いアイテムで盛り上がる",
+      "body": "観戦友達とお揃いのカラー小物やミニアイテムを持つだけで一体感アップ！写真映えやSNS投稿にもぴったりだし、初対面でも会話のきっかけになるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese females in their 20s at a baseball stadium, wearing different casual winter outfits, each holding a matching small accessory (ex: same colored knit pouch or keychain), plain clothing, no team or player names, no fan signs, no uchiwa fans, no banners, natural lighting, no text"
+    },
+    {
+      "heading": "推し活記録はスマホで残そう",
+      "body": "応援風景や推しとの思い出はスマホでたくさん写真を残すのが推し活女子流！観戦仲間と自撮りしたり、持ち物やボードの置き画を撮ればSNSでも思い出シェアができるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, close-up of a Japanese woman’s hands holding a smartphone, taking a flat lay photo of neatly arranged winter cheering items and a small handmade board at her seat in a baseball stadium, plain accessories, no logos, no fan signs, no uchiwa fans, no banners, no readable characters or names, natural lighting, no text"
+    }
+  ],
+  "caption": "「推し活」って、やっぱり自分らしい応援スタイルが一番楽しいよね。冬の球場は私服コーデに推しカラー小物や防寒グッズをプラスして、さりげなく応援すると大人女子の推し活に♪手作りボードやスマホでの思い出記録も全部自分だけの推し活。観戦仲間とお揃いアイテムを持つと自然と絆も深まるし、初めて会う時も緊張が和らぐからおすすめ。Draftも使って共通の趣味でつながれる観戦仲間と推し活をもっと楽しもう！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#推し活",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying a baseball game at a Japanese stadium in casual winter clothing (coats, scarves, gloves), some holding plain colored small towels or accessories, cheerful expressions, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-14/01_cover.jpg",
+    "media/carousel/2026-12-14/02_slide.jpg",
+    "media/carousel/2026-12-14/03_slide.jpg",
+    "media/carousel/2026-12-14/04_slide.jpg",
+    "media/carousel/2026-12-14/05_slide.jpg",
+    "media/carousel/2026-12-14/06_slide.jpg",
+    "media/carousel/2026-12-14/07_cta.jpg"
+  ]
+}
