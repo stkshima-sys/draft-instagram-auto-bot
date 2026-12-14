@@ -23,8 +23,11 @@ jobs:
           set -eu
           FAILING=""
           for wf in carousel.yml reel.yml insights.yml; do
-            runs=$(gh api "repos/$REPO/actions/workflows/$wf/runs?per_page=2&status=completed" \
-              --jq '[.workflow_runs[].conclusion] | join(",")')
+            # 時刻タイマー運用中の定時実行は「見送り」で成功扱いになるため、判定から外す
+            runs=$(gh api "repos/$REPO/actions/workflows/$wf/runs?per_page=20&status=completed" \
+              --jq '.workflow_runs
+                | (if any(.[]; .display_title | endswith("[timer]")) then map(select(.event != "schedule")) else . end)
+                | .[:2] | map(.conclusion) | join(",")')
             echo "$wf: $runs"
             if [ "$runs" = "failure,failure" ]; then
               name=$(gh api "repos/$REPO/actions/workflows/$wf" --jq '.name')
