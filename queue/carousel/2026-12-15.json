@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "保存版 合同自主トレ観覧の女子的楽しみ方5選",
+  "slides": [
+    {
+      "heading": "合同自主トレとは？",
+      "body": "オフシーズンに複数選手が集まって行う自主トレは、推しの素顔が垣間見える貴重なチャンス。公開日程や参加選手は各球団の公式サイトで事前にチェックして、期待感たっぷりで出かけよう！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, indoor baseball field setting, Japanese young women in casual winter outfits (coats, knit sweaters, scarves), chatting and holding coffee, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地観覧の服装ポイント",
+      "body": "冬の自主トレ見学は防寒対策が必須！ダウンコートにあったかニット、シンプルなデニム、歩きやすいスニーカーが定番。推し球団カラーのタオルやバッグを小物でさりげなく投入するのもおすすめ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, full-body outfit shot of a Japanese woman in a down coat, knit sweater, scarf, denim and sneakers, holding a small team-colored towel, winter outdoor baseball training ground, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "見学の楽しみ方Q&A",
+      "body": "Q:「推しを見失わないコツは？」A:背の低い人は前列や端っこを狙うと◎。Q:「一人参加でも大丈夫？」A:女子同士、SNSで声かけやすい雰囲気だから意外と友達もできやすいよ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, candid scene of Japanese women at a baseball training area, chatting and smiling, casual winter outfits, one woman standing a bit apart but smiling while checking her phone, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地で気になるアレコレ",
+      "body": "持ち物はコンパクトにまとめて！観覧中に役立つのはモバイルバッテリー、手袋、カイロ、水筒。場内の売店でご当地グルメや名物弁当を楽しむ人も多くて、観戦グルメで心もほっこり。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, flat lay, top-down view of essential items: mobile battery, gloves, disposable heating pads, reusable water bottle, compact bag, team color towel, winter baseball field background, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on items"
+    },
+    {
+      "heading": "女子だからこその楽しみ",
+      "body": "「＃自主トレ女子」「#野球女子」とタグをつけて動画や写真をシェアすると、同じ趣味の仲間とつながるきっかけに。現地で仲良くなった友達とグルメや会話を楽しむのも最高な時間だよ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese women in trendy winter casual outfits sitting together with snacks and drinks, taking selfies at a baseball facility, relaxed and cheerful mood, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "＼連載スタート！推しの素顔を追いかけて第1回／オフシーズンの楽しみといえば合同自主トレの公開見学。推し選手がグラウンドで自主トレに励む姿を間近で見られるから、毎年楽しみにしてる女子も多いはず🥰この記事では、現地観覧女子の服装コツから持ち物、友達の作り方まで、初参加でも安心のリアルQ&Aをまとめてみました。冬の球場や屋内施設で推し活を楽しむには、シンプルな私服＋推しカラー小物が鉄板。SNSでつながるきっかけもたくさんあるから、ひとり参加もしやすいよ！保存して、次の自主トレ現地観覧に役立ててね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#自主トレ見学",
+    "#冬の推し活",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese women in their 20s at a baseball training facility in Japan, winter casual outfits (coats, knit scarves), natural smiles, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-15/01_cover.jpg",
+    "media/carousel/2026-12-15/02_slide.jpg",
+    "media/carousel/2026-12-15/03_slide.jpg",
+    "media/carousel/2026-12-15/04_slide.jpg",
+    "media/carousel/2026-12-15/05_slide.jpg",
+    "media/carousel/2026-12-15/06_slide.jpg",
+    "media/carousel/2026-12-15/07_cta.jpg"
+  ]
+}
