@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "冬の野球イベント女子の楽しみ方5選",
+  "slides": [
+    {
+      "heading": "冬もワクワク！野球女子の過ごし方",
+      "body": "オフシーズンの今こそ、野球女子ならではの楽しみ発見タイム。イベント参加や推し活準備、普段できない写真整理や仲間とのトークなど、冬ならではのワクワクがたくさん。寒い日も心はポカポカにしちゃおう❄️",
+      "image_prompt": "photorealistic, smartphone photo of a Japanese woman in her 20s wearing a cozy winter coat and scarf, smiling and chatting with friends at an urban cafe terrace, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "クリスマス直前イベントで盛り上がる",
+      "body": "冬の注目は『プロスピA ファンフェスタ 2026シーズン in 大阪』！ゲーム好き＆野球女子の交流チャンス。普段会えない仲間とも会えて、リアルイベントのドキドキ感を味わえるよ♪最新情報は公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of two Japanese women in their 20s, one in a long coat and knit hat, the other in layered winter fashion, both holding smartphones and looking excited indoors at a modern event hall, warm lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "冬ならでは！推し活の楽しみ方",
+      "body": "オフシーズンは推し選手のSNSをチェックしたり、推しグッズを整理したり、友達同士でオンライン野球トークも楽しい時間。観戦仲間ができたら、次のイベントの計画でさらに盛り上がるよ🥰",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s at home in a knit sweater, surrounded by neatly arranged baseball goods (towel, keychains, photos), holding smartphone and smiling, cozy lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "女子同士で参加しやすいイベント",
+      "body": "「阪神甲子園球場 甲子園エンジョイラン～2026～」は、球場のグラウンドを体験できる特別イベント！おそろいのタオルや写真タイムも盛り上がる。冬の屋外は防寒グッズ必須で楽しんで。最新情報は公式サイトでチェック🌟",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in their 20s wearing winter sportswear and scarves, running and taking selfies at a baseball stadium field, bright cold weather, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間と次の予定を計画",
+      "body": "イベントで知り合った観戦仲間と一緒に、来年のキャンプやシーズン開幕の予定を立てるのもオフシーズンの楽しみ！グループチャットでおすすめスポットをシェアしたり、女子同士ならではの推し活トークで盛り上がろう。",
+      "image_prompt": "photorealistic, shot on smartphone, several Japanese women in their 20s in casual winter streetwear, gathered in a cafe with notebooks, smartphones, and warm drinks, happily planning together, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "＼連載『推しの素顔を追いかけて』第2回！／今回もここだけの野球女子視点でお届けします。前回は推し選手の自主トレ現場を追いかけたけど、今回はクリスマス直前＆冬のオフシーズンにぴったりのイベント＆女子の楽しみ方にフォーカス。寒い時期でも、推し活や仲間とのつながりで心はずっとホットなまま。『プロスピA ファンフェスタ 2026シーズン in 大阪』や『阪神甲子園球場 甲子園エンジョイラン～2026～』のような体験イベントも、実は女子同士で参加しやすいんです。イベントで出会った観戦仲間と、来季のキャンプや試合の計画を立てるのも楽しい時間！推し選手の近況やグッズ整理、グループチャットでのトークも冬の定番。忙しい年末だけど、野球への愛は止まらない。あなたはどの過ごし方に共感しましたか？\\n\\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦",
+    "#プロ野球"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s smiling and enjoying themselves inside a Japanese baseball stadium in winter clothing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-16/01_cover.jpg",
+    "media/carousel/2026-12-16/02_slide.jpg",
+    "media/carousel/2026-12-16/03_slide.jpg",
+    "media/carousel/2026-12-16/04_slide.jpg",
+    "media/carousel/2026-12-16/05_slide.jpg",
+    "media/carousel/2026-12-16/06_slide.jpg",
+    "media/carousel/2026-12-16/07_cta.jpg"
+  ]
+}
