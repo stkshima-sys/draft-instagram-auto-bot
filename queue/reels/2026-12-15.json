@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-15",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて 第1回｜自主トレ現場Vlog・推し選手の朝ルーティン5段階ストーリー",
+  "scene": "冬の東京ドーム、20代女性が朝の自主トレ現場をそっと覗くVlog風リール。手元のノートやドリンク片手に小さくガッツポーズしたり、グラウンドを見つめて期待にワクワクしたりする自然な動き。仲間と小声で盛り上がる様子や、少し遠くの推し選手を横顔越しに見守る仕草を連続で映す。",
+  "caption": "【推しの素顔を追いかけて】連載第1回は、今だけの“自主トレ現場”のリアルな朝をVlogでお届け！冬の東京ドームで、推し選手の朝ルーティンを5段階で追いかけてきたよ。まずは朝イチ、席に着いてノートを広げながら友達と小声で今日の注目ポイントをシェア。じわじわ期待が高まるグラウンドの空気感、手元のドリンクでほっと一息。推し選手が現れるたび、誰よりも静かに熱くなってしまうのも“あるある”だよね。現場でしか味わえないワクワクや、仲間と目が合ってニヤッとするあの瞬間…野球女子の冬ならではの朝ルーティン、あなたも体験したことある？球場の朝の静けさから始まる一日の高揚感、今日の推し活も最高でした！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場Vlog",
+    "#Draftで観戦",
+    "#推し活",
+    "#プロ野球"
+  ],
+  "prompts": {
+    "kling": "vertical 9:16, 10-15s, photorealistic, casual smartphone vlog footage, natural handheld shake, winter daytime at Tokyo Dome, Japanese women in their 20s in casual winter outfits (no uniforms, no logos), starting in the empty stadium concourse, one woman opening a notebook at her seat, another holding a warm drink, both exchanging excited glances and quietly talking, camera follows them from behind as they watch the field, hand-held panning between women and the field, distant view of a baseball player on the field (not in focus), focus on small natural gestures: nodding, adjusting scarf, small hand gestures, people’s faces turned away or out of focus, no text overlays, no cinematic color grading, no slow motion, ambient stadium sounds.",
+    "veo": "vertical 9:16, photorealistic, handheld, natural lighting. 0-5s: Woman in her 20s enters Tokyo Dome concourse with another woman, both in winter coats and carrying bags. 5-10s: They sit at seats near the field, open a small notebook, sip from a warm drink, quietly exchange excited looks and softly chat, camera over their shoulders toward the field. 10-15s: They spot a player in the distance, one does a small fist pump, both lean forward in anticipation, camera pans from their profile to show the field, all faces turned away or gently blurred, background is the stadium’s morning atmosphere.",
+    "higgsfield": "vertical 9:16, 10-15s, photorealistic; handheld camera enters Tokyo Dome following two Japanese women from behind, slight shake and natural motion; slow pan as they settle at their seats and spread out a notebook, push-in to over-the-shoulder view as they watch the field and quietly react, lateral pan to show their small gestures and warm drinks; faces never fully visible, atmosphere is candid and natural, no overlays, winter indoor lighting."
+  },
+  "videoFile": "videos/2026-12-15.mp4",
+  "stadium": "東京ドーム"
+}
