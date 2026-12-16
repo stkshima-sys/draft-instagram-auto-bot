@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて第2回｜野球女子のクリスマス準備day！冬コーデ＆推し活グッズ自慢Vlog",
+  "scene": "東京ドームの観客席で、20代女性2人が冬コーデで並んで座り、好きな推し選手カラーの小物やグッズを手にわいわい自撮り。手元にクリスマスっぽいヘアアクセやミニギフトを見せながら、グッズを交換して盛り上がる。ラストはコンコースで球場グルメを分け合い、笑顔で乾杯する。",
+  "caption": "＼連載『推しの素顔を追いかけて』第2回／ 今日は“野球女子のクリスマス準備day”🎄✨東京ドームで冬仕様の観戦コーデ×推し活グッズを友達と自慢しあう短編Vlogです！\n\n寒い冬でもドームの中ならコートを脱いでお気に入りのニットやスカートで快適に観戦。推しカラーの小物やマフラーをさりげなくプラスして、仲良し女子だけの特別感を満喫しています。\n\nクリスマスらしいヘアアクセやミニギフト交換も楽しいポイント🎁 おそろいの推し活グッズや限定チャームの自慢タイムも盛り上がりポイント！\n\n最後は球場グルメをシェアして乾杯。野球×季節イベントの楽しみ方、女子ならではの“推し活準備day”を満喫できる瞬間をギュッとまとめました。\n\n一緒に野球観戦や推し活ができる仲間がいるって最高！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦",
+    "#クリスマス推し活"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic candid smartphone vlog footage, two Japanese women in their 20s sitting side by side in the stands at Tokyo Dome, dressed in winter casual clothing (knit, skirt, coat or scarf carried), holding small colorful towels or bags (no logos or visible text), showing off Christmas-themed hair accessories and exchanging small gifts, lively gestures and smiles, one angle with women from behind or in profile (faces not clearly visible), final shot sharing typical Japanese stadium food and toasting with drinks, slight natural handheld shake, no cinematic grading, just ordinary stadium lighting and a spontaneous, amateur feel.",
+    "veo": "Vertical 9:16, photorealistic, 10-15s. 0-5s: Two Japanese women in their 20s sitting in Tokyo Dome stands, winter casual outfits, holding pushi-colored small items, chatting and taking selfies, filmed from behind and diagonal. 5-10s: Close shot of their hands exchanging Christmas-themed hair accessories and tiny gifts, mild hand movement, candid laughter, no faces in focus. 10-15s: Both standing at stadium concourse table, sharing Japanese stadium food and toasting with drinks, filmed from the side or back, warm ambient stadium lighting, handheld, realistic smartphone footage.",
+    "higgsfield": "Vertical 9:16, photorealistic, 10-15s, handheld camera, slight natural shake; start with pan across Tokyo Dome stands to two Japanese women in winter casual clothing, then push-in on their hands as they show off Christmas-themed accessories and exchange small gifts, finish with a gentle pan as they share stadium food and toast, all shots avoiding close-up faces, maintaining candid, amateur atmosphere."
+  },
+  "videoFile": "videos/2026-12-16.mp4",
+  "stadium": "東京ドーム"
+}
