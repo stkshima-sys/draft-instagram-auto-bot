@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて第3回 女子が見た“オフの推し”リアル5選",
+  "slides": [
+    {
+      "heading": "遠征オフも推し活が止まらない",
+      "body": "冬の遠征やキャンプ地で見かけた推し選手。オフの街中では、パーカーやデニムなどの私服姿でラフに歩く姿にドキドキ！普段のグラウンドとは全く違う雰囲気に、偶然会えた時は友達と小声で盛り上がるよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women (20s) walking in Okinawa city, winter casual clothes (coat, knit, jeans), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names, no team logos on clothing"
+    },
+    {
+      "heading": "オフシーズンのカフェタイム目撃談",
+      "body": "推し球団のキャンプ地近くのカフェで、推し選手たちがリラックスして談笑している場面を発見。髪型やアクセサリー、コート姿も新鮮！女子同士で「今の髪色カワイイ…」と盛り上がるのもオフならではの楽しみ方だよね♪",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women (20s) in a cozy cafe, winter outfits (knit sweater, scarf), two women chatting and smiling, coffee cups on table, no text, no fan signs, no banners, no readable characters or names, no team logos on clothing"
+    },
+    {
+      "heading": "イベントでの推しのオフ感が最高",
+      "body": "ファンフェスタやイベント会場で見る推し選手の笑顔やファンサに胸キュン！普段よりリラックスした表情や、仲間とのじゃれ合いを見て、ますます推し活が楽しくなっちゃう。こんな瞬間を共有できる仲間がいると嬉しいよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women in indoor event hall, winter outfits (without coats), group of friends watching stage from audience, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names, no team logos on clothing"
+    },
+    {
+      "heading": "推しのSNSでプライベート感満載",
+      "body": "推し選手のSNSでアップされるオフショットは隠れた楽しみ！カジュアルコーデや私服グッズ、手作り料理の写真など、日常の一面に共感しちゃう。友達同士で「これ真似したい！」って盛り上がるのも冬のオフ推し活あるある。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women (20s) sitting together at a table, using smartphones, warm winter clothes, sharing photos and laughing, no text, no fan signs, no banners, no readable characters or names, no team logos on clothing"
+    },
+    {
+      "heading": "一人観戦派の推し活オフ事情",
+      "body": "冬のキャンプ見学やイベントに一人参加して、偶然推しの素顔に遭遇することも。静かに見守りつつ、心の中で“推しがんばれ〜”ってエール送っちゃう。帰り道に感想をDraftチャットでシェアするのもおすすめだよ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, young Japanese woman alone at a baseball field edge in winter, relaxed winter clothing (duffle coat, knit, backpack), viewing field from stands, no text, no fan signs, no banners, no readable characters or names, no team logos on clothing"
+    }
+  ],
+  "caption": "連載『推しの素顔を追いかけて』第3回は、女子目線で見つけた“推し選手のオフの素顔”リアルエピソード集！キャンプ地やイベント会場、オフの街中で偶然見かけた私服姿や、SNSで垣間見える日常の一コマ…。グラウンドでの勇姿とは違う推しの魅力にドキドキしたり、友達同士やひとり観戦派でも、それぞれの楽しみ方があるよね。Draftなら、自分と同じ推し活スタイルの仲間を見つけて、冬のオフシーズンも楽しめる！過去の連載も要チェック。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#推し活女子",
+    "#野球女子",
+    "#オフシーズン",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, young Japanese women (20s) hanging out at a Japanese baseball stadium in winter fashion, casual clothing (coat, scarf, denim), cheerful and relaxed, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-17/01_cover.jpg",
+    "media/carousel/2026-12-17/02_slide.jpg",
+    "media/carousel/2026-12-17/03_slide.jpg",
+    "media/carousel/2026-12-17/04_slide.jpg",
+    "media/carousel/2026-12-17/05_slide.jpg",
+    "media/carousel/2026-12-17/06_slide.jpg",
+    "media/carousel/2026-12-17/07_cta.jpg"
+  ]
+}
