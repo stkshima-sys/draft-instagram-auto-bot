@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて第3回｜女性ファンだけが知る！推しのギャップ瞬間3連発",
+  "scene": "神宮球場の観客席で友達2人が毛布にくるまって談笑→片方が推しの応援ボードを手に小さくジャンプ・リアクション→コンコースでホットドリンク片手に推しのプレー動画を見て盛り上がる。どのシーンも後ろ姿や横顔でリアルなスマホ撮影風。",
+  "caption": "＼連載第3回「推しの素顔を追いかけて」／\n今回は『女性ファンだけが知る推しのギャップ瞬間3連発』を神宮球場の現地感たっぷりにまとめました！\n\n①友達と他愛もない話をしてたのに、推しのプレー名場面が映ると急にテンションUPしちゃう瞬間😍\n②寒い観客席でホットドリンク片手に観戦しつつ、SNSで見つけた推しの“意外な素顔”動画をシェアし合って大盛り上がり！☕️📱\n③応援ボードは普段はバッグに隠しているのに、推しが打席に立つとこっそり取り出して思わず小さくガッツポーズしちゃう…🥰\n\nオフの球場って、推しのギャップが一番近くに感じられる場所かも。1人でも、仲間とでも「こんな瞬間わかる！」って思ったら、ぜひ #Draftで観戦 をつけてコメントしてね。\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "A vertical 9:16, 10-15s photorealistic smartphone vlog. Two Japanese women in their 20s wearing winter casual outfits (coats, scarves) sit in the spectators' stands at Meiji Jingu Stadium, seen from behind or in profile, casually chatting and wrapped in a blanket. One excitedly holds up a handmade, logo-less cheering board while making a small jump. Cut to the same women at the stadium concourse, holding hot drinks and looking at a phone together, reacting with joy. All shots feature natural ambient lighting, slight handheld shake, candid composition, no close-up faces, and a cozy real-life vibe.",
+    "veo": "vertical 9:16, photorealistic, amateur smartphone footage. 0-5s: Two Japanese women in their 20s, winter casual clothes and scarves, seen from behind, sitting in the stands at Meiji Jingu Stadium, wrapped in a blanket, chatting and laughing. 5-10s: One holds up a simple, logo-less cheering board and makes a small, excited jump as her friend watches, both captured from the side or behind, natural movement. 10-15s: At the stadium concourse, they hold hot drinks and peer together at a phone, showing each other a highlight video, reacting animatedly, all with candid, slightly imperfect framing, no close-up faces.",
+    "higgsfield": "Vertical 9:16, photorealistic. Shot 1: handheld, slow pan from behind as two Japanese women in their 20s sit in the stands at Meiji Jingu Stadium, wearing winter coats and scarves, chatting under a blanket (no faces shown). Shot 2: subtle handheld push-in as one excitedly lifts a logo-free cheering board and does a gentle jump. Shot 3: follow handheld as they walk along the concourse, then stop, holding hot drinks and watching a phone together, laughing. All shots have natural ambient light, soft focus, and a cozy winter stadium vibe. No close-up faces."
+  },
+  "videoFile": "videos/2026-12-17.mp4",
+  "stadium": "神宮球場"
+}
