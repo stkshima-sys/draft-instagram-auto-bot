@@ -1,13 +1,43 @@
 name: インサイト取得（毎日23:30 JST）
+run-name: インサイト取得（毎日23:30 JST）${{ inputs.source == 'timer' && ' [timer]' || '' }}
 
 on:
   schedule:
     # JST 23:30 = UTC 14:30
     - cron: "30 14 * * *"
   workflow_dispatch:
+    inputs:
+      source:
+        description: "時刻タイマーから起動するときは timer(手動実行は空欄)"
+        default: ""
+        required: false
 
 jobs:
+  # GitHubの定時実行は半日ほど遅れるため、時刻タイマー(Cloudflare)が動いている間は定時実行を見送る。
+  # タイマーが20時間以上動いていなければ、定時実行が予備として動く。
+  gate:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=true
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            SINCE=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            N=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/insights.yml/runs?event=workflow_dispatch&per_page=30" \
+              --jq "[.workflow_runs[] | select(.created_at > \"$SINCE\" and (.display_title | endswith(\"[timer]\")))] | length" || echo 0)
+            if [ "${N:-0}" != "0" ]; then RUN=false; echo "時刻タイマーが動いているため、定時実行は見送ります"; fi
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+
   insights:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
