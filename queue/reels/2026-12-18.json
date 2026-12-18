@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて第4回「“カープマダム”なりきり動画｜観戦女子のリアクション＆声まね5段階」",
+  "scene": "PayPayドームの観客席で、私服の20代女性2人が冬らしいコートやストール姿で談笑。カープファンのお姉さま風にリアクションや声まねをそれぞれ披露し合いながら盛り上がる。遠目からの手元や横顔、肩越しカットで、自然な笑いと共感の空気感が溢れる短尺Vlog。",
+  "caption": "＼連載「推しの素顔を追いかけて」第4回！／\n今日はPayPayドームから、“カープマダム”なりきり観戦女子のリアクション＆声まね5段階をこっそりシェアします🫶\n\n「推しの好プレーにグラスを掲げて拍手」「周囲と一緒に“やるわね〜”って盛り上がる」「球場の雰囲気にしっかり合わせた上品な声援」…みんなの憧れ“カープマダム”流な応援、実は女子同士でもめっちゃ盛り上がるんです！\n\n自然なテンションで、ちょっと大人っぽい観戦スタイルをマネする瞬間。友達同士で「これやるよね〜！」ってワイワイしながら、自分だけの“観戦キャラ”を探してみたくなります☺️\n\nPayPayドームは冬でも室内だから、アウターを脱いだおしゃれな私服コーデも映えポイント。SNS映えなチームカラー小物もさりげなく取り入れて、楽しい女子会観戦を楽しんでみて！\n\n「野球観戦」や「球場」って、じつは色んな応援スタイルがあって自由。Draftを使えば、同じノリの観戦仲間もきっと見つかるはず！\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#推し活",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic casual smartphone vlog footage. In a Japanese baseball stadium (PayPay Dome), two Japanese women in their 20s, wearing winter coats and scarves, are sitting in spectator seats. They are chatting, mimicking 'Carp madam' style reactions and gentle cheers, laughing together. Scenes focus on their backs, shoulders, and hands, with occasional side profiles turned slightly away from camera. Light is natural, exposure imperfect, candid moments with slight handheld shake. No close-up faces, no team logos, no text overlays, no cinematic effects.",
+    "veo": "0-5s: Handheld smartphone camera approaches two Japanese women in their 20s seated in PayPay Dome, both in winter casual outfits, chatting and looking excited. 5-10s: One woman mimics an elegant 'madam' style cheer, raising her hands in a graceful gesture, the other laughs and joins the act from the side, both seen from behind or at an angle. 10-15s: Close shots of hands clapping softly, scarves and small accessories in team colors visible, friends exchanging glances and smiling, all without direct face close-ups. Soft natural lighting, candid, imperfect, with ambient stadium sounds.",
+    "higgsfield": "vertical 9:16, 10-15s, start with a slow handheld pan from the back of two Japanese women in winter clothes seated in PayPay Dome, then a gentle handheld push-in as they mimic 'madam'-style cheers, subtle handheld shake, end with a small zoom on their hands clapping and accessories. Keep faces turned away or partially out of focus, natural stadium ambience, no text, no AI artifacts."
+  },
+  "videoFile": "videos/2026-12-18.mp4",
+  "stadium": "PayPayドーム"
+}
