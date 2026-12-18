@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-18",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "“カープマダム”推し活共感ポイント5選",
+  "slides": [
+    {
+      "heading": "見逃せない“推し語り”トーク",
+      "body": "現地やSNSで「推し選手のここが好き！」って語り合うのが女子観戦の醍醐味。一緒に喜んだり落ち込んだりできる仲間がいると、スタジアムがまるでホームに感じられるよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their 20s talking and laughing in their winter casual outfits (coats, knit scarves, denim, sneakers) at a Japanese baseball stadium seating area, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推しカラー小物のさりげなさ",
+      "body": "バッグやマフラーで推しチームのカラーを取り入れるのが“カープマダム”流。派手な応援グッズじゃなくても、さりげないポイントで気分が上がるから試してみて！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of winter accessories (knit scarf, tote bag, gloves) with subtle red accents, neatly arranged with a hot drink on a stadium bench, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "冬観戦の“ぽかぽか”装備",
+      "body": "冬場の観戦で必須なのはあったかコート＆カイロ。マフラーやニット帽も定番！「寒さ対策バッチリで推し活」を心がけてる仲間が多いのも共感ポイントです。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, top down view of winter items for baseball game (hand warmers, thick knit hat, wool socks, thermos bottle, stadium blanket), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "現地グルメが友情のきっかけに",
+      "body": "名物弁当やご当地グルメの食べ比べは、観戦仲間との定番タイム！「どれ食べた？」で盛り上がれるから、野球仲間が自然と増えちゃうのも“カープマダム”あるあるです。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of two Japanese women’s hands sharing bento and stadium snacks at a dome stadium seat in winter attire, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活を通じて仲間ができる",
+      "body": "応援する気持ちはひとりでも、語れる仲間ができた瞬間って最高！球場やイベントで出会ってSNSでもつながる、そんな推し活の輪が広がるのがカープマダム経験者の共通エピソードです。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, three Japanese women in their 20s in winter casual clothing (coats, scarves, gloves) taking a group selfie at a Japanese baseball stadium, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載「推しの素顔を追いかけて」第4回！前回や第1～3回も保存必須の内容なので、まだの人はぜひチェックしてみてね。今回は“カープマダム”体験談から学ぶ、共感間違いなしの推し活ポイントを5つ厳選。現地やSNSで語り合う推しトーク、さりげない推しカラー小物使い、冬のぽかぽか観戦装備、名物グルメをシェアする楽しさ…どれも野球観戦がもっと好きになるヒントばかり。ひとり観戦もいいけど、仲間が増えると推し活が何倍も楽しくなるよ！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#推し活",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, three Japanese women in their 20s enjoying winter baseball game at a Japanese stadium, wearing winter private clothes (coats, knit scarves, gloves), holding drinks and laughing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-18/01_cover.jpg",
+    "media/carousel/2026-12-18/02_slide.jpg",
+    "media/carousel/2026-12-18/03_slide.jpg",
+    "media/carousel/2026-12-18/04_slide.jpg",
+    "media/carousel/2026-12-18/05_slide.jpg",
+    "media/carousel/2026-12-18/06_slide.jpg",
+    "media/carousel/2026-12-18/07_cta.jpg"
+  ]
+}
