@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-19",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "冬のプロスピAファンフェスタ大阪初心者が楽しむポイント5選",
+  "slides": [
+    {
+      "heading": "現地の雰囲気を全身で感じる",
+      "body": "プロスピA ファンフェスタ 2026シーズン in 大阪は冬でもアツい！初めてでも会場の熱気や推しチームトークで自然に盛り上がれる空間。室内イベントなのでコートはクロークへ。ニットとデニム、マフラーのシンプル私服がちょうどいいよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a 20s Japanese woman in a casual winter outfit (knit sweater, jeans, scarf), indoors at an event venue, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "ステージもゲーム大会も気軽に参加",
+      "body": "会場では『プロ野球スピリッツA』のステージやトークショー、実際のバーチャル対決も盛りだくさん。初心者同士なら一緒に応援しながら観るのも楽しい！プレイ体験や観戦エリアは移動しやすい室内シューズが便利◎",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s watching a stage or large screen at an indoor event, casual winter clothing, sneakers, lively but not crowded, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活グッズ&冬の持ち物リスト",
+      "body": "会場内でも快適に過ごすため、必須アイテムは小さめバッグにまとめて。ハンドクリームやモバイルバッテリー、推しカラーのタオル（ロゴなし）、簡単なカイロもお忘れなく。荷物は最小限が冬イベントの鉄則！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, top-down flat lay of winter event essentials: portable battery, hand cream, small towel in team colors (no logos or text), compact bag, disposable warmers, for Japanese women, on a wooden background, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "仲間作りのきっかけもいっぱい",
+      "body": "一人参加や初心者でも友達ができやすいのがファンフェスタの魅力。推しチームやグッズの話題はもちろん、写真撮影をお願いされることも多め。まずは自分から「どこの球団好き？」と話しかけてみるのもアリ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two or more 20s Japanese women chatting and smiling in a warm indoor event setting, casual winter clothing, some with colorful scarves or towels but no logos, holding smartphones, friendly vibe, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "会場グルメもしっかり堪能",
+      "body": "イベント限定のご当地グルメや名物弁当が楽しめるのも冬イベントの醍醐味。席でゆっくり食べつつ、気になる人と感想をシェアすれば一気に距離も縮まるかも。冷たいドリンクより温かいメニューが定番。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of Japanese winter event food and bento on a table, hands of young women holding hot drinks, casual indoor scene, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載『推しの素顔を追いかけて』第5回は、初心者でも安心して楽しめる「プロスピA ファンフェスタ 2026シーズン in 大阪」の活用マニュアル！前回までの推し活エピも要チェックです。会場の雰囲気やゲームステージ、グッズ、グルメ…どれも冬ならではの楽しさが詰まってます。私服の冬イベントコーデや、推しカラーのワンポイントアイテム、初対面でも声をかけやすい雰囲気など、初心者が現地で困らないヒントをギュッとまとめました。球場観戦と違って天候を気にせず仲間探しできるから、オフシーズンの推し活にもぴったり！仲良くなった人とDraftで次の観戦仲間になるのもおすすめ。イベントの最新情報は公式サイトでチェックしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#プロ野球"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying an indoor baseball event at a venue like Grand Cube Osaka, winter casual clothes (coats, knitwear, scarves), lively atmosphere, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-19/01_cover.jpg",
+    "media/carousel/2026-12-19/02_slide.jpg",
+    "media/carousel/2026-12-19/03_slide.jpg",
+    "media/carousel/2026-12-19/04_slide.jpg",
+    "media/carousel/2026-12-19/05_slide.jpg",
+    "media/carousel/2026-12-19/06_slide.jpg",
+    "media/carousel/2026-12-19/07_cta.jpg"
+  ]
+}
