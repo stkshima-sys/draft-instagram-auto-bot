@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて 第5回｜プロスピAファンフェスタ大阪現地ショートレポ＆推し映えシーン特集",
+  "scene": "グランキューブ大阪で開催されたプロスピAファンフェスタ大阪の午前中、友達とワクワクしながら会場入りする日本人女性たち。会場内のにぎわいをバックに、推し活グッズを手元で見せ合いながら盛り上がる様子。ステージ近くでさりげなく記念写真を撮り合う後ろ姿や、思わず笑顔になる“推し映え”ショットが続く。",
+  "caption": "連載『推しの素顔を追いかけて』第5回は、プロスピAファンフェスタ大阪の現地ショートレポ＆推し映えシーン特集！🎉\n\nグランキューブ大阪の会場に、朝からワクワクしっぱなしの私たち。会場内はゲーム好き女子や野球ファンでいっぱいで、「推し」の話題で自然と盛り上がっちゃう雰囲気が最高でした💡 推し活グッズやネイル、小物でさりげなく“推し色”を取り入れてる女子も多数！大きな声じゃないけど、友達同士で写真を撮り合ったり、#野球観戦 の思い出がどんどん増えていくのが楽しいんです。\n\nステージ近くでふと推しの話になって笑い合ったり、売店でご当地グルメをちょこっとつまんだり。イベント会場ならではの“推しと一緒に楽しんでる感”が味わえるから、1人でも仲間とでも心から楽しめます。\n\nあなたはどれに共感しましたか？\n\n※イベント詳細や最新情報は公式サイトでチェックしてね",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#プロ野球",
+    "#球場グルメ",
+    "#推し活"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, casual smartphone vlog footage with natural handheld shake. Japanese women in their 20s, dressed in winter casual fashion, entering a lively Japanese baseball event venue (large hall, crowd background). Opening shot: two friends from behind, walking towards the entrance with excitement. Inside, a handheld shot of women sitting together on benches, chatting and showing each other small keychains or accessories (no visible logos or text). Close-up of hands exchanging cute souvenirs, then a pan to a group taking candid photos of each other near a stage area. All faces turned away, slightly imperfect lighting, natural ambient sound, and no cinematic effects.",
+    "veo": "Scene 1 (0-5s): Handheld shot from behind of two young Japanese women walking into a bustling event venue, wearing winter casual outfits, chatting and laughing. Scene 2 (5-10s): Inside the venue, candid shot of a small group seated, exchanging and showing off subtle 'oshi' accessories (like colored scarves or nail art), with natural crowd ambiance. Scene 3 (10-15s): The group casually takes smartphone photos of each other near a decorated stage area, focusing on their backs and shoulders; the mood is joyful and friendly, with no close-up faces.",
+    "higgsfield": "Handheld camera, slight pan following two Japanese women in their 20s walking into a busy indoor event venue; zoom-in on their hands sharing small accessories; push-in to a side view of the group photographing each other near a stage, with natural, slightly imperfect exposure and candid framing. Faces remain turned away throughout."
+  },
+  "videoFile": "videos/2026-12-19.mp4",
+  "stadium": "東京ドーム"
+}
