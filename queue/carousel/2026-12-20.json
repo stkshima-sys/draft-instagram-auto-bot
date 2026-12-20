@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-20",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "年末推し活と野球イベント保存版5選",
+  "slides": [
+    {
+      "heading": "冬の球場ならではの服装で",
+      "body": "冬の球場観戦はコートとニット、カラーマフラーでおしゃれ＆防寒どちらも叶う！小物に推しカラーを仕込んで気分UP。友達とはリンクコーデもおすすめです。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, a group of women in their 20s wearing casual winter outfits (coats, knit scarves, denim, sneakers, one with a colorful scarf as an accent) sitting together in the stands of a Japanese baseball stadium, enjoying the scene, no fan signs, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "イベントで仲間との思い出作り",
+      "body": "年末は野球イベントが盛りだくさん！「プロスピA ファンフェスタ 2026シーズン in 大阪」やファンフェスタなどで普段は会えない仲間と集まるのも楽しい。最新情報は公式サイトでチェック！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, a group of Japanese women enjoying an indoor baseball fan event, chatting, laughing, selfie moment, some holding event goods, cozy winter clothes, no fan signs, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "冬の球場グルメを満喫",
+      "body": "外の寒さも忘れる熱々グルメは冬こそ格別！名物弁当や球場で温かいスープを友達とシェアすると、推し活の合間の充電タイムにぴったりです。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of typical Japanese ballpark winter foods like hot soup in a cup, a popular stadium bento box, and hands of women in knitwear sharing food, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し語りで仲を深めるコツ",
+      "body": "Draftで出会った仲間と推しへの愛や観戦エピソードを語り合うと、自然と距離が縮まる！試合前後にカフェや球場周辺でゆっくり話すのもおすすめ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their 20s, seated at a cozy café table near a stadium, chatting and laughing, holding coffee, comfortable winter casual clothes, no fan signs, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "冬ならではの過ごし方で充実",
+      "body": "球場に行くだけが推し活じゃない！オフシーズンはキャンプ情報をSNSでシェアしたり、グッズ整理、写真まとめなどおうち時間も推し活になるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, a young Japanese woman at home in a warm sweater and socks, sitting on the floor with baseball-themed items (towel, photo albums, merchandise), organizing or creating a collage, cozy winter vibes, no fan signs, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載「推しの素顔を追いかけて」第6回！今年ラストの推し活＆野球イベント、どんな風に楽しんでますか？コートやニットでおしゃれに決めたり、グルメをみんなでシェアしたり。イベントに参加して仲間と最高の思い出を作るのも、この季節ならではの楽しみ方ですよね。Draftで知り合った観戦仲間と語り合う時間も、推しへの愛が深まる大切な瞬間！さらに、オフシーズンは自宅で写真やグッズまとめをしたり、次のシーズンをわくわくしながら計画したり…。どの推し活も冬ならではの充実感が溢れます。前回までの連載もぜひチェックして、あなたらしい推し活をもっと楽しんでね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#推し活",
+    "#観戦コーデ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, a group of Japanese women in their 20s in winter casual outfits (coats, knit scarves, sneakers), standing and smiling outside a Japanese baseball stadium, enjoying their time, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-20/01_cover.jpg",
+    "media/carousel/2026-12-20/02_slide.jpg",
+    "media/carousel/2026-12-20/03_slide.jpg",
+    "media/carousel/2026-12-20/04_slide.jpg",
+    "media/carousel/2026-12-20/05_slide.jpg",
+    "media/carousel/2026-12-20/06_slide.jpg",
+    "media/carousel/2026-12-20/07_cta.jpg"
+  ]
+}
