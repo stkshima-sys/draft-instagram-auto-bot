@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-20",
+  "category": "連載:推しの素顔を追いかけて",
+  "title": "推しの素顔を追いかけて第6回｜Draftで出会った野球仲間と東京ドームVlog",
+  "scene": "東京ドームのコンコースで私服の20代女性2人が笑顔で球場グルメをシェア。観客席で談笑しながらスマホで記念写真を撮り合う後ろ姿や横顔。売店近くで推しタオルをカバンからチラ見せし合って盛り上がる自然なワンシーン。",
+  "caption": "連載『推しの素顔を追いかけて』第6回は、Draftで出会った野球仲間と東京ドームで過ごした年末オフ会のVlog風まとめです！✨\n\n『球場で一緒に応援できる友達が欲しくてDraftに登録したら、同世代の女の子とマッチ。緊張しながら初めての現地集合だったけど、球場グルメを食べながら推しトークで一気に打ち解けました🍩\n\n試合のない日でも、野球トークで盛り上がれる仲間ができるって最高。写真を撮り合ったり、お互いの推しタオルを見せて盛り上がった瞬間は、まさに“野球好き女子の特権”って感じでした。\n\n「野球観戦は好きだけど、1人だとちょっと不安…」という人も、仲間と一緒だとさらに楽しい！新しい友達と過ごす球場の時間、あなたも体験してみませんか？\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#推し活",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10–15s, photorealistic, natural handheld smartphone vlog footage inside Tokyo Dome. Two Japanese women in their 20s, dressed in winter casual outfits (coats, knitwear, scarves), are seen from behind and side, walking through the concourse holding snacks, then sitting in the stands sharing food and taking photos of each other with their phones (no faces visible up close), laughing naturally. At the merch area, one shows a colorful towel (no logos/text), both interact with relaxed, everyday small gestures. Lighting is ambient, a bit mixed as in a real stadium, imperfect focus and casual composition, some hustle and bustle of the crowd in the background, no cinematic or AI vibe.",
+    "veo": "Vertical 9:16, photorealistic smartphone vlog inside Tokyo Dome. 0–5s: Two Japanese women in their 20s wearing winter casuals (coats, sweaters, no uniforms) walk together through the ballpark concourse, holding stadium snacks, seen from behind and partly in profile, with some natural hand movement. 5–10s: They sit in the outfield stands, chatting and laughing, one holds up a small colorful towel (no logos), the other snaps a candid photo with her phone; all faces are turned away or out of focus. 10–15s: At a busy food stall area, the friends compare their bags and baseball-related small items, sharing a casual, lively moment; camera is handheld, ambient lighting, no cinematic effects.",
+    "higgsfield": "Vertical 9:16, 10–15s, photorealistic casual smartphone vlog. Camera starts handheld following two Japanese women from behind as they walk the Tokyo Dome concourse, slight shake and unsteady pan; push-in as they sit in the stands, then gentle handheld pan as they take photos of each other and share snacks, faces turned away; quick handheld tilt at the merch/food area as one reveals a colorful towel from her bag, ending with a loose pullback to show the friends enjoying the lively stadium atmosphere. Lighting is natural and unfiltered."
+  },
+  "videoFile": "videos/2026-12-20.mp4",
+  "stadium": "東京ドーム"
+}
