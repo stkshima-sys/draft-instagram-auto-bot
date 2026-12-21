@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-21",
+  "category": "応援グッズ",
+  "title": "保存版・冬の応援グッズ女子的セレクト7選",
+  "slides": [
+    {
+      "heading": "冬観戦の必需品タオル",
+      "body": "球場での推し活に外せないのがタオル！首元に巻いたり膝にかけたりと防寒にもなるし、応援のタイミングで掲げるだけで一体感が出て盛り上がるよ。友達同士で色違いもかわいい✨",
+      "image_prompt": "flat lay, top-down view of neatly arranged colorful sports towels and a cozy scarf on a wooden bench, photorealistic, shot on smartphone, winter sunlight, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "防寒しながら楽しむ応援コーデ",
+      "body": "冬はコートやニット、マフラーであたたかく！帽子やバッグに好きな球団カラーの小物をプラスすると、一気に“推し活感”が出て気分もUP。観戦仲間とおそろもおすすめ。",
+      "image_prompt": "full-body outfit shot of two Japanese women in casual winter clothing with scarves and knit hats, outside a stadium, photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "ペンライト＆応援グッズで映える！",
+      "body": "ペンライトやミニフラッグは夜やドームで特に大活躍。ライトを振ると一体感MAXだし、写真映えも抜群。最新のイベントではオリジナルグッズも登場することが。現地で要チェック！",
+      "image_prompt": "flat lay, top-down view of neatly arranged penlights, mini flags, and gloves on a table at an indoor stadium seat, photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "グッズで会話が生まれるきっかけに",
+      "body": "推しのグッズを持っていると、実は「そのタオルかわいい！」などと声をかけられることも。観戦仲間を見つけるきっかけや、同じ推しの人と友達になる入口にもなりがち♪",
+      "image_prompt": "two Japanese women smiling and chatting in winter casual clothes, each holding a colorful sports towel over their arms near stadium seats, photorealistic, shot on smartphone, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "イベント限定グッズも楽しもう",
+      "body": "球場や冬のイベントでは限定マフラーやコラボ小物が手に入ることも。たとえば「阪神甲子園球場 甲子園エンジョイラン～2026～」ではタオルが特典に！最新情報は公式サイトでチェックしてね。",
+      "image_prompt": "flat lay, top-down view of limited-edition scarf, gloves, and a beanie neatly placed on a stadium seat, photorealistic, shot on smartphone, warm lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "冬の球場観戦、女子ならではの応援グッズって実はめちゃ大事だよね！防寒もおしゃれも叶うアイテムを賢く取り入れると、寒い日でもテンションUP。タオルやマフラーは定番だけど、実はペンライトやミニフラッグも写真映え＆一体感で超おすすめ。観戦仲間とおそろにしたり、持っているグッズがきっかけで友達ができることも！今季ならイベント限定グッズも見逃せません。冬だからこそ楽しめる推し活グッズ、ぜひあなたも自分だけのセレクトを見つけてみて。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#プロ野球",
+    "#応援グッズ",
+    "#観戦コーデ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese baseball stadium in winter, two Japanese women in their 20s wearing casual winter outfits with scarfs and knit hats, smiling and holding colorful towels, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-21/01_cover.jpg",
+    "media/carousel/2026-12-21/02_slide.jpg",
+    "media/carousel/2026-12-21/03_slide.jpg",
+    "media/carousel/2026-12-21/04_slide.jpg",
+    "media/carousel/2026-12-21/05_slide.jpg",
+    "media/carousel/2026-12-21/06_slide.jpg",
+    "media/carousel/2026-12-21/07_cta.jpg"
+  ]
+}
