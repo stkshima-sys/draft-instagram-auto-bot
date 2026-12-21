@@ -1,47 +1,40 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "events": [
     {
-      "name": "プロスピA ファンフェスタ 2026シーズン in 大阪",
-      "place": "グランキューブ大阪",
-      "period": "2026年12月26日(土)",
-      "source_url": "https://www.konami.com/games/prospi_a/fanfesta/",
-      "note": "人気ゲーム『プロ野球スピリッツA』ファン向けのステージ・大会イベントで、ゲーム好きな女性にも楽しめます。"
+      "name": "2027 SPRING CAMP Supported by Umios（横浜DeNAベイスターズ 春季キャンプ）",
+      "place": "宜野湾・嘉手納",
+      "period": "2月1日(月)～2月19日(金)（A班：宜野湾）、同期間（B班：嘉手納）",
+      "source_url": "https://sp.baystars.co.jp/news/2026/12/1218_05.php",
+      "note": "選手サイン会や練習見学など、選手との交流が楽しめる春の球春イベント"
     },
     {
-      "name": "プロスピA ファンフェスタ 2026シーズン in 東京",
-      "place": "ベルサール渋谷ガーデン",
-      "period": "2027年3月21日(日)",
-      "source_url": "https://www.konami.com/games/prospi_a/fanfesta/",
-      "note": "渋谷開催でアクセス抜群。ゲームとリアルイベントが融合した空間が魅力です。"
+      "name": "福岡ソフトバンクホークス 春季キャンプ（宮崎・筑後）",
+      "place": "宮崎市生目の杜運動公園（A・B組）、タマホームスタジアム筑後（C組）",
+      "period": "2月1日(月)～2月28日(日)（休養日あり／公式サイト参照）",
+      "source_url": "https://www.softbankhawks.co.jp/ex/springcamp/guide_enjoy.html",
+      "note": "毎日ファンサービス開催！サイン会や写真撮影などを間近で"
     },
     {
-      "name": "横浜DeNAベイスターズ 2027 SPRING CAMP Supported by Umios",
-      "place": "ユニオンですからスタジアム宜野湾／嘉手納野球場（沖縄県）",
-      "period": "A班：2027年2月1日(月)～2月23日(祝・火)、B班：2027年2月1日(月)～2月21日(日)",
-      "source_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php",
-      "note": "キャンプ期間中にマスコット登場やグルメ・グッズも充実、女子ファンも楽しめる体験型イベント。"
+      "name": "中日ドラゴンズ 春季沖縄キャンプ 応援ツアー“ドラパラパーティー”",
+      "place": "沖縄（キャンプ応援ツアー）",
+      "period": "出発日：2027年2月19日（金）～（3日間）",
+      "source_url": "https://chunichi-tour.co.jp/wp-content/uploads/2026/10/%E2%91%A420270219%E3%83%89%E3%82%A2%E3%83%A9NGO3%E6%97%A5%E9%96%93.pdf",
+      "note": "公式ファンクラブ会員向けツアーで、パーティーや限定グッズ付きでキャンプを満喫"
     },
     {
-      "name": "中日ドラゴンズ ファンフェスタ2026",
-      "place": "バンテリンドーム ナゴヤ",
-      "period": "2026年11月21日(土)",
-      "source_url": "https://dragons.jp/news/2026/fanfesta-eventdetails.php",
-      "note": "Z世代・ミレニアル世代対抗の合戦など、見どころ多数で女性にもワクワクな内容。"
+      "name": "2027年度春季非公式試合（オープン戦）",
+      "place": "各地（NPB主催オープン戦）",
+      "period": "2月20日（土）～3月21日（日）",
+      "source_url": "https://npb.jp/news/detail/20261218_01.html",
+      "note": "複数球団のオープン戦観戦で、選手のプレーを間近でチェック"
     },
     {
-      "name": "阪神甲子園球場 甲子園エンジョイラン～2026～",
-      "place": "阪神甲子園球場",
-      "period": "2026年12月13日(日)",
-      "source_url": "https://koshien.hanshin.co.jp/enjoyrun",
-      "note": "球場内をランニングできるユニーク体験。かわいいタオルやロッカー利用特典もあり楽しめます。"
-    },
-    {
-      "name": "オリックス・バファローズ 春季キャンプ見学ツアー（2027）",
-      "place": "オリックス 春季キャンプ地（宮崎県）",
-      "period": "2027年春（公式サイト参照）",
-      "source_url": "https://www.buffaloes.co.jp/_files/news/2026/111903-03.pdf",
-      "note": "キャンプ地への応援ツアーで、チームの裏舞台をじっくり見学でき、ファン活動好きな女性におすすめ。"
+      "name": "FUKUOKA MUSIC FES.2027 supported by Trunk（福岡ソフトバンクホークス主催 音楽フェス）",
+      "place": "みずほPayPayドーム（福岡）",
+      "period": "2027年1月30日（土）・1月31日（日）",
+      "source_url": "https://www.softbankhawks.co.jp/_pdf/news/2026/20261117_001_08.pdf",
+      "note": "ドームで開催される音楽フェス。ホークス球団協力のライブイベント"
     }
   ]
 }
