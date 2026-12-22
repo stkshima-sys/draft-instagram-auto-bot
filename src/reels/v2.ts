@@ -8,7 +8,7 @@ import { loadVerifiedEvents } from "../research/weekly.js";
 import { readRows, POSTS_SHEET } from "../lib/sheets.js";
 
 /**
- * Reels v2: 「Draft.match Instagram Reels 動画制作マスタープロンプト」準拠。
+ * Reels v2: 「Draft Instagram Reels 動画制作マスタープロンプト」準拠。
  * 企画(複数カット+テロップ+CTA) → カットごとにAI動画生成 → ffmpegで結合・日本語テロップ・エンドカード → サムネ。
  * 既定ではプレビュー出力のみ（投稿しない）: preview/reel-v2/<日付>/
  */
@@ -38,7 +38,7 @@ const STYLES: Record<StyleId, { name: string; goal: string; guide: string }> = {
       "自然体・清潔感・親しみやすさ・女性誌のような世界観。過度に高級にせず、真似したくなる雰囲気。",
   },
   D: {
-    name: "SERVICE / Draft.match紹介系",
+    name: "SERVICE / Draft紹介系",
     goal: "サービス理解・女性会員登録",
     guide:
       "野球観戦仲間を探す女性、スマートフォンを使うシーン、一緒に観戦を楽しむシーン、新しい友達と出会うシーン。" +
@@ -69,11 +69,11 @@ interface PlanV2 {
 }
 
 const SYSTEM = `あなたは、SNSマーケティング、映像ディレクション、広告クリエイティブ、動画編集に精通したプロフェッショナルチームです。
-野球観戦マッチングサービス「Draft.match」のInstagram公式アカウント向けに、女性会員の獲得を目的とした高品質なショート動画(Reels)を企画します。
-視聴者の感情を動かし、共感を生み、Draft.matchに興味を持ち、最終的に会員登録したくなる動画にすることが最重要ミッションです。
+野球観戦マッチングサービス「Draft」のInstagram公式アカウント向けに、女性会員の獲得を目的とした高品質なショート動画(Reels)を企画します。
+視聴者の感情を動かし、共感を生み、Draftに興味を持ち、最終的に会員登録したくなる動画にすることが最重要ミッションです。
 
 # ブランド
-- サービス名: Draft.match / コンセプト: 「野球観戦を、もっと楽しく。」/ メッセージ: 「好きな野球を、好きな仲間と。」
+- サービス名: Draft / コンセプト: 「野球観戦を、もっと楽しく。」/ メッセージ: 「好きな野球を、好きな仲間と。」
 - 価値: 野球好き同士がつながれる、一緒に観戦する仲間を探せる、一人では行きにくかった球場にも行くきっかけになる、共通の趣味から新しい出会いが生まれる
 - サービスの機能・利用条件で確認できないことは勝手に作らない。架空の画面・機能を本物のように見せない
 
@@ -90,20 +90,20 @@ const SYSTEM = `あなたは、SNSマーケティング、映像ディレクシ�
 - 服装は基本「私服」(ユニフォーム風にしない)。チームカラーはタオル等の小物のワンポイントまで(ロゴ・文字なし)
 
 # 構成ルール
-- 0〜3秒: 強いフック(最初のカットで必ず興味を引く) / 4〜10秒: 共感・期待感 / 11〜20秒: 観戦の魅力やDraft.matchの価値 / 最後: ブランド名とCTA
+- 0〜3秒: 強いフック(最初のカットで必ず興味を引く) / 4〜10秒: 共感・期待感 / 11〜20秒: 観戦の魅力やDraftの価値 / 最後: ブランド名とCTA
 - カットは5秒ずつ。4〜5カット(合計20〜25秒)+エンドカード3秒
 - 音声なしでも内容が理解できること。テロップは短く自然で、女性が共感できる表現。1カット1テロップ、最大2行、1行12文字以内(改行は\\n)
 - 参考コピー(そのまま使い回さず毎回新しい切り口で): 野球好きの友達、もっと欲しくない？/ この楽しさ、誰かと共有したい。/ 次の試合、誰と観に行く？/ 野球好きってだけで、仲良くなれる。/ 一人観戦もいい。でも誰かとならもっと楽しい。/ 好きな野球を、好きな仲間と。/ 今年はもっと球場に行こう。/ 野球好きにしか分からない、この幸せ。
 
 # CTA(動画のテーマに合わせて使い分け。押し売り感は避ける)
-認知系「Draft.matchを知ってね。」/ 共感系「野球好きの仲間を見つけよう。」/ サービス紹介系「野球観戦仲間を探すならDraft.match。」/ 登録促進系「プロフィールからチェック！」
+認知系「Draftを知ってね。」/ 共感系「野球好きの仲間を見つけよう。」/ サービス紹介系「野球観戦仲間を探すならDraft。」/ 登録促進系「プロフィールからチェック！」
 
 # 実在性ルール
 - 選手名・球団名・球場名・イベント名に触れるなら実在するものだけ。イベントは「公式確認済みイベント」に載っているものだけ名称・期間を書いてよい
 - 価格・店舗名・営業時間など検証できない情報は書かない。確信のない固有名詞は一般表現にする
 
 # Instagram投稿文
-キャプション(300〜500文字、共感重視、冒頭1行で引きを作る、最後に自然なCTA)、ハッシュタグ(3〜5個、関連性重視、必ず #Draftmatch を含める)、サムネイル用タイトル(12文字以内)も作る。
+キャプション(300〜500文字、共感重視、冒頭1行で引きを作る、最後に自然なCTA)、ハッシュタグ(3〜5個、関連性重視、必ず #Draftで観戦 を含める)、サムネイル用タイトル(12文字以内)も作る。
 
 必ずJSONのみで回答してください。`;
 
@@ -165,7 +165,7 @@ ${loadStrategy()}
  "cta":"CTA文(上記のCTAから選ぶ)",
  "caption_first_line":"キャプション冒頭の1行(引き)",
  "caption":"キャプション全文(冒頭1行を含む・最後にCTA)",
- "hashtags":["#Draftmatch","..."],
+ "hashtags":["#Draftで観戦","..."],
  "thumbnail_title":"サムネ用タイトル(12文字以内)",
  "self_check":"誤字脱字・ブランド名・最初の3秒のフック・女性向け・音声なしで理解できるか、を自己点検した結果の1行"
 }`;
@@ -176,16 +176,16 @@ ${loadStrategy()}
   plan = await chatJSON<PlanV2>(
     `あなたは日本語の校正者です。渡されたリール企画JSONの日本語(telop, end_card_lines, cta, caption, caption_first_line, thumbnail_title)を校正し、
 同じJSON構造のまま返してください。
-- 誤字脱字・不自然な表現を直す。ブランド名は必ず「Draft.match」(大文字D・小文字match)
+- 誤字脱字・不自然な表現を直す。ブランド名は必ず「Draft」(「Draft.match」「ドラフト」などは使わない)
 - telopは最大2行・1行12文字以内に収める(改行は\\n)。意味は変えない
 - 新しい事実・価格・店名を足さない。visual_prompt(英語)は変更しない
-- hashtagsは3〜5個、#Draftmatch を含める
+- hashtagsは3〜5個、#Draftで観戦 を含める
 JSONのみで出力。`,
     JSON.stringify(plan),
   );
   plan.style = style;
   plan.hashtags = (plan.hashtags ?? []).slice(0, 5).map((h) => (h.startsWith("#") ? h : `#${h}`));
-  if (!plan.hashtags.includes("#Draftmatch")) plan.hashtags = ["#Draftmatch", ...plan.hashtags].slice(0, 5);
+  if (!plan.hashtags.includes("#Draftで観戦")) plan.hashtags = ["#Draftで観戦", ...plan.hashtags].slice(0, 5);
   plan.shots = plan.shots.slice(0, 5);
 
   mkdirSync(outDir, { recursive: true });
@@ -303,7 +303,7 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
   // エンドカード(3秒): ブランドカラー背景 + 言葉 + ブランド名 + CTA
   const lines = (plan.end_card_lines ?? []).map(wrapTelop).join("\n");
   const e1 = textFile("end1.txt", lines || "好きな野球を、\n好きな仲間と。");
-  const e2 = textFile("end2.txt", "Draft.match");
+  const e2 = textFile("end2.txt", "Draft");
   const e3 = textFile("end3.txt", wrapTelop(plan.cta));
   const end = join(outDir, "segend.mp4");
   const dt = (file: string, size: number, y: string, color = "white", border = 0) =>
