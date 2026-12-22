@@ -1,0 +1,52 @@
+name: リールv2プレビュー作成（手動・投稿しない）
+run-name: リールv2プレビュー ${{ inputs.style && format('STYLE {0}', inputs.style) || '' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      style:
+        description: "動画スタイル A=映画CM / B=TikTok / C=ライフスタイル / D=サービス紹介（空欄=日替わり）"
+        default: ""
+        required: false
+
+concurrency:
+  group: reel-v2-preview
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: 日本語フォントとffmpegを準備
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk ffmpeg
+      - name: リールv2を作成（企画→カット生成→テロップ合成→サムネ）
+        run: npm run reel:v2
+        env:
+          REEL_STYLE: ${{ inputs.style }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+          GOOGLE_SHEETS_ID: ${{ secrets.GOOGLE_SHEETS_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
+          REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
+          REPLICATE_VIDEO_MODEL: ${{ vars.REPLICATE_VIDEO_MODEL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-v2-preview
+          path: |
+            preview/reel-v2/**/reel.mp4
+            preview/reel-v2/**/thumbnail.jpg
+            preview/reel-v2/**/plan.json
+            preview/reel-v2/**/投稿パッケージ.md

@@ -13,6 +13,7 @@
     "reel:generate": "tsx src/scheduler/reel.ts generate",
     "reel:video": "tsx src/scheduler/reel.ts video",
     "reel:post": "tsx src/scheduler/reel.ts post",
+    "reel:v2": "tsx src/scheduler/reel.ts v2",
     "insights": "tsx src/scheduler/insights.ts",
     "weekly": "tsx src/scheduler/weekly.ts",
     "research": "tsx src/scheduler/research.ts",
