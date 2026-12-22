@@ -259,8 +259,13 @@ const FONT_CANDIDATES = [
 ];
 
 function wrapTelop(t: string): string {
-  const s = t.replace(/\\n/g, "\n").trim();
-  if (s.includes("\n") || s.length <= 12) return s;
+  // 改行コード・制御文字・不可視文字を除去して、行ごとに整える(豆腐□表示の防止)
+  const lines = t
+    .split(/\\n|\r\n|\n|\r|\u2028|\u2029/)
+    .map((l) => l.replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2060\ufeff]/g, "").trim())
+    .filter(Boolean);
+  const s = lines.join("\n");
+  if (lines.length > 1 || s.length <= 12) return s;
   const mid = Math.ceil(s.length / 2);
   return `${s.slice(0, mid)}\n${s.slice(mid)}`;
 }
@@ -275,18 +280,33 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
   const W = 1080, H = 1920;
   const parts: string[] = [];
 
-  const textFile = (name: string, text: string) => {
-    const p = join(outDir, name);
-    writeFileSync(p, text, "utf-8");
-    return p;
+  /** 1行=1つのdrawtext。改行文字をdrawtextに渡すと豆腐(□)になるため、行ごとに別々に描画する */
+  const lineFilters = (
+    name: string,
+    text: string,
+    size: number,
+    y0: number,
+    o: { color?: string; box?: boolean; border?: number; enable?: string } = {},
+  ): string => {
+    const lines = wrapTelop(text).split("\n");
+    const lh = Math.round(size * 1.5);
+    return lines
+      .map((ln, i) => {
+        const f = join(outDir, `${name}_${i}.txt`);
+        writeFileSync(f, ln, "utf-8");
+        return (
+          `drawtext=fontfile='${font}':textfile='${f}':fontsize=${size}:fontcolor=${o.color ?? "white"}:` +
+          `borderw=${o.border ?? 4}:bordercolor=black@0.85:` +
+          (o.box === false ? "" : "box=1:boxcolor=black@0.35:boxborderw=22:") +
+          `x=(w-text_w)/2:y=${y0 + i * lh}` +
+          (o.enable ? `:enable='${o.enable}'` : "")
+        );
+      })
+      .join(",");
   };
-  const drawtext = (file: string, size: number, yExpr: string, extra = "") =>
-    `drawtext=fontfile='${font}':textfile='${file}':fontsize=${size}:fontcolor=white:borderw=4:bordercolor=black@0.85:` +
-    `box=1:boxcolor=black@0.35:boxborderw=26:line_spacing=14:x=(w-text_w)/2:y=${yExpr}${extra}`;
 
   shotFiles.forEach((f, i) => {
     const isHook = i === 0;
-    const tf = textFile(`telop${i + 1}.txt`, wrapTelop(plan.shots[i].telop));
     const out = join(outDir, `seg${i + 1}.mp4`);
     const vf = [
       `scale=${W}:${H}:force_original_aspect_ratio=increase`,
@@ -294,23 +314,21 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
       "fps=30",
       "format=yuv420p",
       // フック(1カット目)は大きく上寄り、それ以外は下寄り
-      drawtext(tf, isHook ? 92 : 76, isHook ? "h*0.20" : "h*0.70", ":enable='between(t,0.15,4.85)'"),
+      lineFilters(`telop${i + 1}`, plan.shots[i].telop, isHook ? 92 : 76, isHook ? 360 : 1300, { enable: "between(t,0.15,4.85)" }),
     ].join(",");
     ff(["-i", f, "-t", "5", "-vf", vf, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "18", out]);
     parts.push(out);
   });
 
   // エンドカード(3秒): ブランドカラー背景 + 言葉 + ブランド名 + CTA
-  const lines = (plan.end_card_lines ?? []).map(wrapTelop).join("\n");
-  const e1 = textFile("end1.txt", lines || "好きな野球を、\n好きな仲間と。");
-  const e2 = textFile("end2.txt", "Draft");
-  const e3 = textFile("end3.txt", wrapTelop(plan.cta));
   const end = join(outDir, "segend.mp4");
-  const dt = (file: string, size: number, y: string, color = "white", border = 0) =>
-    `drawtext=fontfile='${font}':textfile='${file}':fontsize=${size}:fontcolor=${color}:borderw=${border}:bordercolor=black@0.5:line_spacing=18:x=(w-text_w)/2:y=${y}`;
   ff([
     "-f", "lavfi", "-i", `color=c=0x0B2447:s=${W}x${H}:r=30:d=3`,
-    "-vf", [dt(e1, 78, "h*0.30"), dt(e2, 120, "h*0.50", "0xFFD166"), dt(e3, 56, "h*0.64")].join(","),
+    "-vf", [
+      lineFilters("end1", (plan.end_card_lines ?? []).join("\n") || "好きな野球を、\n好きな仲間と。", 78, 560, { box: false, border: 0 }),
+      lineFilters("end2", "Draft", 130, 940, { box: false, border: 0, color: "0xFFD166" }),
+      lineFilters("end3", plan.cta, 56, 1180, { box: false, border: 0 }),
+    ].join(","),
     "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", end,
   ]);
   parts.push(end);
@@ -327,14 +345,12 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
   ]);
 
   // サムネイル: 1カット目の2秒付近 + タイトル
-  const tt = textFile("thumb.txt", wrapTelop(plan.thumbnail_title));
   const thumb = join(outDir, "thumbnail.jpg");
   ff([
     "-ss", "1.8", "-i", parts[0], "-frames:v", "1",
-    "-vf", drawtext(tt, 110, "h*0.62"), "-q:v", "2", thumb,
+    "-vf", lineFilters("thumb", plan.thumbnail_title, 110, 1180), "-q:v", "2", thumb,
   ]);
 
-  // 管理用ファイルを整理
   console.log(`✅ 合成完了: ${video}`);
   return { video, thumb };
 }
