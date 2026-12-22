@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-22",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "FA移籍が推し活女子に与える本音インパクト5選",
+  "slides": [
+    {
+      "heading": "FA移籍シーズンは感情が大渋滞",
+      "body": "冬のストーブリーグ、推し選手の移籍ニュースにドキドキとソワソワが止まらない…！応援してきた選手が離れる寂しさ、でも新しい場所での活躍も見たい女子の複雑な気持ち、とっても共感しちゃうよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman (20s) in winter casual outfit with coat, scarf and tote bag, standing outside a Japanese baseball stadium entrance, slightly emotional or surprised, no text, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し移籍で応援スタイル見直しも",
+      "body": "推し選手の新天地に合わせて、球場遠征プランや観戦仲間とのやりとりも変化しがち！新しい球場やご当地グルメを一緒に巡る計画を立てるのも、移籍がきっかけになることって多いよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their twenties in casual winter outfits, holding map and smartphone, discussing travel plans at a café table, no text, no fan signs, no banners, no team logos or player names on clothing"
+    },
+    {
+      "heading": "SNSでの推し活トークが広がる",
+      "body": "移籍発表後はSNSで「どうする？」と女子同士のトークが急増！共通の推し仲間と意見をシェアしたり、新たな観戦仲間を探すきっかけにもなるよ。自分の気持ちを言葉にすると、モヤモヤが少し楽になることも。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women (20s) in a cozy indoor space, one typing on smartphone, others looking at their phones, chatting and laughing, wearing knit sweaters, no text, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "“現地体験”で気持ちが前向きに",
+      "body": "実際に新しい球場に行って、推し選手のユニ姿やプレーを見た瞬間「遠征してよかった」と思う女子、多いはず。新しい推し活フィールドを全身で楽しむことで、気持ちも切り替わりやすくなるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman (20s) in casual winter clothing (no uniform), sitting with friends in stadium seats, excitedly watching the field, holding a neutral-colored tote with a team-color towel peeking out, no text, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間との絆がもっと深まる",
+      "body": "推しの移籍で感じる寂しさや新天地へのワクワク、不安…そんな複雑な本音を分かち合える観戦仲間がいると、本当に心強い。Draftのようなサービスで、同じ気持ちの女子同士つながるのもアリかも。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women (20s) in winter casual clothes, laughing and huddling together in the stands, sharing hot drinks, no text, no banners, no uchiwa fans, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載「ストーブリーグ女子流新常識」第2回！今回は“FA選手の移籍”が野球女子の推し活にどんなリアルな影響を与えるのか、共感必至の本音エピソードで深掘りしました。応援スタイルの変化やSNSトーク、遠征決行、観戦仲間との絆まで、冬ならではの女子視点をギュッと詰めています。推しの移籍でモヤモヤしたり、逆にワクワクが止まらなくなったり…そんな気持ち、みんなでシェアしませんか？次回も楽しみにしていてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#FA移籍",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s in winter casual fashion (coat, knit, scarf), standing together outside a Japanese baseball stadium in winter, holding tote bags with a subtle team-color towel visible, no text, no banners, no uchiwa fans, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-22/01_cover.jpg",
+    "media/carousel/2026-12-22/02_slide.jpg",
+    "media/carousel/2026-12-22/03_slide.jpg",
+    "media/carousel/2026-12-22/04_slide.jpg",
+    "media/carousel/2026-12-22/05_slide.jpg",
+    "media/carousel/2026-12-22/06_slide.jpg",
+    "media/carousel/2026-12-22/07_cta.jpg"
+  ]
+}
