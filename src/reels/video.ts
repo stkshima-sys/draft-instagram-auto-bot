@@ -36,7 +36,7 @@ export async function generateVideo(): Promise<boolean> {
     duration: 10,
   };
   if (plan.startImage && existsSync(plan.startImage)) {
-    input.image = `${env.mediaBaseUrl}/${plan.startImage.replace(/\\/g, "/")}`;
+    input.image = `${env.mediaBaseUrl}/${plan.startImage.replace(/\\/g, "/").split("/").map(encodeURIComponent).join("/")}`;
     console.log(`📷 実写写真を起点に生成: ${plan.startImage}`);
   }
   const create = await fetch(
