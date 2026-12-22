@@ -17,11 +17,13 @@ type StyleId = "A" | "B" | "C" | "D";
 
 const STYLES: Record<StyleId, { name: string; goal: string; guide: string }> = {
   A: {
-    name: "CINEMATIC / 映画・CM系",
-    goal: "感情移入・ブランド認知・共感獲得",
+    name: "CM / テレビCM・広告系",
+    goal: "ブランド認知・共感獲得・Draftへの興味づけ",
     guide:
-      "球場に向かう女性、球場に入った瞬間の景色、試合前の期待感、応援する姿、試合を見て笑顔になる瞬間、夕暮れやナイターの球場、観戦後の余韻。" +
-      "映画のような自然な光、シネマティックなカメラワーク、スローモーション、浅い被写界深度、自然な表情。感情重視で説明しすぎない。",
+      "テレビCMのように明るく爽やかで、メッセージが一目で伝わる広告クリエイティブ。映画風の暗いトーン・スローモーション・浅い被写界深度・シネマティックなカメラワークは使わない。" +
+      "映像: 晴れやかな自然光、明るくクリーンな色味、笑顔で球場に向かう女性、友達と笑い合う観戦シーン、球場グルメで乾杯、スタンドで応援して盛り上がる様子、ホームの歓声。" +
+      "カメラはしっかり安定した広告らしい構図(正面〜斜めのミディアムショット)、テンポよく場面が変わる。" +
+      "構成はCMらしく『共感の入口(あるある)→ Draftで解決 → 楽しい未来 → ブランド名とキャッチコピー』。キャッチコピーが主役で、テロップは大きく分かりやすく。",
   },
   B: {
     name: "TREND / TikTok系",
@@ -232,7 +234,7 @@ export async function generateShots(plan: PlanV2, outDir: string): Promise<strin
   console.log(`🎬 ${plan.shots.length}カットを並列生成: ${model}`);
   const common =
     "Vertical 9:16 photorealistic footage of real Japanese women in their 20s at a Japanese professional baseball stadium, natural skin and faces, " +
-    "natural hands, realistic proportions, natural movement, natural ambient lighting, shot like a high-quality camera, no text, no logos, no watermark, no subtitles. ";
+    "natural hands, realistic proportions, natural movement, bright natural daylight, clean fresh colors, stable commercial-style camera, TV commercial quality, no slow motion, no cinematic look, no text, no logos, no watermark, no subtitles. ";
   const files: string[] = [];
   for (let i = 0; i < plan.shots.length; i++) {
     const s = plan.shots[i];
