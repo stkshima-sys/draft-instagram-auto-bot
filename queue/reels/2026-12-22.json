@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識 第2回｜FA移籍発表の“女子的あるある”5段階リアクション",
+  "scene": "PayPayドームの観客席で、推し活女子がスマホでFA移籍ニュースを見ている。友達と肩を寄せたり、一人で思わずスマホを見つめてフリーズ→驚き→困惑→共感→前向きな笑顔と、5段階の小さなリアクションが静かに流れる。冬の私服コーデで、身に着けたチームカラーワンポイントやホットドリンク、ご当地グルメなども映る。",
+  "caption": "【連載】ストーブリーグ女子流新常識、第2回は『FA移籍発表時の“女子的あるある”5段階リアクション』！\n\nペナントレースが終わったこの時期、推し活女子の心をざわつかせるのがFA移籍のニュース。PayPayドームのスタンドや売店エリアで、スマホを見て「えっ!?」と凍りついたり、「信じられない…」と友達と目を合わせて固まったり。最初はショックだけど、段々と「これもプロ野球の醍醐味だよね」と気持ちを整理して、最後には「新天地でも応援しよう！」って切り替えられる。そんな“リアルな5段階”を、冬の私服スタイルで再現したショートVlog風リールです。\n\n球場グルメ片手に、仲間と語り合ったり、ひとり推し活中の静かな気持ちの動き――みんなはどんな瞬間が一番共感できる？\n\n#野球観戦 #球場 #冬コーデ #Draftで観戦 #プロ野球女子\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球観戦",
+    "#球場",
+    "#冬コーデ",
+    "#プロ野球女子"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, duration 12 seconds. A Japanese woman in her 20s wearing cozy winter casual clothes (knit, coat, scarf) is sitting in the audience seats at PayPay Dome, holding her smartphone. She checks FA transfer news, visibly freezes in surprise, then glances at her friend, sighs, looks thoughtful, shares a knowing look, and finally smiles as if moving on. Hand-held, slightly shaky footage, candid, with ambient stadium sound. A friend seen from side or behind may appear, also wearing winter casual. No close-up faces. Subtle team color points on scarf or small bag, no visible logos. Hold a hot drink or a local snack. Lighting is natural, realistic smartphone quality, no cinematic effect.",
+    "veo": "Cut 1 (0-5s): Handheld shot from behind of a Japanese woman (20s) in winter casual clothes sitting in PayPay Dome stands, looking at her smartphone; she suddenly stops, hand over mouth, surprised. Cut 2 (5-10s): Side angle, her friend (also 20s, winter casual) leans in, they exchange looks of shock and slight smile, quietly sharing the moment. Cut 3 (10-15s): Over-the-shoulder, focus on her face turning to acceptance and a small, reassuring smile as she takes a sip of a hot drink; background shows stadium interior, candid, imperfect lighting, no text or overlays.",
+    "higgsfield": "Handheld camera, vertical framing. Slow pan from behind over a woman's shoulder as she reads her smartphone in the stands at PayPay Dome. Slight push-in as her body tenses in surprise, then relaxes. A gentle lateral move as her friend leans into frame from the side. Final static handheld shot as both gaze back at the field, one holding a hot drink, smiling softly. Natural ambient lighting, no stabilized gimbal look."
+  },
+  "videoFile": "videos/2026-12-22.mp4",
+  "stadium": "PayPayドーム"
+}
