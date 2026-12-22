@@ -195,16 +195,23 @@ JSONのみで出力。`,
 }
 
 async function replicateRun(model: string, input: Record<string, unknown>): Promise<string> {
-  const create = await fetch(`https://api.replicate.com/v1/models/${model}/predictions`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.replicateToken}`,
-      "Content-Type": "application/json",
-      Prefer: "wait=10",
-    },
-    body: JSON.stringify({ input }),
-  });
-  if (!create.ok) throw new Error(`Replicate起動失敗: ${create.status} ${await create.text()}`);
+  // クレジット残高が少ないと毎分6回・同時1件に制限される(429)ため、待って再試行する
+  let create: Response | undefined;
+  for (let attempt = 1; attempt <= 8; attempt++) {
+    create = await fetch(`https://api.replicate.com/v1/models/${model}/predictions`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${env.replicateToken}`,
+        "Content-Type": "application/json",
+        Prefer: "wait=10",
+      },
+      body: JSON.stringify({ input }),
+    });
+    if (create.status !== 429) break;
+    console.log(`   ⏳ 429(レート制限) ${attempt}/8 → 15秒待って再試行`);
+    await new Promise((r) => setTimeout(r, 15_000));
+  }
+  if (!create || !create.ok) throw new Error(`Replicate起動失敗: ${create?.status} ${create ? await create.text() : ""}`);
   let p = (await create.json()) as { id: string; status: string; output?: unknown; error?: string };
   const start = Date.now();
   while (!["succeeded", "failed", "canceled"].includes(p.status)) {
@@ -226,22 +233,22 @@ export async function generateShots(plan: PlanV2, outDir: string): Promise<strin
   const common =
     "Vertical 9:16 photorealistic footage of real Japanese women in their 20s at a Japanese professional baseball stadium, natural skin and faces, " +
     "natural hands, realistic proportions, natural movement, natural ambient lighting, shot like a high-quality camera, no text, no logos, no watermark, no subtitles. ";
-  const files = await Promise.all(
-    plan.shots.map(async (s, i) => {
-      const input: Record<string, unknown> = {
-        prompt: `${common}${plan.character}. ${s.visual_prompt}`,
-        aspect_ratio: "9:16",
-        duration: 5,
-      };
-      if (/seedance/i.test(model)) input.resolution = "1080p";
-      const url = await replicateRun(model, input);
-      const buf = Buffer.from(await (await fetch(url)).arrayBuffer());
-      const f = join(outDir, `shot${i + 1}.mp4`);
-      writeFileSync(f, buf);
-      console.log(`   ✔ shot${i + 1} (${(buf.length / 1e6).toFixed(1)}MB)`);
-      return f;
-    }),
-  );
+  const files: string[] = [];
+  for (let i = 0; i < plan.shots.length; i++) {
+    const s = plan.shots[i];
+    const input: Record<string, unknown> = {
+      prompt: `${common}${plan.character}. ${s.visual_prompt}`,
+      aspect_ratio: "9:16",
+      duration: 5,
+    };
+    if (/seedance/i.test(model)) input.resolution = "1080p";
+    const url = await replicateRun(model, input);
+    const buf = Buffer.from(await (await fetch(url)).arrayBuffer());
+    const f = join(outDir, `shot${i + 1}.mp4`);
+    writeFileSync(f, buf);
+    console.log(`   ✔ shot${i + 1} (${(buf.length / 1e6).toFixed(1)}MB)`);
+    files.push(f);
+  }
   return files;
 }
 
