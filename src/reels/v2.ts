@@ -289,6 +289,9 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
     o: { color?: string; box?: boolean; border?: number; enable?: string } = {},
   ): string => {
     const lines = wrapTelop(text).split("\n");
+    // 画面幅(1080px)からはみ出さないよう、最長行に合わせて文字サイズを自動縮小
+    const maxLen = Math.max(...lines.map((l) => l.length), 1);
+    size = Math.min(size, Math.floor(960 / maxLen));
     const lh = Math.round(size * 1.5);
     return lines
       .map((ln, i) => {
@@ -347,8 +350,8 @@ export function compose(plan: PlanV2, shotFiles: string[], outDir: string): { vi
   // サムネイル: 1カット目の2秒付近 + タイトル
   const thumb = join(outDir, "thumbnail.jpg");
   ff([
-    "-ss", "1.8", "-i", parts[0], "-frames:v", "1",
-    "-vf", lineFilters("thumb", plan.thumbnail_title, 110, 1180), "-q:v", "2", thumb,
+    "-ss", "1.8", "-i", shotFiles[0], "-frames:v", "1",
+    "-vf", `scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},` + lineFilters("thumb", plan.thumbnail_title, 110, 1180), "-q:v", "2", thumb,
   ]);
 
   console.log(`✅ 合成完了: ${video}`);
