@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "推しの移籍・残留でも楽しむ女子流応援テク5選",
+  "slides": [
+    {
+      "heading": "推しの移籍ニュースに揺れる時",
+      "body": "移籍でも残留でも、推し選手のニュースは一喜一憂しがち。SNSでお祝いコメントや応援メッセージを発信すると、同じ気持ちの仲間とつながりやすくなるよ。コメント欄で友達もできるかも。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese baseball stadium stands in winter, 20s Japanese woman in casual winter coat, knit sweater, and scarf, checking her phone with a gentle smile, background with out-of-focus field, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活ポストの工夫で仲間発見",
+      "body": "#推し活 や #野球女子 などタグを使って、推し選手の思い出や現地応援の写真を投稿してみよう。ストーリーや投稿でオリジナル応援画像や冬の観戦コーデもシェアすると、共感やDMが増えるかも！",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay of winter fan items neatly arranged: muffler, gloves, portable battery, smartphone showing SNS post, baseball-themed keychain, and a colorful towel (plain, no logos), natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "移籍先・新天地も楽しみ尽くす！",
+      "body": "推し選手が新天地で活躍する時は、新しい球場やグルメ情報もSNSでリサーチ。遠征観戦の様子もシェアすると、先輩ファンから現地の楽しみ方を教えてもらえることも。観戦仲間もどんどん広がる！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s in winter casual (long coat, knit, scarf), excitedly eating stadium food (like curry rice) at a baseball stadium, taking a photo of food, bright indoor lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "オフの推し活もSNSで盛り上げ",
+      "body": "オフシーズンは春季キャンプや球団のイベント情報もSNSでシェア。実際にキャンプやオープン戦観戦に行った思い出をポストすれば、同じような推し活女子が集まるきっかけに。情報交換も楽しい！",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in their 20s in layered winter casual clothes (coats, scarves), chatting happily at a Japanese baseball stadium during daylight, one taking a selfie, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "大切なのは“好き”を続ける気持ち",
+      "body": "移籍・残留どちらでも大事なのは“応援したい”という想い。SNSや観戦を通して自分らしく推し活しよう。仲間とシェアすることで、野球がもっと楽しくなるはず！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s sitting in stadium stands in a cozy winter outfit (warm coat, jeans, scarf, beanie), smiling gently while watching the field during a baseball off-season day, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "ストーブリーグ女子流新常識・第3回！移籍や残留…オフの推し活はSNSが味方。前後の回もぜひチェックしてね。同じ推しの仲間が見つかると、野球観戦が何倍も楽しくなるよね。今回はSNSで“推しの応援”を続ける女子流テクを厳選して紹介。移籍ニュースにはリアルな気持ちを投稿したり、オリジナルな応援画像でアカウントを盛り上げたり、遠征やオフの情報交換をしたり…どれも“好き”の気持ちを表現しやすい方法ばかり！球場やイベント現地で撮った写真・グルメ・観戦コーデのシェアも、ファン同士の会話が広がるきっかけに。新しい応援環境や仲間との出会いも、SNSならではの楽しみだよ。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#推し活",
+    "#Draftで観戦",
+    "#観戦仲間",
+    "#球場グルメ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese baseball stadium, 20s Japanese women enjoying a winter game from the stands in casual coats and scarves, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-23/01_cover.jpg",
+    "media/carousel/2026-12-23/02_slide.jpg",
+    "media/carousel/2026-12-23/03_slide.jpg",
+    "media/carousel/2026-12-23/04_slide.jpg",
+    "media/carousel/2026-12-23/05_slide.jpg",
+    "media/carousel/2026-12-23/06_slide.jpg",
+    "media/carousel/2026-12-23/07_cta.jpg"
+  ]
+}
