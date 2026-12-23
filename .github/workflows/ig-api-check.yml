@@ -1,0 +1,31 @@
+name: Instagram読み取り試験（手動・投稿しない）
+
+on:
+  workflow_dispatch:
+    inputs:
+      hashtag:
+        description: "試すハッシュタグ(#なし)"
+        default: "野球観戦"
+        required: false
+      username:
+        description: "調べる公開ビジネス/クリエイターアカウント名(任意)"
+        default: ""
+        required: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/ig-api-check.mjs
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+          CHECK_HASHTAG: ${{ inputs.hashtag }}
+          CHECK_USERNAME: ${{ inputs.username }}
