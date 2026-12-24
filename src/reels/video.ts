@@ -1,7 +1,14 @@
-import { readFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { readFileSync, existsSync, mkdirSync, writeFileSync, renameSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { env, todayJST } from "../config/env.js";
 import type { ReelPlan } from "./generate.js";
+import { checkVideoFrames } from "./textcheck.js";
+
+const MAX_ATTEMPTS = 3;
+const NO_TEXT =
+  "Important: the women have empty hands resting on their laps, wearing plain solid-color clothes " +
+  "without any print or pattern. Only the women, plain stadium seats, sky and field, softly out of focus. " +
+  "No objects, no signs, no writing anywhere. Upright vertical framing.";
 
 /**
  * Replicate API経由でAI動画を生成する（任意機能）。
@@ -28,17 +35,28 @@ export async function generateVideo(): Promise<boolean> {
     return false;
   }
 
-  console.log(`🎬 Replicateで動画生成開始: ${env.replicateVideoModel}`);
-  // 実写写真があればimage-to-video（公開rawURL経由で渡す）。無ければtext-to-video
-  const input: Record<string, unknown> = {
-    prompt: plan.prompts.kling,
-    aspect_ratio: "9:16",
-    duration: 10,
-  };
-  if (plan.startImage && existsSync(plan.startImage)) {
-    input.image = `${env.mediaBaseUrl}/${plan.startImage.replace(/\\/g, "/").split("/").map(encodeURIComponent).join("/")}`;
-    console.log(`📷 実写写真を起点に生成: ${plan.startImage}`);
+  // AIは看板などの文字を正しく描けないため、生成後にコマを検品し、不合格なら作り直す
+  mkdirSync("videos", { recursive: true });
+  const tmpPath = join("videos", `${date}.tmp.mp4`);
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    console.log(`🎬 Replicateで動画生成開始(${attempt}/${MAX_ATTEMPTS}): ${env.replicateVideoModel}`);
+    writeFileSync(tmpPath, await requestVideo(`${plan.prompts.kling}\n\n${NO_TEXT}`));
+    const check = await checkVideoFrames(tmpPath);
+    if (check.ok) {
+      renameSync(tmpPath, outPath);
+      console.log(`✅ 動画生成完了: ${outPath}`);
+      return true;
+    }
+    console.log(`⚠ 検品で不合格: ${check.reason}`);
+    // 試作時だけ、不合格の映像も見比べられるように残す
+    if (process.env.KEEP_REJECTED) renameSync(tmpPath, join("videos", `rejected-${attempt}.mp4`));
+    else unlinkSync(tmpPath);
   }
+  throw new Error(`${MAX_ATTEMPTS}回作り直しても文字の写り込みが消えないため、投稿を見送ります`);
+}
+
+async function requestVideo(prompt: string): Promise<Buffer> {
+  const input = { prompt, aspect_ratio: "9:16", duration: 10 };
   const create = await fetch(
     `https://api.replicate.com/v1/models/${env.replicateVideoModel}/predictions`,
     {
@@ -71,8 +89,5 @@ export async function generateVideo(): Promise<boolean> {
 
   const url = Array.isArray(prediction.output) ? prediction.output[0] : (prediction.output as string);
   const video = await fetch(url as string);
-  mkdirSync("videos", { recursive: true });
-  writeFileSync(outPath, Buffer.from(await video.arrayBuffer()));
-  console.log(`✅ 動画生成完了: ${outPath}`);
-  return true;
+  return Buffer.from(await video.arrayBuffer());
 }

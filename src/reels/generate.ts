@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { REEL_CATEGORIES, STADIUMS } from "../config/categories.js";
 import { todayJST, seasonJST } from "../config/env.js";
@@ -74,28 +74,6 @@ export async function generateReel(): Promise<ReelPlan> {
     recentTitles = rows.slice(-30).map((r) => r.values[4]).filter(Boolean);
   } catch { /* シート未接続でも続行 */ }
 
-  // 球場写真ライブラリ: assets/stadiums/<球場名>/ に写真があれば1枚選び、image-to-videoで使う
-  let startImage: string | undefined;
-  const photoDir = join("assets", "stadiums", stadium.ja);
-  if (existsSync(photoDir)) {
-    const photos = readdirSync(photoDir).filter((f) => /\.(jpe?g|png)$/i.test(f));
-    if (photos.length > 0) {
-      const pick = photos[Math.floor(Math.random() * photos.length)];
-      startImage = `assets/stadiums/${stadium.ja}/${pick}`;
-      console.log(`📷 実写写真を起点に生成: ${startImage}`);
-    }
-  }
-
-  const photoNote = startImage
-    ? `
-
-# 実写写真を起点にした動画生成（重要）
-実際に${stadium.ja}で撮影された写真を動画の最初のフレームに使います。
-- scene_description と各プロンプトは「その写真の場面が自然に動き出す」映像として書く
-- カメラの動き・光・空気感・ゆっくりしたパン等の描写を中心にする
-- 写真に写っていない人物や物を大きく新規登場させる指示は書かない`
-    : "";
-
   const seriesNote = series
     ? `
 
@@ -123,7 +101,7 @@ ${category.name}（${category.hint}）${seriesNote}${eventsNote}
 ${recentTitles.join(" / ") || "（なし）"}
 
 # 舞台
-${stadium.en}（${stadium.ja}）${photoNote}
+${stadium.en}（${stadium.ja}）
 
 # 運用戦略（必ず反映）
 ${strategy}
@@ -142,8 +120,11 @@ ${strategy}
     一人観戦（リラックスコーデ）など
   ・季節感: 今は${seasonJST()}。服装・小物をこれに合わせる
   ・チームカラーはタオルや小物のワンポイントまで（ロゴ・文字なし）
-- 登場人物: 20代日本人女性（1〜3人）。笑顔、乾杯、応援、球場グルメ、推し活など
-- 球場の観客席・コンコース・売店などのシーン
+- 登場人物: 20代日本人女性（1〜3人）。客席に座って話す、笑う、拍手する、空を見上げるなど
+- 【小物禁止（最優先）】手には何も持たせない。カップ・食べ物・スマホ・紙・ボード・タオル・バッグは映さない
+  （これまでの指示に小物の記述があっても、こちらを優先）。服はすべて無地。英語プロンプトにも小物を書かない
+- 球場の観客席のシーンだけにする。看板・電光掲示板・横断幕・売店・入口・紙やボードが写る場面は作らない
+  （AIが描く文字は必ず崩れるため。服や小物も無地にする）
 
 # 出力ルール
 - title: 企画タイトル（日本語、管理用）
@@ -205,7 +186,6 @@ JSONのみで出力: {"caption":"...","verified_notes":"確認結果の要約1�
     },
     videoFile: `videos/${date}.mp4`,
     stadium: stadium.ja,
-    startImage,
   };
 
   mkdirSync("queue/reels", { recursive: true });
