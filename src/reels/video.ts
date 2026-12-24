@@ -6,9 +6,9 @@ import { checkVideoFrames } from "./textcheck.js";
 
 const MAX_ATTEMPTS = 3;
 const NO_TEXT =
-  "Background is only stadium seats, sky and field, softly out of focus. " +
-  "No signs, no banners, no scoreboards, no shops, no posters, no papers or boards, " +
-  "no letters or numbers anywhere. Upright vertical framing.";
+  "Important: the women have empty hands resting on their laps, wearing plain solid-color clothes " +
+  "without any print or pattern. Only the women, plain stadium seats, sky and field, softly out of focus. " +
+  "No objects, no signs, no writing anywhere. Upright vertical framing.";
 
 /**
  * Replicate API経由でAI動画を生成する（任意機能）。
@@ -48,7 +48,9 @@ export async function generateVideo(): Promise<boolean> {
       return true;
     }
     console.log(`⚠ 検品で不合格: ${check.reason}`);
-    unlinkSync(tmpPath);
+    // 試作時だけ、不合格の映像も見比べられるように残す
+    if (process.env.KEEP_REJECTED) renameSync(tmpPath, join("videos", `rejected-${attempt}.mp4`));
+    else unlinkSync(tmpPath);
   }
   throw new Error(`${MAX_ATTEMPTS}回作り直しても文字の写り込みが消えないため、投稿を見送ります`);
 }
