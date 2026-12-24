@@ -1,15 +1,16 @@
 name: リールv2プレビュー作成（手動・投稿しない）
-run-name: リール文字化け対策の試作（投稿しない）
+run-name: 検品基準の確認（生成も投稿もしない）
 
 on:
   workflow_dispatch:
 
 jobs:
-  preview:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     permissions:
       contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,25 +21,17 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-      - name: 企画と動画を作る（投稿しない）
-        run: |
-          npm run reel:generate
-          npm run reel:video
-        env:
-          KEEP_REJECTED: "1"
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
-          GOOGLE_SHEETS_ID: ${{ secrets.GOOGLE_SHEETS_ID }}
-          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
-          REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
-          REPLICATE_VIDEO_MODEL: ${{ vars.REPLICATE_VIDEO_MODEL }}
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - uses: actions/download-artifact@v4
         with:
           name: reel-text-preview
-          path: |
-            videos/2026-12-24.mp4
-            videos/rejected-*.mp4
-            queue/reels/2026-12-24.json
+          path: prev
+          run-id: "51516136503"
+          github-token: ${{ github.token }}
+      - run: npx tsx scripts/check-videos.ts
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          INSTAGRAM_ACCESS_TOKEN: unused
+          INSTAGRAM_BUSINESS_ACCOUNT_ID: unused
+          GOOGLE_SHEETS_ID: unused
+          GOOGLE_SERVICE_ACCOUNT_JSON: unused
+          MEDIA_BASE_URL: unused
