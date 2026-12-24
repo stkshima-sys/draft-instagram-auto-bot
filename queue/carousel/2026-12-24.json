@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-24",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "冬の野球女子流！オフシーズン推し活アイデア5選",
+  "slides": [
+    {
+      "heading": "現地キャンプ見学の楽しみ方",
+      "body": "冬のオフシーズンは春季キャンプの見学がアツい！選手の練習風景やサイン会を間近に感じられるチャンス。友達と一緒なら初めてでも心強いし、カメラと双眼鏡、温かいアウターを忘れずに。イベント情報は公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of two Japanese women in their 20s at a baseball camp, wearing winter casual clothing (coats, knit scarves, simple jeans, sneakers), each holding a camera and a thermos, at an outdoor baseball field, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "オンライン観戦会でわいわい",
+      "body": "春のオープン戦やキャンプ中継をオンラインで友達と一緒に観るのも冬の定番。お菓子や名物弁当を用意して、感想や推しポイントを語り合うのが楽しい！Draftで観戦仲間を探して一緒に盛り上がる人も増えてます。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s sitting around a table with laptops and drinks, winter casual private room, relaxed expressions, snacks and bento boxes on table, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "推し活グッズをおしゃれ整理",
+      "body": "この時期はタオルや缶バッジ、写真などの推し活グッズを整理する絶好のタイミング。お気に入りをかわいく並べてSNSにアップするのも◎。収納ケースやポーチ選びも楽しんじゃおう！シーズンイン直前の準備にもぴったり。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, flat lay, top-down view of neatly arranged baseball fan items: towels (plain, no logos), pin badges, photos, small pouches, winter accessories like knits and mittens, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on items"
+    },
+    {
+      "heading": "冬の球場巡りプチ旅",
+      "body": "実際の試合がなくても、球場グルメを味わいに行ったり、球場周辺の観光地巡りを楽しんだり。写真撮影も冬コーデで気分一新！暖かい飲み物と一緒に、オフならではの球場の雰囲気を味わおう。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her 20s in winter casual outfit (coat, knit scarf, jeans) standing outside a Japanese baseball stadium, holding a steaming hot drink, taking a selfie, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "音楽フェスで推し球団の空気感",
+      "body": "球団主催の音楽フェスに参加して、野球以外でも推し球団とつながれる！ライブの熱気やグッズ購入もワクワク。2027年1月のFUKUOKA MUSIC FES.2027も話題。イベント詳細は最新情報を公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in winter casual clothing (coats, knits) enjoying a concert inside a dome stadium, waving glow sticks, happy faces, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載:ストーブリーグ女子流新常識】第4回は、冬のオフシーズンをもっと楽しむ“推し活”アイデア特集！観戦シーズンまでの待ち時間、何してる？現地キャンプ見学やオンライン観戦会、グッズ整理に冬の球場プチ旅、音楽フェスまで…野球女子ならではの楽しみ方がたくさん。仲間とシェアしたり、Draftで観戦仲間を見つけたり、みんなの冬の推し活が参考になるはず。次回もお楽しみに！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#Draftで観戦",
+    "#プロ野球",
+    "#球場グルメ",
+    "#観戦仲間"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying an outdoor baseball stadium in winter, wearing coats, knits, and scarves, holding cameras and hot drinks, smiling and chatting, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-24/01_cover.jpg",
+    "media/carousel/2026-12-24/02_slide.jpg",
+    "media/carousel/2026-12-24/03_slide.jpg",
+    "media/carousel/2026-12-24/04_slide.jpg",
+    "media/carousel/2026-12-24/05_slide.jpg",
+    "media/carousel/2026-12-24/06_slide.jpg",
+    "media/carousel/2026-12-24/07_cta.jpg"
+  ]
+}
