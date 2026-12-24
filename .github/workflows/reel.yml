@@ -66,6 +66,11 @@ jobs:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
 
+      - name: 検品用のffmpegを準備
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
       - name: AI動画生成（REPLICATE_API_TOKEN設定時のみ）
         run: npm run reel:video
         env:
