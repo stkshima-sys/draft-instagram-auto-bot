@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識 第4回｜おうち観戦＆オフでも盛り上がる推し活ルーティン（女子会風）",
+  "scene": "冬の横浜スタジアム。20代女性2人がコートやニットなど暖かい私服で空席多めの客席に座り、おしゃべりしながら微笑む。時折、友達同士で小声で盛り上がって手を叩いたり、遠くのグラウンドを見ながらうなずき合う。ラストは2人が空を見上げて次のシーズンを期待している雰囲気で終わる。",
+  "caption": "【ストーブリーグ女子流新常識】第4回は「おうち観戦＆オフでも盛り上がる推し活ルーティン」を女子会風にご紹介📣\n\nオフシーズン、球場の雰囲気や推しの話題で盛り上がりたいけど、なかなか現地には行けない…そんな時こそ、仲良しの友達とゆるっとスタジアムで近況トークもアリ。野球観戦がない季節でも、お気に入りの座席で「今季どうだった？」「来年はどんな応援しよう？」って語り合うのも、実は推し活女子のリアルな楽しみ方🧣\n\n友達同士なら、推しの最新情報をシェアしたり、過去の観戦エピソードで盛り上がるのも最高！静かなスタジアムで、次のシーズンにワクワクする時間も特別なオフの思い出だよね。\n\nDraftでは野球好きの観戦仲間も増えているから、1人じゃ不安な女子も安心して推し活トークできちゃうかも…？\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#ストーブリーグ",
+    "#推し活ルーティン",
+    "#球場女子会",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "A vertical 9:16, 10-15 second photorealistic smartphone vlog at Yokohama Stadium in December. Two Japanese women in their 20s, dressed in casual winter outfits (coats, knitwear, scarves, jeans, sneakers, all plain, no logos), are sitting in the stands with many empty seats around. The camera is handheld and slightly shakes, capturing them from behind, their faces not visible or out of focus. They chat softly, smile, gently clap hands, and look out toward the field. The last moment shows them both looking up at the sky as if dreaming about the next baseball season. Natural lighting, everyday candid vibe, no text, no AI artifacts, no slow motion. No food, drinks, towels, bags, or props.",
+    "veo": "vertical 9:16, 10-15 seconds, casual smartphone vlog at Yokohama Stadium in winter. 0-5s: Two Japanese women in their 20s wearing plain winter outfits (coats, knits, scarves, jeans) sit side by side in mostly empty stands, talking naturally, captured from behind. 5-10s: They laugh quietly, nod, gently clap hands, and occasionally glance at each other, with natural ambient crowd sounds in the background, maintaining a candid, cozy mood. 10-15s: Both look up toward the sky together, as if daydreaming about the upcoming season. No close-up faces, no logos or text, handheld camera, slightly imperfect exposure, realistic amateur feel.",
+    "higgsfield": "vertical 9:16, photorealistic. Handheld camera stays behind or over the shoulder of two Japanese women in their 20s in casual, plain winter clothes (coats, knits, scarves, jeans, no logos). Slow pan from their backs as they sit in empty Yokohama Stadium seats, chatting and occasionally smiling. Around 10 seconds, gentle push-in as they both look up at the sky toward the field. Natural sunlight, casual ambient mood, no close-ups, no text, no props."
+  },
+  "videoFile": "videos/2026-12-24.mp4",
+  "stadium": "横浜スタジアム"
+}
