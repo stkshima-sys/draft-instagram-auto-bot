@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-25",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識 第5回｜春季キャンプ準備の“推し活5ステップ”短尺Vlog",
+  "scene": "冬のエスコンフィールド北海道。観客席で20代女性が私服で笑顔。みんなで春季キャンプを妄想しながら、手を広げてわくわくしたり、肩を寄せて楽しげに話す日常の一瞬を切り取る。",
+  "caption": "ストーブリーグ女子流新常識、第5回は「春季キャンプ準備の“推し活5ステップ”」をVlog風にお届けします！\n\n冬のエスコンフィールド北海道の観客席で、友達や観戦仲間と春の推し活を妄想して盛り上がる…そんな瞬間って、野球女子ならではだよね。まずは①どのイベントに行くかリサーチ（グループLINEで作戦会議しがち）、②推し活コーデをイメトレして、③現地での観戦プランを語り合い、④やりたい応援スタイルを妄想、⑤そして「一緒に行こう！」の約束でワクワク最高潮！\n\n公式春季キャンプも続々発表中だから、気になる方は最新情報を公式サイトでチェックしてね。野球観戦仲間を作って、今年の推し活も最高に楽しもう！\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#推し活",
+    "#Draftで観戦",
+    "#春季キャンプ",
+    "#エスコンフィールド北海道"
+  ],
+  "prompts": {
+    "kling": "vertical 9:16, 10-15s, photorealistic, casual smartphone vlog footage, amateur candid framing, natural handheld shake, ambient lighting, Japanese women in their 20s, casual winter clothing (coats, knitwear, no uniforms, no team logos, no text), sitting together in the stands at a Japanese baseball stadium, Es Con Field Hokkaido. The women are seen from behind or the side, no close-up faces, no one holds objects, no food or drinks. One woman gestures excitedly with open arms, others huddle closer and laugh naturally, as if talking about future plans, occasionally glancing around the stadium. No oversaturated colors or cinematic grading, small everyday movements, slight background blur and imperfect focus.",
+    "veo": "vertical 9:16, 10-15s, photorealistic, casual smartphone footage at Es Con Field Hokkaido. 0-5s: Two Japanese women in their 20s, winter casual private clothes, sit side-by-side in a stadium seat, shot from behind, one turns slightly to talk, both smile. 5-10s: A third woman joins, they lean in with friendly gestures, one spreads her arms in a playful, excited way (no items in hand), laughing naturally together. 10-15s: The group quietly points out at the field, looking inspired, shoulders close, slight camera movement as if handheld by a friend. No close-up faces, no objects, natural imperfect lighting, no cinematic effects.",
+    "higgsfield": "A vertical 9:16 video, photorealistic, shot handheld with slight shake, showing Japanese women in their 20s in winter casual wear, sitting in the stands at a Japanese baseball stadium (Es Con Field Hokkaido). Start with a slow pan behind two women chatting, then a push-in as a third joins and they gesture excitedly, and end with a handheld slight zoom-out as they huddle and look out over the field, all with faces turned away or obscured, no objects, natural day lighting, and realistic imperfect focus."
+  },
+  "videoFile": "videos/2026-12-25.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
