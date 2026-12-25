@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-25",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "春季キャンプで推しに会う準備ガイド6選",
+  "slides": [
+    {
+      "heading": "冬の観戦コーデ準備術",
+      "body": "春季キャンプは2月からでも、準備は冬からスタート！防寒コートやストール、スニーカーに加え、タオルや小さめバッグも今のうちにチェックしておくと現地でも安心だよ。女子同士でコーデ相談も盛り上がる！",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of a Japanese woman in her 20s, wearing a winter coat, scarf, knit sweater, jeans and sneakers, holding a tote bag and a colorful towel, no team logos, no readable characters, no fan signs, no banners, natural daylight"
+    },
+    {
+      "heading": "現地で必須の持ち物リスト",
+      "body": "春キャンプでは日焼け止めやモバイルバッテリー、ポケットWi‑Fi、小型チェアが意外と役立つ！沖縄や宮崎は天候も変わりやすいから、折りたたみ傘や羽織りも忘れずに。仲間とシェアできるグッズなら初対面でも話が弾むよ♪",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay, top-down view of neatly arranged everyday winter items: sunscreen, mobile battery, foldable umbrella, small blanket, sunglasses, towel and a small backpack, no logos, no readable names, no fan signs, natural daylight"
+    },
+    {
+      "heading": "友達・観戦仲間の見つけ方",
+      "body": "同じ推し球団・選手がいる女子仲間と現地で合流すれば、練習見学もグルメチャレンジも倍楽しい！SNSや観戦仲間マッチングサービスを活用して、事前に一緒に行く人を募集するのが新スタンダード。現地で新しい友達ができるチャンスも！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s, casual winter clothing, chatting and laughing together in the stands at a Japanese baseball stadium, holding drinks and snacks, no team logos or names, no banners, no fan signs, natural daylight"
+    },
+    {
+      "heading": "公式イベント事前チェックは必須！",
+      "body": "「2027 SPRING CAMP Supported by Umios」や「福岡ソフトバンクホークス 春季キャンプ」など、選手と交流できるイベントは事前に公式サイトで告知や参加方法をチェック！限定グッズやサイン会の抽選もあるから、とにかく下調べがカギ。最新情報は公式サイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s, holding her smartphone, checking event information, winter casual clothing, sitting in stadium stands with a friend, no team logos or player names, no banners or readable characters, natural daylight"
+    },
+    {
+      "heading": "キャンプ地ご当地グルメ攻略法",
+      "body": "沖縄や宮崎の春季キャンプではその土地ならではのグルメや名物弁当も楽しみのひとつ！場内の売店で人気のご当地グルメをゲットして、仲間とシェアしたり写真に撮ったりするのも女子的推し活ポイントだよ。事前に何が食べたいかリストアップしておこう🍴",
+      "image_prompt": "photorealistic, shot on smartphone, close-up of popular Japanese ballpark food such as bento, famous local foods and soft drinks, served on a stadium seat, no logos, no text, no banners, natural daylight"
+    },
+    {
+      "heading": "帰ってからの推し活も忘れずに",
+      "body": "キャンプの写真や動画、現地での思い出はSNS投稿や仲間とのグループトークでシェアするのが定番！春の推し活トークで盛り上がれば、次の観戦予定も自然と決まるはず♪カメラの充電やフォト整理アプリも事前に準備しておくと便利だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s at home in winter clothing, sitting at a table with her phone, smiling while sharing photos with friends, indoors, no logos, no banners, soft natural lighting"
+    }
+  ],
+  "caption": "【連載：ストーブリーグ女子流新常識 第5回】\n野球女子の冬は、春季キャンプの準備から始まる！野球観戦仲間と一緒に2027年の公式キャンプイベントや現地のご当地グルメ、観戦コーデまで、とことん先取りで楽しんじゃいましょう。第5回は「春季キャンプを先取り！2027イベントで推しに会う準備ガイド」と題して、冬のうちから始めたい6つのポイントを厳選。現地の持ち物リストや公式イベント攻略、友達の見つけ方もリストアップしたので、保存して何度も見返してね。次回やこれまでの連載も要チェック！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#推し活",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s in winter clothing, smiling and preparing for a baseball game at a Japanese stadium, holding a towel and camera bag, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-25/01_cover.jpg",
+    "media/carousel/2026-12-25/02_slide.jpg",
+    "media/carousel/2026-12-25/03_slide.jpg",
+    "media/carousel/2026-12-25/04_slide.jpg",
+    "media/carousel/2026-12-25/05_slide.jpg",
+    "media/carousel/2026-12-25/06_slide.jpg",
+    "media/carousel/2026-12-25/07_slide.jpg",
+    "media/carousel/2026-12-25/08_cta.jpg"
+  ]
+}
