@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識 第6回｜女子仲間で語る現地観戦の思い出あるあるリール",
+  "scene": "冬のエスコンフィールド北海道の客席で、20代の日本人女性2人が私服で座りながら語り合い、自然に笑い合う。両手は空けたまま、身振りや表情で盛り上がる瞬間。時折スタンドの遠景や2人の後ろ姿を中心に切り替えながら、友達同士の距離感・温かさを演出。",
+  "caption": "【連載第6回】ストーブリーグ女子流新常識🧣今日は『女子仲間と語る現地観戦の思い出』をテーマに、エスコンフィールド北海道で女子2人語りリールをお届け！冬のスタンドで「推しのホームランで叫んだあの日」とか、「冷たい空気の中でも友達と一緒なら全然寒くなかったよね〜」なんて、女子ならではの共感エピソードが止まらない😂 観戦後に「また次も一緒に行こう！」って約束したり、推しのプレーを語り合ってる時間も楽しい！球場の席で語るあの空気感、やっぱり特別だよね。みんなは現地観戦でどんな思い出がある？仲間と盛り上がった瞬間、忘れられないエピソード、ぜひコメントで教えてほしいな☺️野球観戦をもっと楽しく、女子仲間でまた新しい思い出を作ろう！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場思い出",
+    "#観戦仲間",
+    "#Draftで観戦",
+    "#エスコンフィールド北海道"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, casual smartphone vlog style. Two Japanese women in their 20s, both in winter casual outfits with no logos or text, sitting together in a spectator seat at a Japanese baseball stadium (Es Con Field Hokkaido). Their hands are empty and relaxed. The camera alternates between their backs, three-quarter profiles with faces turned away, and distant views of the stands. They gesture naturally and laugh as if sharing stories, with gentle, everyday small movements—glancing at each other, softly clapping, and sometimes looking out at the field. Footage is handheld, with slight shake, imperfect exposure, and no cinematic color grading. No food, drink, banners, or visible text anywhere.",
+    "veo": "Cut 1 (0-5s): Handheld shot from slightly above and behind two Japanese women in their 20s sitting in winter casual clothing, empty-handed, in the stands of a Japanese baseball stadium. They’re turned toward each other, one gestures with her hand as if telling a story. Cut 2 (5-10s): Side shot at a distance, showing them laughing naturally, one turns slightly toward the field as if reminiscing, while the other nods in agreement. Cut 3 (10-15s): Wide back shot showing the women side by side, their shoulders touching lightly, both looking forward into the stands, warm ambient lighting, emphasizing the calm and togetherness. No close-up faces, no logos, no text, no food or drinks, just candid, imperfect, everyday moments.",
+    "higgsfield": "Natural handheld camera, slightly shaky, amateur vlog style. Start with a gentle pan from behind two Japanese women in their 20s sitting in the stadium’s stands. Push in slowly as they turn to each other and gesture while talking, hands empty. Subtle over-the-shoulder shot as they both laugh, then a slow, handheld pullback to show them quietly looking out over the field together. No close-up on faces, faces slightly turned away or out of focus, no food, drinks, or text in frame. Lighting is soft and natural for winter, with real ambient stadium sound."
+  },
+  "videoFile": "videos/2026-12-26.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
