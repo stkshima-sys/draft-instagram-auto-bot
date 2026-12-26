@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識第6回 野球仲間と盛り上がる冬の語り場アイデア5選",
+  "slides": [
+    {
+      "heading": "冬“野球女子会”で盛り上がる",
+      "body": "ストーブリーグの今こそ、野球好き仲間との“女子会”が最高！推し球団やシーズン予想を語り合うだけで、野球の話が止まらない。カフェやリラックスできる友達の家で、ニットやコートを着た冬コーデで集まるのも楽しいポイントだよ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese women in their 20s enjoying a cozy indoor get-together with coffee and snacks, dressed in winter street fashion (coats, knits, scarves), no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "球場外グルメ会もおすすめ",
+      "body": "球場の“名物弁当”やご当地グルメを持ち寄って、オフでも野球グルメ会を企画してみて。野球観戦の思い出話に花が咲くし、推し球団カラーの小物やタオルをワンポイントに添えるだけで雰囲気もアップ！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, flat lay of Japanese baseball stadium lunch boxes, snacks, and drinks on a wooden table with colorful small towels and accessories (no logos), no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "SNSやグループ通話活用も◎",
+      "body": "直接会えない野球仲間とも、SNSやグループ通話で盛り上がれる！Draftや移籍ニュースの感想をリアルタイムで語り合ったり、好きな球団グッズ自慢をしたり。おうちからでも“語り場”をつくることができるんだ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, Japanese women in their 20s sitting at home using smartphones and laptops for group video chat, with mugs and snacks on the table, cozy winter room, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "春のキャンプ妄想トーク",
+      "body": "春季キャンプの予定や行きたい場所について、仲間同士で“妄想トーク”をするのも冬ならでは！どの選手の練習を観たい？どのご当地グルメを食べる？など、情報交換しながらワクワク感をシェアしよう。「2027 SPRING CAMP Supported by Umios」などの公式情報はサイトでチェックしてね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, two Japanese women in their 20s sitting at a cafe with open notebooks and spring travel pamphlets, planning together, winter streetwear (coats, sweaters), no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "語り場が生む“仲間の輪”",
+      "body": "語り場を作ると、普段の推し活や球場観戦がもっと楽しくなる予感。Draftのようなサービスを使って、同じ野球熱量を持つ新しい仲間とつながるきっかけにも。みんなで冬も野球トークを盛り上げよう！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, no text, group of Japanese women in their 20s smiling together in a cozy cafe in winter outfits (coats, scarves), holding hot drinks, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "ストーブリーグ女子流新常識は連載でお届け中！今回は第6回「野球仲間との語り場のつくり方」。ペナントがない冬だからこそ、野球好きな女子同士で集まって語り合うのが本当に楽しい時期。野球女子会や球場グルメ会、SNSのグループ通話、推し活談義など…オフシーズンならではの“語り場”のアイデアをまとめてみました。特に春季キャンプやオープン戦の情報交換は、妄想トークですら盛り上がる！野球観戦がもっと楽しくなる、女子同士の“仲間の輪”を広げていきませんか？保存しておくと“今日はどうやって盛り上がろう？”の参考にも◎ 前後の回もぜひチェックしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#球場グルメ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, no text, group of Japanese women in their 20s in winter fashion enjoying a casual meet-up at a Japanese baseball stadium (no visible field), no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-26/01_cover.jpg",
+    "media/carousel/2026-12-26/02_slide.jpg",
+    "media/carousel/2026-12-26/03_slide.jpg",
+    "media/carousel/2026-12-26/04_slide.jpg",
+    "media/carousel/2026-12-26/05_slide.jpg",
+    "media/carousel/2026-12-26/06_slide.jpg",
+    "media/carousel/2026-12-26/07_cta.jpg"
+  ]
+}
