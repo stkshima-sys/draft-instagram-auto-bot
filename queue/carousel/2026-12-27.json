@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "女子同士で盛り上がる観戦仲間の新常識5選",
+  "slides": [
+    {
+      "heading": "推し活は“仲間シェア”で広がる",
+      "body": "一人での推し活も楽しいけれど、同じ熱量で語り合える観戦仲間がいると楽しさ倍増！SNSで情報シェアや応援コーデ相談をする女子が急増中だよ。あなたならどんなふうに仲間と盛り上がる？🤍",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, a group of Japanese women in their 20s, winter private casual clothing (coats, knits, scarves) chatting and laughing together at the stands of a Japanese baseball stadium, no text, no fan signs, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間探しのリアルな始め方",
+      "body": "「野球好きな友達が少ない…」そんな時は、SNSやマッチングサービスを活用してみて。好みやペースが合う人と出会うことで、一緒に球場遠征やグルメシェアがグッと身近になるよ😉",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in their 20s, winter private clothing, sitting at a table in a cafe, sharing photos on their smartphones and chatting, no text, no fan signs, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "冬の“推し活女子会”はコーデも注目",
+      "body": "コートやマフラー、ワンポイントで推しカラー小物を取り入れた冬コーデが今のトレンド！仲間と事前にコーデ相談をしたり、現地で写真を撮り合うのも楽しみ方の一つ。おしゃれと推し活を両立してみて🧣",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body shot of two Japanese women in their 20s wearing winter coats, scarves, and subtle team-colored accessories (towels or bags without logos), posing together at a Japanese baseball stadium, no text, no fan signs, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "球場グルメはシェアが楽しい！",
+      "body": "冬は温かいご当地グルメや名物弁当を仲間とシェアして楽しむのが新定番。みんなで違うメニューを頼んで写真を撮れば、観戦記録ももっと充実するよ📷",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of a wooden table with various Japanese ballpark foods (such as curry, bento, warm snacks), two women's hands reaching for food, no text, no fan signs, no banners, no uchiwa fans, no team logos or player names on clothing"
+    },
+    {
+      "heading": "Draftでできる新時代の観戦仲間",
+      "body": "「野球観戦したいけど一緒に行く人がいない…」そんな時はDraftを活用！観戦仲間探し専門だから恋愛目的じゃなく、気軽に女子同士で推し活トークや現地観戦も楽しめるようになったよ✨",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her 20s, winter private clothing, smiling while browsing on her smartphone in an indoor lounge or cafe, looking excited, no text, no fan signs, no banners, no uchiwa fans, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載：ストーブリーグ女子流新常識第7回】\n今回も女子目線で“観戦仲間の新常識”を深掘り！野球好き同士で推し活をシェアすることで、球場観戦やグルメ、コーデもグッと楽しくなるんです。SNSやDraftのような専門サービスを活用すれば、気の合う仲間とさくっと知り合える時代。冬の球場では、みんなで温かいグルメをシェアしてSNS映えも狙っちゃおう！次回は「推しと私の冬のルーティン」も特集予定。今シリーズの前の回もぜひチェックしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, several Japanese women in their 20s enjoying themselves at the stands of a Japanese baseball stadium in winter, wearing private winter clothing (coats, scarves), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-27/01_cover.jpg",
+    "media/carousel/2026-12-27/02_slide.jpg",
+    "media/carousel/2026-12-27/03_slide.jpg",
+    "media/carousel/2026-12-27/04_slide.jpg",
+    "media/carousel/2026-12-27/05_slide.jpg",
+    "media/carousel/2026-12-27/06_slide.jpg",
+    "media/carousel/2026-12-27/07_cta.jpg"
+  ]
+}
