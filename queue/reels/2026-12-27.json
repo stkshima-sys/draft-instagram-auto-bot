@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-27",
+  "category": "連載:ストーブリーグ女子流新常識",
+  "title": "ストーブリーグ女子流新常識第7回｜“Draftで見つけた観戦仲間”1週間まとめVlog＆女子の推し活エピソード",
+  "scene": "冬のエスコンフィールド北海道の観客席で、私服の20代女性2人が並んで座り、時折笑い合いながら野球談義。ふとした瞬間に空を見上げたり、肩を寄せて語り合う自然な雰囲気。手元や小物は映らず、普通のスマホで撮ったような手ブレ感と自然光が全体を包む。",
+  "caption": "ストーブリーグ女子流新常識、第7回は「“Draftで見つけた観戦仲間”1週間まとめVlog＆女子の推し活エピソード」！\n最近、野球観戦を一緒に楽しめる“仲間”がいるって本当に心強いよね🥰1人で球場に行くのはちょっと勇気がいるけど、Draftで見つけたお友達と一緒なら、初めての場所でもワクワクが止まらない✨今週はエスコンフィールド北海道で、冬でも熱い推し活トークに花が咲いた1週間。現地ならではの臨場感と、女同士だからこそ共感できるマニアックな話題もたっぷり！ちょっとしたグルメや観戦コーデの話から、来季の期待まで、語り合う時間が最高の思い出に。\n野球観戦の新しい楽しみ方、あなたもそろそろ始めてみない？「一緒に盛り上がれる仲間がいると、野球がもっと楽しい」——そんな女子のリアルをお届けしました♡\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#球場Vlog",
+    "#観戦仲間",
+    "#エスコンフィールド北海道"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, amateur smartphone vlog style, natural handheld shake and slightly imperfect exposure. Two Japanese women in their 20s wear winter casual clothes (coats, knits, mufflers—no uniforms, logos, or patterns), sitting together in the stands of a Japanese baseball stadium (Es Con Field Hokkaido). They are viewed from behind or the side, laughing, chatting, occasionally looking up at the sky or at each other. No faces in close-up, no objects in their hands, no text, no visible signage or food. Natural daylight, candid atmosphere, small everyday gestures, background with stadium seats and a hint of winter ambiance.",
+    "veo": "Vertical 9:16, photorealistic, amateur smartphone vlog style with natural handheld shake and imperfect exposure. 0-5s: Two Japanese women in their 20s, in winter casual outfits (no uniforms, logos, or patterns), sit side by side in the stands of a Japanese baseball stadium (Es Con Field Hokkaido), viewed from behind as they laugh quietly together. 5-10s: Side-angle shows one speaking animatedly, the other nodding, both looking toward the field, natural gestures, relaxed. 10-15s: One woman glances up at the stadium's dome, both sharing a soft smile, leaning in as if to share a secret, with the ambient winter light filling the scene. No close-up faces, no objects in hand, no signage, no food or drinks—only people and seats.",
+    "higgsfield": "Vertical 9:16, photorealistic, amateur smartphone vlog. Camera handheld with slight shake, occasional natural pan from left to right and slow push-in towards two Japanese women in their 20s (winter casual, no uniforms or logos), sitting together in stadium seats at Es Con Field Hokkaido. Capture side and back views as they laugh, chat, and look up at the stadium ceiling. No faces in close-up, no objects, just candid body language, winter daylight, and a relaxed girls' talk vibe."
+  },
+  "videoFile": "videos/2026-12-27.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
