@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-28",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第1回「もしあの瞬間そこにいたら？坂本勇人300号サヨナラHR女子同士リアクションVlog」",
+  "scene": "冬の神宮球場、観客席に並んで座る20代女性2人が試合クライマックスの雰囲気を感じながら、身を寄せて小さく歓声を上げる。肩越しショットで女子同士の笑顔や驚きのリアクションを切り取る。最後は2人が顔を見合わせて喜びをかみしめる後ろ姿。",
+  "caption": "【冬の野球女子ドラマ集 第1回】初回は“もしあの瞬間そこにいたら？”シリーズ！今日は神宮球場で坂本勇人選手の300号サヨナラホームラン…その歴史的な瞬間を、女子観戦仲間と一緒に見守った“あの席”からのリアルなVlogです。\n\n友達と肩を寄せてドキドキ見守る終盤の空気、いきなりの歓声で一緒に声が出ちゃう感じ、思わず顔を見合わせて「やばい！最高！」って小声で喜び合う…そんな女子だけの観戦時間って、想像するだけでワクワクしない？\n\n普段は1人での観戦が多い人も、誰かと分かち合う野球の感動って特別。冬の神宮球場のひんやり感と、心が熱くなる瞬間…みんなもそんな“仲間と観る野球”を体験してみたくなりませんか？\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場Vlog",
+    "#野球観戦",
+    "#Draftで観戦",
+    "#神宮球場"
+  ],
+  "prompts": {
+    "kling": "A photorealistic vertical 9:16 handheld smartphone video, shot from the stands of a Japanese baseball stadium in winter (Meiji Jingu Stadium). Two Japanese women in their 20s, wearing casual winter clothes (coats, scarves, no visible logos), are seen sitting side by side viewed from behind and at a slight angle, watching an intense game moment. They lean in, quietly cheer, and exchange excited glances, their faces mostly turned away. The footage includes small, natural gestures—shoulders nudging, soft clapping, heads turning in surprise. The background shows the outfield and other distant fans, but no text, logos, or close-up faces. Lighting is natural, slightly cool; framing is candid, with gentle hand-held shake and imperfect focus.",
+    "veo": "Vertical 9:16, photorealistic, amateur smartphone vlog style. 0-5s: From behind, two Japanese women in their 20s, in winter casual outfits (coats, scarves), sit side by side in the stands of Meiji Jingu Stadium, chatting quietly as the game nears its climax. 5-10s: The camera moves slightly, capturing their small, natural reactions—leaning forward, clasping hands, a quick shoulder-bump as an exciting play unfolds. 10-15s: They look at each other with joy and slight disbelief, sharing a quiet laugh, their faces turned slightly away; camera lingers on their happy body language and the atmosphere of the stadium crowd.",
+    "higgsfield": "Handheld camera, slightly shaking, follows two Japanese women in winter casual outfits as they sit together in the stands of a Japanese baseball stadium. Slow pan from behind over their shoulders as they react naturally to a dramatic play—soft applause, subtle laughs, brief eye contact. Occasional gentle push-in on their backs to convey closeness and excitement. All faces are turned away or out of focus; ambient lighting, real crowd atmosphere, and no props or text visible."
+  },
+  "videoFile": "videos/2026-12-28.mp4",
+  "stadium": "神宮球場"
+}
