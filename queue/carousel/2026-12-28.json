@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-28",
+  "category": "観戦初心者向け",
+  "title": "野球観戦初心者が迷わない6つの基本",
+  "slides": [
+    {
+      "heading": "チケット購入はどうする？",
+      "body": "観戦初心者さんが最初に迷いがちなのがチケットの買い方。公式サイトやプレイガイドでネット予約ができるので、推し球団や観戦したい日程を事前にチェックしておくのが安心だよ！売り切れることも多いので、早めの行動がおすすめ。スマホで発券できる場合も◎",
+      "image_prompt": "photorealistic, shot on smartphone, young Japanese woman looking at her smartphone with ticket site open, casual winter outfit (knit, coat, scarf), indoor or at home, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "座席選びのポイント",
+      "body": "座席選びって悩むよね。全体を見渡したいなら上段、選手を近くで見たいならグラウンド近くの席が人気。初心者はバックネット裏や1塁・3塁側が見やすくておすすめ。ドーム球場だと冬でも室内は暖かいからコートなしの服装でもOK！",
+      "image_prompt": "photorealistic, shot on smartphone, view from stadium seats over baseball field, young Japanese women (20s) in casual winter clothes, no uniforms, chatting and pointing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "初心者向け持ち物リスト",
+      "body": "初観戦の日は何を持っていくか迷いがち。定番はチケット・スマホ・お財布・ハンカチ・飲み物・寒さ対策のマフラーや手袋。屋外球場ならブランケットやカイロもあると安心！座席に敷く簡易シートや推しカラーの小物も便利だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay, top-down view of neatly arranged items: ticket, smartphone, wallet, handkerchief, bottle, scarf, gloves, blanket, portable hand warmer, small bag, plain accessories in team color, white background, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "知っておきたいルール入門",
+      "body": "野球のルールがよく分からなくても大丈夫！基本は「3アウトで攻守交代」「9回まで得点を競う」と覚えればOK。難しい用語は現地で流れを見るだけでも十分楽しめるよ。分からないときは一緒に行く仲間や周りのファンに気軽に聞いてみて！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women (20s) watching a baseball game in stadium, casual winter fashion, looking at scoreboards and chatting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "初めての冬観戦コーデ",
+      "body": "冬の野球観戦は防寒が大事！デニム×スニーカーに、ニット・コート・マフラーを重ねるのが定番。荷物が増えがちだからコンパクトな手提げバッグや斜めがけもおすすめ。室内なら上着を脱いでカジュアルコーデでもOKだよ。",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of a young Japanese woman in winter casual (coat, knitwear, denim, sneakers, scarf, small tote bag), standing in front of a stadium, natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "観戦仲間がいると安心！",
+      "body": "初めての球場、ちょっと不安…そんな時は同じ野球好き仲間と行くと楽しさ倍増！推し活の話で盛り上がれるし、分からないことも助け合えるよ。Draftなら観戦仲間を見つけやすいから、気軽に試してみてね！",
+      "image_prompt": "photorealistic, shot on smartphone, group of young Japanese women (20s) sitting together in stadium seats, smiling, talking, casual winter fashion, no fan signs, no uchiwa fans, no banners, natural atmosphere, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "初めての野球観戦、チケットや持ち物、座席選びに不安…そんな経験ありませんか？この投稿では「初心者さんが最低限おさえておきたい基本」をまとめました。チケットの買い方や座席のポイント、冬ならではのコーデや持ち物、そしてルールの簡単な覚え方まで。実は、観戦仲間と一緒に行くと緊張も減って楽しさ倍増なんです！球場の雰囲気やグルメも味わいながら、気軽に推し活を始めませんか？ #Draftで観戦 で仲間探しも応援中。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#球場グルメ",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, young Japanese women (20s) enjoying a baseball stadium in winter casual clothing (coats, knits, scarves), natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-28/01_cover.jpg",
+    "media/carousel/2026-12-28/02_slide.jpg",
+    "media/carousel/2026-12-28/03_slide.jpg",
+    "media/carousel/2026-12-28/04_slide.jpg",
+    "media/carousel/2026-12-28/05_slide.jpg",
+    "media/carousel/2026-12-28/06_slide.jpg",
+    "media/carousel/2026-12-28/07_slide.jpg",
+    "media/carousel/2026-12-28/08_cta.jpg"
+  ]
+}
