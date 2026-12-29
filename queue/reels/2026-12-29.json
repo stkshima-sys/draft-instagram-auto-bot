@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-29",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第2回｜山口航輝サヨナラ打“恩師への想い”リレー・PayPayドーム涙のVlog",
+  "scene": "冬のPayPayドーム、観客席で2人の20代女性が静かに試合の余韻に浸る。ひとりが空を見上げて涙をこらえ、もうひとりが静かに肩に手を添える。最後は2人が小さく拍手しながら、そっと言葉を交わす後ろ姿。",
+  "caption": "【冬の野球女子ドラマ集】第2回は、山口航輝選手が魅せたサヨナラ打と“恩師への想い“をリレー形式で語る、ちょっぴり感動のVlog。PayPayドームの観客席で、推し選手の劇的なプレーに涙ぐむ自分たち……。こんな大事な瞬間、誰かと一緒に喜びや感動を分かち合えたら、やっぱり忘れられない思い出になるよね。恩師や青春の思い出、そして現地でしか味わえない球場の空気。「一緒に応援してくれてありがとう」は、仲間同士だからこそ響く言葉。野球観戦って、ただ試合を観るだけじゃなくて、心がつながる瞬間がいっぱい！冬の球場、あなたはどんなドラマを感じますか？観戦仲間との“涙のVlog”で、今だからこそ気づけた特別な一日をシェア。あなたはどれに共感しましたか？\n\n※野球観戦・球場での思い出は、それぞれのドラマ。最新情報は公式サイトでチェックしてね！",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#Draftで観戦",
+    "#球場ドラマ",
+    "#PayPayドーム"
+  ],
+  "prompts": {
+    "kling": "vertical 9:16, duration 10-15s, photorealistic, natural smartphone vlog footage. Two Japanese women in their 20s, winter casual fashion, sitting side-by-side in the spectator stands at a Japanese baseball dome (no visible signs or logos). One woman quietly wipes tears from her eye and looks up at the bright stadium ceiling, while her friend gently puts a hand on her shoulder. The atmosphere is calm, with soft ambient lighting and visible breath in the chill air. The camera frame is slightly shaky, amateur style, showing the two from behind and slightly to the side, never showing faces directly or up close. No props, no text, no food or drink, only natural body language—small comforting gestures, soft clapping, and a brief shared glance.",
+    "veo": "vertical 9:16, 10-15s, photorealistic, smartphone-style natural footage at a Japanese baseball dome. 0-5s: Two Japanese women in their 20s sit side-by-side in the stands, seen from behind, with one slightly leaning into the other; natural winter casual clothing. 5-10s: One woman looks up toward the stadium ceiling as if holding back tears, while her friend gently puts a hand on her shoulder. 10-15s: Both women softly clap, then they exchange a few quiet words while gazing at the field, all in a candid, slightly shaky handheld style. No props, no visible signage, no close-up faces.",
+    "higgsfield": "vertical 9:16, photorealistic. Camera starts handheld from behind two Japanese women in their 20s sitting together in a baseball stadium stand. Slow subtle pan to the right as one woman looks up, wiping her eyes, while her friend puts a comforting hand on her shoulder. Gentle ambient crowd background noise. Subtle push-in motion as both start to softly clap and quietly talk, all faces partially turned away or out-of-focus, clothes and scene kept natural and unbranded."
+  },
+  "videoFile": "videos/2026-12-29.mp4",
+  "stadium": "PayPayドーム"
+}
