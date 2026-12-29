@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-29",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集第2回 忘れられない恩師と涙の瞬間4選",
+  "slides": [
+    {
+      "heading": "恩師の言葉が背中を後押し",
+      "body": "野球好き女子の中には、観戦デビューのきっかけが部活や地元チームの恩師だった人も多いはず。試合でくじけそうな時にかけてもらった「最後まで楽しめ！」の一言、今でも心の支えになっているって共感しちゃうよね！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s sitting thoughtfully in the stands of a Japanese baseball stadium in winter, casual winter outfit (coat, scarf, knit), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, natural lighting"
+    },
+    {
+      "heading": "山口航輝サヨナラ打の裏に",
+      "body": "2022年の山口航輝選手サヨナラ打。あの感動の瞬間の裏には、高校時代の恩師との約束があったと知ってさらに涙…。恩師からの「野球を楽しむ心を忘れずに」という言葉が、プレッシャーの中で勇気になったらしい。推しの背後にもドラマがあるって胸熱！",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s at a baseball stadium night game, winter casual outfit (down jacket, muffler), looking at the field with teary eyes, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, stadium lighting"
+    },
+    {
+      "heading": "仲間と分かち合う感動シーン",
+      "body": "現地観戦で推しが大活躍する瞬間、隣に一緒に泣いてくれる仲間がいるって本当に大きい！「恩師の話知ってる？」と語り合いながら球場で感動を分け合えるのは、観戦女子ならではのしあわせポイントだよね。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s sitting together in a baseball stadium, winter jackets, scarves, smiling and wiping tears, holding drinks, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, natural lighting"
+    },
+    {
+      "heading": "思い出がつなぐ観戦仲間の輪",
+      "body": "「私の原点は恩師に連れていかれた初観戦」みたいなエピソード、観戦仲間同士で語り合うと共感が止まらない！Draftではそんな想い出やストーリーをきっかけに自然と仲良くなれる女子が集まってるよ。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s chatting comfortably in winter casual clothing, sitting in a row at a Japanese baseball stadium, sharing memories with warm expressions, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, natural lighting"
+    }
+  ],
+  "caption": "連載『冬の野球女子ドラマ集』第2回は「忘れられない恩師との涙ドラマ」と山口航輝選手サヨナラ打の裏話にフォーカス。あなたの観戦人生に大きな影響をくれた“恩師”エピソード、意外と多いんじゃない？試合でくじけそうな時、教師やコーチのひと言が今も心に残っていて、推しのドラマや歴史ももっと深く楽しめる！山口航輝選手の感動サヨナラ打、実は恩師との約束や「野球を楽しむ心」が勇気の源だったって知ってから、観戦の涙が止まらなくなった私…。一緒に語れる仲間がいると、あの熱狂や感動を何度でも思い出せるのが観戦女子の最高なところ。Draftには、そんな想い出を共有できる仲間が集まってるよ！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦コーデ",
+    "#Draftで観戦",
+    "#野球観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, Japanese women in their 20s enjoying a baseball game in a Japanese stadium during winter, wearing stylish casual winter clothes (coat, knit, scarf), natural lighting, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-29/01_cover.jpg",
+    "media/carousel/2026-12-29/02_slide.jpg",
+    "media/carousel/2026-12-29/03_slide.jpg",
+    "media/carousel/2026-12-29/04_slide.jpg",
+    "media/carousel/2026-12-29/05_slide.jpg",
+    "media/carousel/2026-12-29/06_cta.jpg"
+  ]
+}
