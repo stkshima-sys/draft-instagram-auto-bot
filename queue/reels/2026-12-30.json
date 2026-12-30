@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第3回｜佐藤輝明選手MLB移籍応援メッセージリール（推し活感動ver.）",
+  "scene": "冬のエスコンフィールド北海道、観客席で女性2人が私服で並んで座り、笑顔で語り合ったり目を潤ませたりする。話しながら時々グラウンドを見つめ、最後に小さく拍手を送り合う。手元や顔は正面から映さず、横顔や後ろ姿を中心に短く切り取る。",
+  "caption": "【冬の野球女子ドラマ集】第3回は「ファンが語る！佐藤輝明選手MLB移籍応援メッセージリール（推し活感動ver.）」です。佐藤輝明選手のMLB挑戦は、野球好き女子にとっても大きな出来事。球場の観客席で、つい熱く語り合ってしまう推し活仲間との本音トーク。“寂しいけど応援したい”という複雑な気持ち、夢に向かってステージを変える推しを見届ける決意、そして仲間がいるからこそ素直になれる瞬間ーー。エスコンフィールド北海道の冬空の下、ひとつの背中に声援を送るこの時間、あなたならどんな言葉をかけますか？野球観戦は一体感や推し活仲間との語らいが本当に宝物になる季節。野球女子だからこそ分かる気持ち、ぜひコメントでシェアしてください。\n\nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦仲間",
+    "#Draftで観戦",
+    "#佐藤輝明"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds. Photorealistic casual smartphone video, Japanese women in their 20s sitting together in the stands at Es Con Field Hokkaido in winter. Both are dressed in winter casual clothes (coats, knits, scarves, no logos or text, plain colors), no small items or uniforms. The camera is handheld and slightly shaky, filmed from behind and slightly to the side so faces are never fully visible—only profiles or backs of heads. The women are talking emotionally, sometimes smiling, sometimes wiping eyes gently. They occasionally glance from each other to the field, and in the end, express a small, warm applause towards the field. Lighting is natural and ambient, slightly cold winter hue, amateur, imperfect exposure. No cinematic grading. No close-up faces. No text overlays. Everyday small movements.",
+    "veo": "Vertical 9:16, 10-15s, photorealistic, casual smartphone vlog at a Japanese baseball stadium (Es Con Field Hokkaido) in winter. Cut 0-5s: Two Japanese women in their 20s, in winter casual outfits (coats, knitwear, plain), sit together in the stands, seen from behind and slight side, softly talking and smiling in a relaxed, conversational mood. Cut 5-10s: One woman briefly glances at the field, while the other nods, both absorbed in heartfelt conversation, camera slightly shaky, faces remain turned away or only profiles in soft focus. Cut 10-15s: Both women pause and, with gentle emotion, offer a soft round of applause facing the field, hands in plain view, no items held, capturing the atmosphere of support and camaraderie. All lighting is natural, amateur style, no cinematic color grading, no text overlays, no slow motion.",
+    "higgsfield": "Handheld camera, 9:16 vertical, photorealistic footage. Slight pan and push-in from behind two Japanese women in winter casual clothing, sitting in Es Con Field Hokkaido stands. Subtle shake, occasional gentle pan left/right to follow their small gestures as they talk, laugh softly, and exchange glances. Faces only seen in soft profile or from behind. Lighting is naturally ambient and wintry. At the end, slight push-in as both give small applause towards the field. No close-up faces, no text, no slow motion, no small items held."
+  },
+  "videoFile": "videos/2026-12-30.mp4",
+  "stadium": "エスコンフィールド北海道"
+}
