@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-30",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "佐藤輝明移籍発表の日に共感した女子のリアル4選",
+  "slides": [
+    {
+      "heading": "突然の速報に心がざわつく瞬間",
+      "body": "冬のニュースで推し選手の移籍発表があると、女子同士でグループチャットが一気に盛り上がる！SNSチェックと速報通知でソワソワした1日、同じ想いの観戦仲間がいると共感が深まるんだよね。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, full-body outfit shot of a Japanese woman in winter casual clothing (coat, scarf, knit), sitting in a cafe checking her smartphone with a surprised expression, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "生メッセージを聞いたその時",
+      "body": "佐藤輝明選手本人が生で語るコメントをリアルタイムで聞けるとき、本当に胸がギュッとなる…。画面越しに思わず涙ぐんだり、友達とLINEで励まし合ったり。選手の一言ひとことに自分を重ねてしまう瞬間。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in winter indoor casual wear (knitwear, simple pants), watching a TV or smartphone with moist eyes and holding a mug, sitting in a cozy living room, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "仲間と語り合う“推しロス”",
+      "body": "「寂しいけど応援したい！」その気持ち、語り合う仲間がいてくれるから泣けるし笑える。球場での想い出やユニフォーム姿を送り合いながら共感の嵐に。観戦仲間とのグループ通話が支えになる冬。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, two Japanese women in winter fashion (coats, beanies), sitting close together with their phones, showing each other photos and smiling through tears in a cozy cafe, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "新しい応援のカタチを考える夜",
+      "body": "移籍した推しをどんな風に応援していくか悩む夜。新しい球場やグッズ、観戦コーデを考えながら、仲間と前向きに語るのも野球女子ならではの切り替え力！次に一緒に行く球場プランを立てるのも密かな楽しみ。",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in winter loungewear (sweatshirt, fuzzy socks), sitting on her bed with a notebook and her smartphone open to a calendar app, planning her baseball outings, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "【連載：冬の野球女子ドラマ集】第3回は「移籍発表その日、佐藤輝明選手の生メッセージを女子的視点で語る」📝推しの突然の移籍発表で心が揺れた冬。SNSやグループチャットで情報を追い、本人コメントで泣いたり、観戦仲間と気持ちを分かち合ったり。仲間と一緒だと切ない気持ちも少しだけ前向きになれるもの。次はどんな応援のカタチになるんだろう…と新しい計画も始まるよね。野球観戦を一緒に楽しむ仲間がいるだけで、冬のオフシーズンも特別な時間に変わる。前回・次回もぜひチェックしてね！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#観戦仲間",
+    "#Draftで観戦",
+    "#冬の推し活"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese women in their 20s enjoying a baseball stadium in winter clothing (coats, scarves, casual wear), realistic candid scene, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2026-12-30/01_cover.jpg",
+    "media/carousel/2026-12-30/02_slide.jpg",
+    "media/carousel/2026-12-30/03_slide.jpg",
+    "media/carousel/2026-12-30/04_slide.jpg",
+    "media/carousel/2026-12-30/05_slide.jpg",
+    "media/carousel/2026-12-30/06_cta.jpg"
+  ]
+}
