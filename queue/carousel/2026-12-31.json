@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-31",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "心に響く推し愛川柳5選 冬の野球女子ドラマ集第4回",
+  "slides": [
+    {
+      "heading": "1人観戦でも想い強し",
+      "body": "推し球団の勝敗に一喜一憂する冬。『勝った夜 ひとり乾杯 画面越し』という川柳、思わず共感しちゃうよね！画面越しでも気持ちは現地並みにアツいのが野球女子あるある。",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her early 20s alone at home, holding a drink and watching baseball on TV, winter casual outfit with knit sweater, cozy room, no team logos, no fan signs, no uchiwa, no banners, no text"
+    },
+    {
+      "heading": "オフシーズンの推し活",
+      "body": "『春待てず キャンプ動画で 推しを追う』。シーズンオフはさみしいけど、ネットやSNSでキャンプ情報を探しちゃう！冬の間も推し活って止まらない🌱",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese women in their 20s sitting together, warm winter outfits (coats, scarves), looking at a smartphone with baseball content, casual setting like café or living room, no visible team logos, no fan signs, no text"
+    },
+    {
+      "heading": "仲間と分かち合う喜び",
+      "body": "『推し語る 仲間集まる 寒夜かな』。好きなチームや選手について語れる仲間ができたときのあの高揚感、野球女子にしか分からない特別な瞬間だよね！",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in 20s, winter coats and casual clothes, chatting excitedly at night outside a baseball stadium, holding hot drinks, no banners, no team logos, no readable text"
+    },
+    {
+      "heading": "球場グルメも推し活の一部",
+      "body": "『名物の カレー片手に 勝利待つ』。球場グルメを楽しみながら観戦するのも嬉しい時間！寒い季節は温かいご当地グルメでハッピーに。",
+      "image_prompt": "photorealistic, shot on smartphone, close-up of hands holding a bowl of curry in a Japanese baseball stadium in winter, background slightly blurred showing winter coats, no logos or text, no fan signs"
+    },
+    {
+      "heading": "推しの一言で今日も元気",
+      "body": "『推しの声 今日も画面で パワーもらう』。イベントや配信で聞こえる推しの一言が、どんなに忙しい日でも元気をくれる！そんな日常に感謝しちゃう瞬間🥰",
+      "image_prompt": "photorealistic, shot on smartphone, Japanese woman in her 20s smiling at her smartphone, winter casual outfit indoors, sunlight through window, no visible team logos or player names, no banners or fan signs, no text"
+    }
+  ],
+  "caption": "【冬の野球女子ドラマ集 第4回】今回のテーマは「NPB川柳コンテストで心打たれた“推し愛”川柳Best5」！オフシーズンでも止まらない野球ファンの共感ポイントを、実際に心に残った川柳とともにご紹介します。1人観戦の夜や、推しのキャンプ情報を追いかける冬、熱い想いを仲間と分かち合う時間。球場グルメや推しからもらう元気…どれも野球女子ならではの“あるある”が詰まっています。Draftでは、そんな想いを一緒に語り合える観戦仲間探しも応援中！保存して何度も見返して、あなたの日常の推し活に役立ててね。前後の連載回もぜひチェックして、冬の野球女子ドラマをもっと楽しもう！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#プロ野球",
+    "#推し活",
+    "#Draftで観戦",
+    "#観戦仲間"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, Japanese women in their 20s enjoying a day at a Japanese baseball stadium, winter fashion (coats, scarves), casual and natural atmosphere, holding a hot drink or sitting with snacks, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing, natural lighting",
+  "images": [
+    "media/carousel/2026-12-31/01_cover.jpg",
+    "media/carousel/2026-12-31/02_slide.jpg",
+    "media/carousel/2026-12-31/03_slide.jpg",
+    "media/carousel/2026-12-31/04_slide.jpg",
+    "media/carousel/2026-12-31/05_slide.jpg",
+    "media/carousel/2026-12-31/06_slide.jpg",
+    "media/carousel/2026-12-31/07_cta.jpg"
+  ]
+}
