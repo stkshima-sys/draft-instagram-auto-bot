@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第4回｜女子流・共感NPB川柳チャレンジ神宮ver.",
+  "scene": "冬の神宮球場、私服の20代女性2人が肩を寄せて観客席に座る。小声で笑い合いながら、自作のNPB川柳をスマホで録音し合い、顔を見合わせて照れくさそうに頷く。最後は空を見上げながら、ちょっと得意げな横顔で微笑む。",
+  "caption": "【冬の野球女子ドラマ集】第4回は“誰もが共感！推し愛あふれるNPB川柳・読み上げチャレンジ（女子流）”編✨ 寒空の神宮球場で、野球女子ならではの“推し愛”を川柳に込めてスマホでこっそり録音し合う2人。『推しの応援、冬空に響くわたしの声』『寒い夜、肩寄せ語る野球トーク』『推し活は、友と分かち合う幸せ時間』…。読み上げながらちょっと照れたり、でも共感で思わず笑顔になったり。ひとり観戦も仲間がいれば数倍楽しいし、想いを言葉にすればもっと野球が好きになる！野球観戦をもっと楽しみたい人、観戦仲間が欲しい人はDraftで一緒に見つけよう。リアルな「野球女子の冬あるある」、あなたも共感できるはず😊 あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#神宮球場",
+    "#NPB川柳",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15s, photorealistic, casual smartphone vlog footage, two Japanese women in their 20s, wearing winter casual outfits (no patterns, no accessories), sitting closely together in the stands of Meiji Jingu Stadium. They are seen from behind and slightly from the side, softly talking, sometimes laughing, one quietly recording the other with a smartphone (device not visible, act implied), both nodding with a shy smile. At the end, one woman looks up to the winter sky with a gentle smile. No close-up faces, no props, no overlays, candid handheld camera, soft natural winter light, slightly imperfect focus, amateur framing.",
+    "veo": "Vertical 9:16, photorealistic, candid smartphone style. 0-5s: Two Japanese women in their 20s, winter casual wear, sit close together in the stands at Meiji Jingu Stadium, seen from behind, talking softly. 5-10s: One pretends to record the other, both exchange shy smiles and light laughter, occasionally glancing at each other, distant side/shoulder view only. 10-15s: Both look up together at the winter sky from the seats, one turns slightly, smiling proudly, all actions subtle and natural. No props, no close-up faces, daylight, natural ambience.",
+    "higgsfield": "Vertical 9:16, photorealistic. Handheld camera with light natural shake. Begin with a slow pan across the stadium seats, revealing two Japanese women in their 20s (back view, winter casual fashion) sitting close on the benches. Camera gently pushes in as they softly talk and laugh, then holds as one subtly mimics recording the other. End with a slight upward tilt as both look up to the sky, catching a profile smile from one woman. No faces shown clearly, no accessories, no text, no props, winter afternoon light, candid and informal feel."
+  },
+  "videoFile": "videos/2026-12-31.mp4",
+  "stadium": "神宮球場"
+}
