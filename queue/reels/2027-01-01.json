@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第5回｜ウインターリーグ編“日本のお菓子チャレンジ”リアクション",
+  "scene": "Yokohama Stadiumの観客席、冬のコート姿の20代女性2人が座って談笑。1人が友達にこっそり日本のお菓子を勧め、初めて食べた友達が小さく驚いて笑うリアクション。最後は2人で顔を見合わせて笑い合い、周囲の球場の雰囲気に溶け込む自然なVlog風。",
+  "caption": "【冬の野球女子ドラマ集 第5回】今日のリールは『ウインターリーグ編・日本のお菓子初挑戦リアクション』！寒い季節の球場で友達と一緒に座って、普段はあまり食べない定番お菓子をシェアするあの瞬間…意外と盛り上がるよね🥰　地元の味や懐かしいお菓子を初めて食べたときの友達のリアルな反応、女子同士ならではの「それな！」って共感ポイント多くない？　Yokohama Stadiumの客席でのんびり過ごす冬、推しの活躍を語りながらまったりリラックスするのもオフシーズンの醍醐味。野球観戦に行く仲間がいると、小さな体験もぐっと特別に感じるよ。あなたも観戦仲間との“はじめてエピソード”ある？こんなふうに些細な瞬間を一緒に楽しむのが、球場の冬ならではの楽しみ方かも✨  \nあなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#冬の野球",
+    "#Draftで観戦"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds of photorealistic, casual, slightly shaky smartphone video. Two Japanese women in their 20s, both in winter casual coats and scarves, sit side-by-side in Yokohama Stadium's stands. They talk and laugh naturally, seen from behind or slight side with no visible faces. One secretly hands a small treat to her friend, who tries it and reacts with happy surprise, then both turn toward each other, smiling and enjoying the relaxed winter ballpark atmosphere. No visible food, wrappers, or branded items. No text or logos. Lighting is natural, amateur, and candid.",
+    "veo": "Vertical 9:16, photorealistic, candid smartphone vlog at Yokohama Stadium with 2 Japanese women in winter outfits. \n0-5s: Both women sitting closely in the stadium seats, chatting and smiling, seen from behind and slightly to the side, coats and scarves visible, hands empty.\n5-10s: One woman leans over, subtly offers something, her friend reacts with a gentle, surprised laugh, both remain turned away from camera.\n10-15s: They turn to each other and share a natural, happy smile, then look out at the field, blending into the cozy winter stadium atmosphere. No faces in focus, no food or objects shown, only body language and mood.",
+    "higgsfield": "Vertical 9:16, photorealistic. Handheld camera, slight natural shake, starting with a soft push-in from behind two Japanese women in their 20s in winter coats sitting in Yokohama Stadium stands. Camera pans slightly as they talk, then gently tilts toward the friend as she reacts with a delighted smile. No faces close-up, only back/side/shoulder views. Subtle camera drift as they turn to each other, laugh, and continue watching the field. No visible small objects or text."
+  },
+  "videoFile": "videos/2027-01-01.mp4",
+  "stadium": "横浜スタジアム"
+}
