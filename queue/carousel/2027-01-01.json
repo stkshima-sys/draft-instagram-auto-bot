@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の球場で感じた日本のお菓子エピソード5選",
+  "slides": [
+    {
+      "heading": "冬のウインターリーグってどんな雰囲気？",
+      "body": "冬のウインターリーグは、観戦仲間とまったり楽しめる雰囲気が魅力。寒空の下、コートやニットに身を包んで温かい飲み物と甘いお菓子を持ち寄る女子たちも多いよ。新しい友達ができやすい季節感！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, group of Japanese women in their 20s wearing winter casual clothes (coats, scarves, knit hats), chatting at a Japanese baseball stadium during winter, holding snacks and hot drinks, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "選手がほっこりした日本のお菓子体験",
+      "body": "ウインターリーグでは、推し選手がファンからもらった定番の和菓子やご当地スイーツに思わず笑顔になる場面を目撃！直接お菓子を渡せる機会は少ないけど、SNSでの感謝ポストに共感した人も多いはず🍡",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, close-up of Japanese sweets (like daifuku and senbei) held in a woman's hand with a blurred Japanese baseball field in the background, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "球場で女子同士がシェアしたお菓子話",
+      "body": "観戦仲間とお気に入りのお菓子を交換するのが定番に。たとえば、みんなで「このどら焼きが推し！」とか「名物のスイートポテトをシェアしよう」なんて会話が盛り上がる。これが仲間作りのきっかけにも！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, flat lay of assorted Japanese sweet snacks (dorayaki, sweet potato treats, cookies) arranged neatly on a bench at a Japanese baseball stadium, visible hands of young women taking snacks, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "自分流・冬の“お菓子観戦”コーデ",
+      "body": "防寒コートにニット、チェック柄のマフラー。手にはホットドリンク＆お気に入りの袋入りお菓子で準備万端！寒い季節だからこそ、足元はスニーカーやブーツで現地を歩きやすくするのがコツだよ❄️",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, Japanese woman in her 20s in full-body shot, winter fashion with long coat, knit, scarf, casual boots or sneakers, holding a paper bag with snacks and a hot drink at a baseball stadium, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    },
+    {
+      "heading": "春に向けて…観戦仲間の輪を広げよう",
+      "body": "みんなでお菓子をきっかけに現地での新しい繋がりも。Draftを使えば、共通のお菓子トークや観戦エピソードで盛り上がる仲間にも出会えるかも。保存して、次の球場タイムの参考にしてね！",
+      "image_prompt": "photorealistic, shot on smartphone, natural lighting, several Japanese women in trendy winter casual clothes making a friendly circle at a Japanese baseball stadium, sharing snacks, laughing, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing"
+    }
+  ],
+  "caption": "連載『冬の野球女子ドラマ集』第5回です！前の回では冬の川柳や感動ストーリーも紹介しているのでぜひ遡ってみてね。今回はウインターリーグの球場で見かけた、観戦仲間と日本のお菓子を楽しむエピソードを集めました。寒い冬でも、お気に入りの和菓子やご当地スイーツを通して推し選手や仲間と心もほっこり温まる瞬間がたくさん。女子同士でお菓子をシェアして仲良くなったり、推し活友だちが増えたり、野球観戦がもっと楽しくなるアイデアもご紹介。次の観戦計画や観戦仲間探しのヒントにも…！あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦仲間",
+    "#お菓子時間",
+    "#Draftで観戦"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, group of Japanese women in their 20s enjoying snacks and chatting together at a Japanese baseball stadium in winter, wearing warm casual outfits (coats, knits, scarves), no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2027-01-01/01_cover.jpg",
+    "media/carousel/2027-01-01/02_slide.jpg",
+    "media/carousel/2027-01-01/03_slide.jpg",
+    "media/carousel/2027-01-01/04_slide.jpg",
+    "media/carousel/2027-01-01/05_slide.jpg",
+    "media/carousel/2027-01-01/06_slide.jpg",
+    "media/carousel/2027-01-01/07_cta.jpg"
+  ]
+}
