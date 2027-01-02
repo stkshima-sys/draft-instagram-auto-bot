@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "冬の野球女子ドラマ集 第6回｜春季キャンプ現地Vlog｜ファンサ・練見・マスコット交流のリアル体験シーン",
+  "scene": "PayPayドームの冬、客席で20代女性グループがワクワクしながら練習を見学。肩を寄せて会話したり、拍手や笑顔で喜ぶ姿。隣の友達と「今の見た？」と目を合わせて盛り上がる自然なリアクション。",
+  "caption": "冬の野球女子ドラマ集、第6回は「春季キャンプ現地Vlog｜ファンサ・練見・マスコット交流のリアル体験シーン」！まだ寒い季節だけど、春季キャンプの時期は球場も女子の熱気でいっぱい。今日はPayPayドームで、観戦仲間と一緒に選手の練習見学や、ファンサービスにドキドキした瞬間をVlog風にお届けします。推し選手の練習姿を間近で見られる感動や「え、今こっち見てくれた!?」っていう盛り上がり。みんなで同じリアクションをしたり、自然な笑顔や拍手があふれる時間はやっぱり最高です☺️💙一人だったら不安な現地観戦も、仲間がいれば何倍も楽しい。会話のちょっとした一言や目配せまで、冬の球場ならではの空気感を、ぜひこの動画で一緒に感じてほしいです。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#野球女子",
+    "#球場グルメ",
+    "#観戦コーデ",
+    "#Draftで観戦",
+    "#プロ野球"
+  ],
+  "prompts": {
+    "kling": "Vertical 9:16, 10-15 seconds, photorealistic, natural handheld smartphone footage with a bit of camera shake, candid and slightly imperfect framing. Japanese women in their 20s, dressed in winter casual outfits (coats, knits, scarves, no uniforms, no logos, all plain colors), sitting together in a Japanese baseball stadium (PayPay Dome). They are seen from behind or side angle, no close-up faces, no text, no AI artifacts. The group looks excited, chatting and pointing towards the field, a few laugh and lightly applaud, sometimes leaning in to each other as if sharing impressions about the practice. Ambient stadium sounds and lighting, no cinematic style, just the feel of real fans capturing the moment on their smartphone. No food, drinks, towels, bags, or other items in hand.",
+    "veo": "0-5s: Inside PayPay Dome, handheld shot from behind a group of 2-3 Japanese women in their 20s sitting in stadium seats, dressed in winter casual clothes (plain coats, knits, scarves). They whisper and point toward the field, smiles visible in profile, cheering softly. 5-10s: One woman turns to her friend, excitedly mimics a player's action, the group laughs, leans in together, sharing the fun of watching spring training closely. 10-15s: Group claps and exchanges glances, someone raises a hand in a small celebratory gesture, all while staying seated. No close-ups, all faces are turned or partially hidden, energetic but subtle, true everyday fan experience. No visible logos, no food or props.",
+    "higgsfield": "Vertical 9:16, 10-15s. Handheld camera, slight natural shake as if taken by a fan sitting in the stands. Start with a pan from empty seats to a small group of Japanese women in their 20s, seen from behind, winter plain clothing. Push-in as they lean together pointing and animatedly chatting. Hold as the group laughs and applauds in reaction to the field, capturing candid reactions. Camera never shows close-up faces, always from behind or at side angle. No slow motion, natural lighting, ambience of a Japanese baseball stadium during spring camp. No props or branded items in view."
+  },
+  "videoFile": "videos/2027-01-02.mp4",
+  "stadium": "PayPayドーム"
+}
