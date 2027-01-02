@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "category": "連載:冬の野球女子ドラマ集",
+  "title": "春季キャンプ女子ドラマ体験5選",
+  "slides": [
+    {
+      "heading": "推しが間近に！練習見学の感動",
+      "body": "春季キャンプの現地では、普段はなかなか見られない推し選手の練習風景を目の前でチェックできるのが最大の魅力！冬の澄んだ空気の中、打球音や声掛けまでリアルに感じて胸が熱くなっちゃう瞬間も。友達同士や一人でじっくり推しを見つめる時間は、女子だけの特別体験だよ。",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of a young Japanese woman in casual winter clothes (long coat, knit sweater, denim pants, scarf, sneakers), standing by the fence at a Japanese baseball field during winter, watching a practice session with excitement, no team logos or player names, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere"
+    },
+    {
+      "heading": "女子的キャンプ持ち物リスト",
+      "body": "現地で快適に過ごすため、カイロやマフラー、手袋などの防寒アイテムは必須。さらに、ブランケットや折りたたみチェア、双眼鏡も大活躍！推しカラーの小物やトートバッグもさりげなく気分UP。仲間とチェックし合いながら準備する時間も最高に楽しいよ。",
+      "image_prompt": "photorealistic, shot on smartphone, flat lay top-down view of winter camp essentials neatly arranged: hand warmers, scarf, gloves, portable folding chair, blanket, binoculars, tote bag with a subtle colored accent, no logos or readable characters, no text, no team names, soft natural light"
+    },
+    {
+      "heading": "冬の観戦コーデは重ね着で勝負",
+      "body": "屋外キャンプは気温差が激しいので、ニット×デニムにロングコート、足元はスニーカー＋あったか靴下がおすすめ。推しカラーのマフラーやバッグでさりげなくアピールするのが女子流。撮影タイム用に小さめショルダーやリップなども忘れずに！",
+      "image_prompt": "photorealistic, shot on smartphone, full-body outfit shot of a Japanese woman in her twenties wearing layered winter clothing: long beige coat, chunky knit sweater, scarf in a pop color, jeans, warm socks, sneakers, holding a small camera and a colored tote, standing outside a stadium, no text, no team logos, no readable characters"
+    },
+    {
+      "heading": "キャンプ名物グルメも楽しみのひとつ",
+      "body": "キャンプ地でしか味わえない限定グルメや温かい名物弁当は現地体験の大切な醍醐味。外で食べると友達との会話も盛り上がるし、写真映えもばっちり！球場の売店で人気のご当地グルメをシェアしながら、自分だけのお気に入りを発掘してみてね。",
+      "image_prompt": "photorealistic, shot on smartphone, close-up of Japanese winter camp gourmet food (noodles, hot soup, onigiri, and a colorful side dish) in takeout containers held by young Japanese women sitting on outdoor benches, no text, no team logos or names on containers, natural light"
+    },
+    {
+      "heading": "仲間と繋がる女子流現地レポの楽しみ",
+      "body": "現地参加のリアルな感動や推し活のドラマはSNSで仲間とシェア！#Draftで観戦 でつながれば、同じ目線の野球女子仲間が見つかるかも。推しの素顔やキャンプならではのドラマチックな瞬間を写真やエピソードで伝える楽しさも冬キャンプならでは。",
+      "image_prompt": "photorealistic, shot on smartphone, group of Japanese women in their twenties in casual winter clothes (coats, knits, scarves), sitting together in the stands at a baseball practice field, taking selfies and chatting, no team logos or player names, no text, no uchiwa fans or banners, natural morning light"
+    }
+  ],
+  "caption": "この投稿は「冬の野球女子ドラマ集」連載第6回！前回までの涙あり笑いありのストーリーもぜひ遡ってチェックしてね。今回は春季キャンプ現地体験の“女子目線ドラマ”を5つ深掘り。推しの練習風景を間近で見たり、冬らしい重ね着コーデやおすすめ持ち物、そして限定グルメの楽しみ方まで…現地ならではのワクワク体験が盛りだくさん。さらに女子同士やソロ参加、それぞれのStyleでしか味わえないドキドキやSNSでの仲間探しテクも紹介します。春を先取りして球場気分を満喫したい人、観戦仲間を見つけたい人、保存して現地デビューの参考にしてね。あなたはどれに共感しましたか？",
+  "hashtags": [
+    "#Draftで観戦",
+    "#野球女子",
+    "#春季キャンプ",
+    "#観戦コーデ",
+    "#球場グルメ"
+  ],
+  "coverImagePrompt": "photorealistic, shot on smartphone, natural lighting, Japanese baseball stadium in winter, young Japanese women in casual winter clothing (coats, knits, scarves, denim, sneakers), energetically chatting and watching practice, no text, no fan signs, no uchiwa fans, no banners, no readable characters or names anywhere, no team logos or player names on clothing",
+  "images": [
+    "media/carousel/2027-01-02/01_cover.jpg",
+    "media/carousel/2027-01-02/02_slide.jpg",
+    "media/carousel/2027-01-02/03_slide.jpg",
+    "media/carousel/2027-01-02/04_slide.jpg",
+    "media/carousel/2027-01-02/05_slide.jpg",
+    "media/carousel/2027-01-02/06_slide.jpg",
+    "media/carousel/2027-01-02/07_cta.jpg"
+  ]
+}
